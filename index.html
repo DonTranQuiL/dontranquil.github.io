@@ -215,6 +215,24 @@
                             <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img alt="Liberapay goal" src="https://img.shields.io/liberapay/goal/Malosaaa.svg?logo=liberapay&style=for-the-badge" className="h-7" /></a>
                         </div>
                     </header>
+                    <section id="security" aria-labelledby="security-title" className="max-w-7xl mx-auto mb-10 glass-card rounded-2xl p-6 md:p-8 border border-emerald-500/20">
+                        <h2 id="security-title" className="text-2xl md:text-3xl font-bold text-white mb-2">Security &amp; Privacy</h2>
+                        <p className="text-slate-400 mb-6">Every active DonTranQuiL Home Assistant integration is continuously checked. Everything below is public, so you can verify it yourself.</p>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div className="rounded-xl bg-slate-900/60 border border-white/10 p-5">
+                                <h3 className="text-lg font-semibold text-emerald-400 mb-2">Continuous code scanning</h3>
+                                <p className="text-slate-300 text-sm">Scanned with GitHub CodeQL on every commit, every pull request and on a weekly schedule, plus Dependabot vulnerability alerts. Check the Security and Actions tabs of any repo.</p>
+                            </div>
+                            <div className="rounded-xl bg-slate-900/60 border border-white/10 p-5">
+                                <h3 className="text-lg font-semibold text-emerald-400 mb-2">No telemetry, no tracking</h3>
+                                <p className="text-slate-300 text-sm">No phoning home. Integrations only talk to their stated data sources and your local Home Assistant.</p>
+                            </div>
+                            <div className="rounded-xl bg-slate-900/60 border border-white/10 p-5">
+                                <h3 className="text-lg font-semibold text-emerald-400 mb-2">Private vulnerability reporting</h3>
+                                <p className="text-slate-300 text-sm">Enabled on all active repos, backed by a shared <a href="https://github.com/DonTranQuiL/.github/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 underline">Security Policy</a>.</p>
+                            </div>
+                        </div>
+                    </section>
                     <main className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                         {orderedRepos.map((repo, i) => <RepoCard key={repo.name} repo={repo} index={i} onDragStart={(e, idx) => setDragIndex(idx)} onDragOver={(e) => e.preventDefault()} onDrop={(e, idx) => handleDrop(e, idx)} />)}
                     </main>
