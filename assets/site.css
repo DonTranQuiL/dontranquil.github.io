@@ -193,3 +193,33 @@ img.verum-logo{border-radius:10px;flex:none;object-fit:cover}
 @media(min-width:481px) and (max-width:900px){
  html{scroll-padding-top:130px}
 }
+
+/* Language switcher */
+.lang-switch{display:inline-flex;align-items:center;gap:.35rem;margin-inline-start:.25rem}
+.lang-switch-icon{font-size:.95rem;line-height:1;opacity:.85}
+.lang-switch select{appearance:auto;max-width:12rem;background:#111c2e;color:#e2e8f0;border:1px solid rgba(255,255,255,.16);border-radius:.5rem;padding-block:.3rem;padding-inline:.55rem 1.6rem;font:600 .86rem system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;cursor:pointer}
+.lang-switch select:focus-visible{outline:2px solid #34d399;outline-offset:2px}
+.lang-switch option{background:#111c2e;color:#e2e8f0}
+nav[aria-label="Portfolio"] .lang-switch select{background:#0f172a}
+
+/* Script-specific font fallbacks (system fonts only) */
+html[lang="ar"] body,html[lang="ar"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Naskh Arabic","Geeza Pro","Tahoma","Arial",sans-serif}
+html[lang="zh-Hans"] body,html[lang="zh-Hans"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}
+html[lang="ja"] body,html[lang="ja"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif}
+html[lang="ko"] body,html[lang="ko"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+html[lang="hi"] body,html[lang="hi"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Nirmala UI","Mangal","Noto Sans Devanagari",sans-serif}
+html[lang="ar"] h1,html[lang="ar"] h2{line-height:1.35}
+html[lang="ar"] .eyebrow,html[lang="ar"] .sec-num,html[lang="ar"] .flag,html[lang="ar"] .card .tag,html[lang="ar"] ol.num>li .cat{letter-spacing:0}
+
+/* RTL mirroring */
+[dir="rtl"] .about-copy{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:3rem}
+[dir="rtl"] .note{border-left:0;border-right:3px solid var(--teal);border-radius:.6rem 0 0 .6rem}
+[dir="rtl"] .note.warn{border-right-color:var(--gold)}
+[dir="rtl"] ol.num>li{padding:.8rem 3rem .8rem .9rem}
+[dir="rtl"] ol.num>li::before{left:auto;right:.8rem}
+[dir="rtl"] ul.clean, [dir="rtl"] details.acc .body ul{padding-left:0;padding-right:1.1rem}
+[dir="rtl"] th,[dir="rtl"] td{text-align:right}
+[dir="rtl"] details.acc>summary{text-align:right}
+[dir="rtl"] code,[dir="rtl"] .mono{unicode-bidi:isolate;direction:ltr}
+[dir="rtl"] .hero-brand,[dir="rtl"] .family-heading,[dir="rtl"] .vv-brand{flex-direction:row}
+@media(max-width:899px){[dir="rtl"] .about-copy{border-right:0;padding-right:0}}

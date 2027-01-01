@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DonTranQuiL - Open Source Portfolio</title>
+    <title data-i18n="i042">DonTranQuiL - Open Source Portfolio</title>
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
@@ -54,12 +54,25 @@
         @keyframes scanline { 0%, 100% { top: 5%; opacity: 0.5; } 50% { top: 95%; opacity: 1; } }
         .animate-scan { animation: scanline 2.5s ease-in-out infinite; }
     </style>
+    <style>
+      .lang-switch{display:inline-flex;align-items:center;gap:.35rem;margin-inline-start:.25rem}
+      .lang-switch-icon{font-size:.95rem;line-height:1;opacity:.85}
+      .lang-switch select{appearance:auto;max-width:12rem;background:#0f172a;color:#e2e8f0;border:1px solid rgba(255,255,255,.16);border-radius:.5rem;padding:.3rem .55rem;font:600 .86rem system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;cursor:pointer}
+      .lang-switch select:focus-visible{outline:2px solid #34d399;outline-offset:2px}
+      .lang-switch option{background:#0f172a;color:#e2e8f0}
+      html[lang="ar"] body,html[lang="ar"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Naskh Arabic","Geeza Pro","Tahoma","Arial",sans-serif}
+      html[lang="zh-Hans"] body,html[lang="zh-Hans"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}
+      html[lang="ja"] body,html[lang="ja"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif}
+      html[lang="ko"] body,html[lang="ko"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+      html[lang="hi"] body,html[lang="hi"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Nirmala UI","Mangal","Noto Sans Devanagari",sans-serif}
+      [dir="rtl"] nav[data-lang-nav]{direction:rtl}
+    </style>
 </head>
 <body class="bg-[#090e17]">
-    <nav aria-label="Portfolio" style="max-width:80rem;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;font:600 .9rem ui-sans-serif,system-ui,sans-serif">
-        <a href="../" style="color:#94a3b8;text-decoration:none">&larr; DonTranQuiL home</a>
-        <a href="../verum-protect/" style="color:#34d399;text-decoration:none">Verum Protect</a>
-        <a href="../#about" style="color:#94a3b8;text-decoration:none">About</a>
+    <nav data-lang-nav aria-label="Portfolio" style="max-width:80rem;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;font:600 .9rem ui-sans-serif,system-ui,sans-serif">
+        <a href="../" style="color:#94a3b8;text-decoration:none" data-i18n="i001">&larr; DonTranQuiL home</a>
+        <a href="../verum-protect/" style="color:#34d399;text-decoration:none" data-i18n="i002">Verum Protect</a>
+        <a href="../#about" style="color:#94a3b8;text-decoration:none" data-i18n="i003">About</a>
     </nav>
     <div id="root"></div>
 
@@ -247,5 +260,6 @@
 
         ReactDOM.createRoot(document.getElementById('root')).render(<App />);
     </script>
+    <script src="../assets/i18n.js" defer></script>
 </body>
 </html>

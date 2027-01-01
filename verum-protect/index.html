@@ -1,645 +1,615 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Verum Protect &amp; Verum Vault — Local-First Security Suite by DonTranQuiL</title>
-  <meta name="description" content="Verum Protect: Privacy-first anti-malware and encryption suite. Zero telemetry, local-first. Beta — coming soon.">
-  <meta name="theme-color" content="#0b1220">
-  <link rel="icon" type="image/png" sizes="192x192" href="../assets/verum/icon-192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="../assets/verum/icon-512.png">
-  <link rel="apple-touch-icon" href="../assets/verum/icon-192.png">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Verum Protect &amp; Verum Vault">
-  <meta property="og:description" content="Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.">
-  <meta property="og:url" content="https://dontranquil.github.io/verum-protect/">
-  <meta property="og:image" content="https://dontranquil.github.io/assets/verum/og-en.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="VerumVault — anonymise documents before you share them with AI">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dontranquil.github.io/assets/verum/og-en.png">
-  <link rel="stylesheet" href="../assets/site.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title data-i18n="vm001">Verum Protect &amp; Verum Vault — Local-First Security Suite by DonTranQuiL</title>
+<meta content="Verum Protect: Privacy-first anti-malware and encryption suite. Zero telemetry, local-first. Beta — coming soon." data-i18n-content="vm002" name="description"/>
+<meta content="#0b1220" name="theme-color"/>
+<link href="../assets/verum/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/verum/icon-512.png" rel="icon" sizes="512x512" type="image/png"/>
+<link href="../assets/verum/icon-192.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="Verum Protect &amp; Verum Vault" data-i18n-content="vm003" property="og:title"/>
+<meta content="Privacy-first anti-malware and encryption suite. Zero telemetry, local-first." data-i18n-content="vm004" property="og:description"/>
+<meta content="https://dontranquil.github.io/verum-protect/" property="og:url"/>
+<meta content="https://dontranquil.github.io/assets/verum/og-en.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="VerumVault — anonymise documents before you share them with AI" data-i18n-content="vm005" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://dontranquil.github.io/assets/verum/og-en.png" name="twitter:image"/>
+<link href="../assets/site.css" rel="stylesheet"/>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap">
-      <a class="brand" href="./"><img class="mark" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="32px" width="32" height="32" alt=""> Verum Protect</a>
-      <nav class="nav" aria-label="Main">
-        <a href="../">Home</a>
-        <a href="./" aria-current="page">Verum Protect</a>
-        <a href="../integrations/">Home Assistant Integrations</a>
-        <a href="../#verum">Verum family</a>
-        <a href="../#about">About</a>
-        <a class="cta" href="#verumvault">VerumVault</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="wrap">
-        <div class="hero-brand"><img class="verum-logo" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="56px" width="56" height="56" alt=""><div><span class="badge">Beta — coming soon</span> <span class="flag" style="margin-left:.4rem">Verum flagship</span></div></div>
-        <h1>Verum Protect &amp; Verum Vault<br><span class="grad">Local-first security, privacy and encryption.</span></h1>
-        <p class="lead"><strong>Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</strong></p>
-        <p class="lead">An all-in-one endpoint security platform, deep host forensics workstation, browser anti-hijack shield and offline post-quantum encryption suite, built from the ground up in <strong>100% pure Rust</strong> for Windows 10/11 (x64) and Linux (x64).</p>
-        <div class="btnrow">
-          <a class="btn primary" href="#verumvault">Discover VerumVault</a>
-          <a class="btn ghost" href="#overview">Explore the features</a>
-          <a class="btn ghost" href="https://github.com/DonTranQuiL/verum-protect" target="_blank" rel="noopener noreferrer">Community whitelist on GitHub</a>
-        </div>
-        <div class="stats">
-          <div class="stat"><b>30</b><span>real-time defense modules</span></div>
-          <div class="stat"><b>10</b><span>toggleable defense wards</span></div>
-          <div class="stat"><b>21</b><span>AEGIS forensics modules</span></div>
-          <div class="stat"><b>7</b><span>authenticated cipher cascades</span></div>
-          <div class="stat"><b>26</b><span>offline languages</span></div>
-          <div class="stat"><b>10</b><span>UI shells</span></div>
-        </div>
-        <nav class="toc" aria-label="On this page">
-          <a href="#overview">Overview</a><a href="#architecture">Architecture</a><a href="#command-deck">Command Deck</a><a href="#modules">30 Modules</a><a href="#scanner">Scanner</a><a href="#shields">Live Shields</a><a href="#browser">Browser</a><a href="#banking">Safe Banking</a><a href="#airlock">Privacy Airlock</a><a href="#aegis">AEGIS Forensics</a><a href="#kernel">Kernel &amp; YARA</a><a href="#vault">Verum Vault</a><a href="#shredder">Shredder</a><a href="#apex">Apex Guard</a><a href="#genesis">Genesis Lab</a><a href="#singularity">Singularity Lab</a><a href="#soc">SOC AI Analyst</a><a href="#settings">Settings</a><a href="#licensing">Licensing &amp; Updates</a><a href="#deployment">Deployment</a><a href="#privacy">Privacy &amp; Threat Model</a><a href="#verumvault">VerumVault</a>
-        </nav>
-        <p class="note" style="margin-top:1.4rem"><strong>About these claims:</strong> security and privacy claims on this page are <span class="verified">Verified in internal testing</span> by the developer. An independent audit is planned. Where a feature is experimental or a demonstration, it is labelled as such.</p>
-      </div>
-    </section>
-
-    <!-- 1 OVERVIEW -->
-    <section id="overview" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">01 · Overview</span><h2>Six security disciplines in one native installation</h2>
-        <p>Verum Protect brings six security disciplines together in one local-first native Rust installation. It works without user accounts and keeps files and browsing history on your device. <span class="verified">Verified in internal testing</span></p></div>
-        <div class="grid c3">
-          <div class="card"><span class="tag">Endpoint defense</span><h3>Real-time defense &amp; ransomware shield</h3><p>30 specialized detection modules, Living-off-the-Land Binary (LOLBin) command-line X-Ray, memory RWX/AMSI/ETW integrity guards, multi-canary ransomware traps, Time-Travel document snapshots and an Ed25519-signed runtime YARA engine.</p></div>
-          <div class="card"><span class="tag">Live shields</span><h3>Session, identity &amp; AI-era defense</h3><p>Omega-Sentinel v6, Hyperion v7 and Aether-Zero v8 &amp; v9: binary polyglot X-Ray, watched-folder scanning with desktop toasts, DPAPI credential protection, hidden hVNC desktop hunting, BadUSB burst firewall, Anti-AitM/OAuth phishing defense, ClickFix and invisible-Unicode prompt-injection detection, BYOVD driver radar, 5-layer script deobfuscation and SVG kill-chain trees.</p></div>
-          <div class="card"><span class="tag">Browser</span><h3>Cross-browser anti-hijack companion v1.2.0</h3><p>Works offline across Chrome, Edge, Brave, Opera, Opera GX, Vivaldi and Firefox with one-time, UI-approved pairing. Blocks Browser-in-the-Browser fake login popups, OAuth/AitM traps, fake-CAPTCHA push-notification scams and user-blocked domains.</p></div>
-          <div class="card"><span class="tag">Forensics</span><h3>AEGIS deep host forensics &amp; SOC</h3><p>21 host inspection labs including Process DNA, Execution Integrity, Security Time Machine, Evidence Graph, Deception Lab and Host Integrity Baselines, plus a WORM hash-chained audit ledger, CEF/STIX/HTML exports, corporate GPO generators and an optional bring-your-own-key AI SOC Analyst.</p></div>
-          <div class="card"><span class="tag">Encryption</span><h3>Verum Vault &amp; cryptographic labs</h3><p>ML-KEM-1024 + X25519 hybrid post-quantum containers, 7 cipher cascades, Argon2id with PIM, encrypted virtual filesystems, plausible-deniability hidden volumes, duress decoy/wipe modes, RAM-pinned zeroized keys, automatic dismount on sleep, lid close or lock screen, UEFI pre-boot options, shredder and metadata scrubber, plus the Apex Guard, Genesis Lab and Singularity Lab tool suites.</p></div>
-          <div class="card"><span class="tag">Privacy</span><h3>Zero-PII privacy &amp; verifiable trust</h3><p>No user accounts, no email or name collection, no telemetry profiling, and an isolated, reviewable outbound privacy crate (<code>crates/verum-privacy-outbound</code>) that governs every byte that can leave the computer.</p></div>
-        </div>
-        <div class="grid c3" style="margin-top:1rem">
-          <div class="card"><h4>Components</h4><p><code>VerumProtectSvc</code> endpoint defense service · <code>VerumProtect.exe</code> desktop command console · Verum Vault offline encryption suite · MV3 browser companion v1.2.0 · optional bare-metal UEFI pre-boot loader <code>VerumBoot.efi</code>.</p></div>
-          <div class="card"><h4>Platforms &amp; licensing</h4><p>Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</p><p>Windows 10 / 11 (x64) and Linux (x64). Commercial, licensed software with a 14-day free trial, a Free Edition and Verum Protect Pro.</p></div>
-          <div class="card"><h4>Availability</h4><p><span class="badge">Beta — coming soon</span><br>Verum Protect is not released yet. Follow release news in the <a href="https://discord.gg/qaHPTTKHae" target="_blank" rel="noopener noreferrer">Discord community</a> and on <a href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">VerumVault</a>.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2 ARCHITECTURE -->
-    <section id="architecture">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">02 · Core architecture &amp; local hardening</span><h2>Built so local malware cannot switch protection off</h2>
-        <p>Verum Protect is engineered so that even standard-user malware on the same Windows machine cannot tamper with, disable or poison the protection service. <span class="verified">Verified in internal testing</span></p></div>
-        <div class="grid c2">
-          <div class="card"><h3>Privileged service isolation</h3><p><code>VerumProtectSvc</code> runs as a hardened Windows service with <code>SERVICE_SID_TYPE_UNRESTRICTED</code>, strips unneeded privileges (<code>SeAssignPrimaryTokenPrivilege</code>, <code>SeLoadDriverPrivilege</code>), enforces a locked Service Control Manager DACL so non-administrators cannot stop or modify it, and configures automatic crash recovery (<code>failureflag 1</code>).</p></div>
-          <div class="card"><h3>ACL-locked data directory</h3><p><code>C:\ProgramData\VerumProtect</code> is locked to <code>NT AUTHORITY\SYSTEM</code>, <code>BUILTIN\Administrators</code> and <code>NT SERVICE\VerumProtectSvc</code>, so standard users and user-mode malware cannot read <code>ipc.token</code>, <code>cookieshield.db</code>, <code>license.seal</code>, YARA packs or vault keys.</p></div>
-          <div class="card"><h3>Dual-channel IPC</h3>
-            <ul class="clean">
-              <li><b>Privileged admin named pipe</b> (<code>\\.\pipe\VerumProtectAdmin</code>): SDDL <code>D:P(A;;GA;;;SY)(A;;GA;;;BA)</code> plus kernel-verified caller identity (<code>GetNamedPipeClientProcessId</code> → <code>OpenProcess</code> → <code>QueryFullProcessImageNameW</code>), accepting admin connections only from the installed <code>VerumProtect.exe</code>. Admin actions use the named-pipe admin token.</li>
-              <li><b>Hardened local HTTP</b> (hyper 1.x on <code>127.0.0.1:47890</code>): strict Host-header allowlist (<code>127.0.0.1</code> / <code>localhost</code>) against DNS rebinding, 32 MB body cap, no CORS exposure on core/admin/viewer routes, and a sanitized read-only viewer endpoint (<code>GET /api/viewer/summary</code>) backed by <code>Public\ipc.viewer.token</code> so non-admin sessions can see protection status without exposing quarantine paths, exclusions or tokens.</li>
-            </ul></div>
-          <div class="card"><h3>Ed25519 dual-key separation</h3><p>No private keys or signing code exist in any shipped binary. The Master Public Key verifies licenses, release manifests and verified community whitelists; a separate <strong>Rules-Only Public Key</strong> verifies runtime YARA rule packs (<code>verum_rules.vpack.json</code>), so a rules-key compromise could never sign an update or license.</p></div>
-          <div class="card"><h3>Safe external launch &amp; clean memory</h3><p>External links open only from the unprivileged UI process after strict <code>url::Url</code> validation (http/https, no control characters) via Win32 <code>ShellExecuteW</code> — never <code>cmd.exe</code> and never from Session 0 SYSTEM.</p></div>
-          <div class="card"><h3>Dependency hygiene</h3><p><code>cargo audit</code> runs automatically during release builds and reported 0 advisories across <code>Cargo.lock</code> at the time of testing.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3 COMMAND DECK -->
-    <section id="command-deck" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">03 · Command Deck &amp; the 10 defense wards</span><h2>Mission control for your PC</h2>
-        <p>The Command Deck shows live protection status and lets you toggle every core protection layer on or off while the system runs.</p></div>
-        <div class="grid c3">
-          <div class="card"><h3>Action header &amp; emergency controls</h3><ul class="clean">
-            <li><b>Live posture banner:</b> status badge (OPTIMAL / ELEVATED / ALERT), online module counter (30/30), AI Autopilot status and SHA-256 host integrity baseline state.</li>
-            <li><b>Quick Scan:</b> running processes, startup persistence, browser enclaves and high-risk staging folders.</li>
-            <li><b>Threat Scan:</b> targeted malware, LOLBin, infostealer and active-memory sweep.</li>
-            <li><b>Full PC Scan (Pro):</b> deep recursive file-system, YARA, entropy and Binary X-Ray audit.</li>
-            <li><b>SHIELD LOCKDOWN:</b> one-click emergency escalation that maximizes real-time containment, isolates active threat vectors and alerts the operator.</li></ul></div>
-          <div class="card"><h3>AEGIS Defense Core visualizer</h3><p>An animated Canvas/WebGL telemetry core showing the live posture score (0–100), rotating orbital telemetry arcs, a green/cyan ECG heartbeat sweep, HUD callouts (AI AUTOPILOT, SHA-256 INTEGRITY, DEEP MEMORY PROTECTION) and a one-click Baseline Scan.</p></div>
-          <div class="card"><h3>Live security insights</h3><p>Daily VirusTotal API quota progress, four sparkline KPI widgets (Total Detections, Ransomware Trips, Memory Anomalies, Vault Quarantined) and a live Recent Activity Logs terminal strip.</p></div>
-        </div>
-        <h3 style="margin-top:1.6rem">Active Shield Matrix — the 10 defense wards</h3>
-        <ol class="num cols2">
-          <li><b>Real-Time Shield</b> — continuous process radar, Key-Sweep keylogger memory monitor, LOLBin command-line X-Ray and execution integrity tracking.</li>
-          <li><b>Anti-Ransomware</b> — multi-canary decoy documents in Documents &amp; Desktop, mass-encryption extension shield (<code>.locked</code>, <code>.enc</code>, <code>.crypt</code>, <code>.lockbit</code>) and anti-shadow-copy tamper detection (<code>vssadmin</code> / <code>wmic</code>).</li>
-          <li><b>Safe Banking Vault</b> — engages the Gold Browser Payment Frame and heightened clipboard/keystroke guard on banking, exchange or crypto sites.</li>
-          <li><b>Web &amp; Cookie Guard</b> — protects browser cookie/login enclaves, monitors suspicious C2/RAT sockets (Wiretap) and audits browser extensions.</li>
-          <li><b>Memory Integrity &amp; RWX Guard</b> — Win32 <code>VirtualQueryEx</code> RWX shellcode inspection and AMSI/ETW prologue tamper verification.</li>
-          <li><b>Clipboard &amp; Crypto Guard</b> — intercepts silent BTC/ETH/SOL wallet-address clipper swaps and fake-CAPTCHA ClickFix paste-jacking in the clipboard.</li>
-          <li><b>Hosts &amp; DNS Guard</b> — continuously SHA-256 hashes the Windows <code>hosts</code> file to catch silent banking or update DNS hijacks.</li>
-          <li><b>Hardware Privacy Guard</b> — monitors Windows ConsentStore for silent webcam/microphone access and offers PnPUtil hardware airlock disabling.</li>
-          <li><b>USB Port Authority</b> — detects newly inserted USB drives in real time and scans them for droppers, <code>.lnk</code> traps and autorun payloads.</li>
-          <li><b>Persistence Sentinel</b> — watches HKCU/HKLM Run keys, Startup folders, Scheduled Tasks and third-party services for stealthy persistence.</li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 4 MODULES -->
-    <section id="modules">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">04 · Modules &amp; Intel</span><h2>All 30 real-time defense &amp; intelligence modules</h2>
-        <p>Each module has its own on/off toggle, live event counter, dashboard &amp; config drawer and a one-click safe self-test, plus a Unified Lookup Bar (Scam Guard + CIRCL NSRL + VirusTotal + AI Deep Analysis) for any SHA-256 hash, suspicious URL or PowerShell command.</p></div>
-        <ol class="num cols3">
-          <li><b>Sentinel Core Fabric</b><span class="cat">CORE</span><br>Unified endpoint sensor telemetry bus and AI/policy decision broker.</li>
-          <li><b>Canary Ransomware Trap</b><span class="cat">DECEPTION</span><br>Hidden decoy documents in Documents &amp; Desktop; instant alert and containment if any process modifies or encrypts them.</li>
-          <li><b>Memory Integrity &amp; RWX Inspector</b><span class="cat">MEMORY</span><br>Scans live process memory via <code>VirtualQueryEx</code> for unbacked RWX shellcode and checks AMSI/ETW prologues for in-memory patching.</li>
-          <li><b>Key-Sweep Input Radar</b><span class="cat">ANTI-SPYWARE</span><br>Inspects processes and loaded modules for keylogger hooks and signatures (pynput, pyhook, low-level keyboard capture).</li>
-          <li><b>Commandline Script X-Ray</b><span class="cat">EXECUTION</span><br>Deep inspection of LOLBins (powershell, pwsh, cmd, rundll32, regsvr32, mshta, wscript, cscript, certutil, bitsadmin, msiexec, schtasks): full arguments (<code>-enc</code>, <code>IEX</code>, <code>DownloadString</code>, hidden windows), parent-child lineage and target scripts, without blanket-blocking legitimate Windows use.</li>
-          <li><b>Clipboard Hijack &amp; Crypto-Clipper Guard</b><span class="cat">ANTI-FRAUD</span><br>Catches silent cryptocurrency address replacement and ClickFix shell commands copied from deceptive websites.</li>
-          <li><b>Safe Banking &amp; Payment Vault</b><span class="cat">BANKING</span><br>Automatic Gold Payment Vault screen frame plus elevated keystroke/clipboard protection on financial portals.</li>
-          <li><b>Hosts &amp; DNS Tamper Guard</b><span class="cat">NETWORK</span><br>Continuous cryptographic integrity check of the Windows hosts file against unauthorized redirects.</li>
-          <li><b>Wiretap Socket Monitor</b><span class="cat">NETWORK</span><br>Live TCP/UDP socket watcher alerting on known RAT/C2 ports (4444, 1337, 31337, etc.).</li>
-          <li><b>USB Port Authority</b><span class="cat">HARDWARE</span><br>Monitors removable volume arrivals and inspects new USB drives for droppers and disguised executables.</li>
-          <li><b>Network Sentinel</b><span class="cat">NETWORK</span><br>Maps live listening ports, outbound sockets and exact PID/executable ownership.</li>
-          <li><b>Persistence Guardian</b><span class="cat">PERSISTENCE</span><br>Tracks Run/RunOnce keys (HKCU &amp; HKLM) and Startup folders for new persistence implants.</li>
-          <li><b>Execution Integrity</b><span class="cat">INTEGRITY</span><br>Tracks SHA-256 continuity of running executables to detect binary replacement or image changes.</li>
-          <li><b>File Integrity Fabric</b><span class="cat">INTEGRITY</span><br>Captures and compares SHA-256 baselines of critical host files and folders.</li>
-          <li><b>Behavioral Baseline</b><span class="cat">BEHAVIOR</span><br>Zones execution paths by risk (Temp, AppData, Downloads, Public) and computes anomaly scores.</li>
-          <li><b>Process DNA</b><span class="cat">FORENSICS</span><br>Parent-child lineage, Authenticode verification, memory footprint and command-line provenance.</li>
-          <li><b>PID Identity Guard</b><span class="cat">ANTI-EVASION</span><br>Detects process masquerading (e.g. fake <code>svchost.exe</code> or <code>lsass.exe</code> outside System32) and suspicious paths.</li>
-          <li><b>Evidence Graph</b><span class="cat">CORRELATION</span><br>Links processes, files, hashes, IPs and alerts into an entity-relationship forensic graph.</li>
-          <li><b>Security Time Machine</b><span class="cat">FORENSICS</span><br>Point-in-time host snapshots and exact “What Changed?” diffs across processes, tasks, services and persistence.</li>
-          <li><b>Threat Fusion Reactor</b><span class="cat">FUSION</span><br>Correlates multi-sensor hits into convergence scores and readable kill-chain stories.</li>
-          <li><b>Incident Center</b><span class="cat">INVESTIGATION</span><br>Escalation queue with Details, AI-Triage, Trust (hash-pinned), Trust Folder, Quarantine, Freeze/Suspend and Kill.</li>
-          <li><b>Cloud Intel (VT + CIRCL)</b><span class="cat">INTEL</span><br>Quota-managed VirusTotal SHA-256 lookups (your own key) with CIRCL NSRL known-good software verification.</li>
-          <li><b>Hardware Privacy Airlock</b><span class="cat">PRIVACY</span><br>Watches ConsentStore webcam/mic usage and provides hardware device lock controls.</li>
-          <li><b>AEGIS Mesh Identity</b><span class="cat">IDENTITY</span><br>Local cryptographic node identity and advisory posture engine.</li>
-          <li><b>Mass-Encryption Extension Shield</b><span class="cat">RANSOMWARE</span><br>File-system watcher across Desktop, Documents and Downloads flagging bursts of ransomware extensions.</li>
-          <li><b>Browser Extension Auditor</b><span class="cat">BROWSER</span><br>Scans Chrome, Edge, Brave and Opera GX extension manifests for high-risk permissions (cookies, <code>&lt;all_urls&gt;</code>, debugger, webRequestBlocking).</li>
-          <li><b>Anti-Shadow-Copy Tamper Guard</b><span class="cat">RANSOMWARE</span><br>Intercepts <code>vssadmin delete shadows</code>, <code>wmic shadowcopy delete</code> and <code>bcdedit /set recoveryenabled No</code>.</li>
-          <li><b>Scheduled Task &amp; Service Guard</b><span class="cat">PERSISTENCE</span><br>Audits Scheduled Tasks and non-Microsoft services for stealthy persistence triggers.</li>
-          <li><b>Kernel ETW &amp; Sysmon Telemetry</b><span class="cat">KERNEL</span><br>Real-time kernel ETW (process/file/DNS) telemetry plus an optional Microsoft Sysmon bridge for process-injection and cookie-theft events.</li>
-          <li><b>Deep YARA &amp; Abuse.ch Engine</b><span class="cat">CONTENT</span><br>Pure-Rust content signature engine with 25+ Ed25519-signed rules, PE section Shannon entropy scoring and public IOC hash/IP/domain feeds.</li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 5 SCANNER -->
-    <section id="scanner" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">05 · Scanner, detections &amp; quarantine</span><h2>Scanning that stays quiet until you decide</h2></div>
-        <div class="grid c3">
-          <div class="card"><h3>Four scan modes</h3><ul class="clean">
-            <li><b>Quick Scan:</b> memory, processes, startup items and high-risk folders.</li>
-            <li><b>Threat Scan:</b> focused malware, infostealer and persistence hunt.</li>
-            <li><b>Custom Folder Scan:</b> any directory or drive, recursively.</li>
-            <li><b>Full PC Deep Scan (Pro):</b> YARA + PE entropy + Omega Binary X-Ray + IOC scan across volumes.</li></ul></div>
-          <div class="card"><h3>Drag &amp; drop file staging</h3><p>Drop any file for instant multi-engine inspection combining CIRCL NSRL, VirusTotal (optional user key), the Abuse.ch MalwareBazaar hash feed, Ed25519-signed YARA rules, PE heuristics, Scam Guard and Omega Binary X-Ray.</p></div>
-          <div class="card"><h3>Night-Owl overnight scheduler (Pro)</h3><p>Schedule a quiet overnight deep scan (e.g. 02:00 daily or weekly) while the PC is idle. Findings are queued silently in the Scan Review Queue, with no midnight popup storms.</p></div>
-          <div class="card"><h3>Scan Review Queue &amp; Local Risk Advisor</h3><p>Non-critical findings from bulk or overnight scans collect in a dedicated queue with an optional quiet summary toast. Even with AI offline, the Local Risk Advisor scores each item using Authenticode signer status, LOLBin rules, PE entropy, YARA hits and path reputation, so you can resolve in bulk: Trust Selected, Quarantine Selected, Dismiss.</p></div>
-          <div class="card"><h3>Scan history</h3><p>A persistent audit trail of every scan's timestamp, duration, items scanned and threats mitigated.</p></div>
-          <div class="card"><h3>Detections &amp; Threat Fusion Reactor</h3><ul class="clean">
-            <li>Active Incidents vs. Resolved &amp; Trusted tabs keep the active queue clean.</li>
-            <li>Full provenance: parent launcher (<code>LAUNCHED BY</code>), command line, SHA-256, Authenticode status, AI verdict and sibling counter.</li>
-            <li>Batch sibling resolution: Trust / Trust Folder hashes the binary and never blindly trusts unhashed LOLBins.</li>
-            <li>Actions: Details, AI-Triage, Trust, Trust Folder, Quarantine, Freeze (Suspend), Kill Process.</li></ul></div>
-        </div>
-        <div class="grid c3" style="margin-top:1rem">
-          <div class="card"><h3>Encrypted quarantine vault</h3><p>Malicious files are neutralized and stored in the ACL-locked quarantine directory, with one-click Restore, Permanent Shred, Select All and automatic age-based pruning.</p></div>
-          <div class="card"><h3>Local allow-list &amp; block-list</h3><p>Exact SHA-256 hash-pinned local lists with full search and management, plus Memory RWX Guardian policies (<code>memory_policy.json</code>) for legitimate JIT engines or developer tools.</p></div>
-          <div class="card"><h3>Community whitelist &amp; blacklist</h3><ul class="clean">
-            <li>Downloads verified feeds from <a href="https://github.com/DonTranQuiL/verum-protect" target="_blank" rel="noopener noreferrer">DonTranQuiL/verum-protect</a> (whitelist auto-sync is Pro).</li>
-            <li><b>Hash-only rule:</b> community whitelist entries count only when the file's SHA-256 matches — never by path or wildcard.</li>
-            <li>Windows LOLBins are never auto-trusted or uploaded.</li>
-            <li>Core Windows binaries (<code>svchost.exe</code>, <code>explorer.exe</code>, <code>lsass.exe</code>…) can never be blocked by a community feed; name-only entries are treated conservatively.</li></ul></div>
-        </div>
-        <p class="note"><strong>How the community feed is verified:</strong> before a community whitelist submission is published, the <a href="https://github.com/DonTranQuiL/verum-protect" target="_blank" rel="noopener noreferrer">community feed repository</a> checks it against four scanners — CIRCL, VirusTotal, Hybrid Analysis and MalwareBazaar — and only entries that pass every scan are added. That four-scanner gate runs on the feed, not inside the app. The app's own scanning uses VirusTotal (with your key), CIRCL and a MalwareBazaar hash cache alongside its local engines.</p>
-      </div>
-    </section>
-
-    <!-- 6-8 SHIELDS -->
-    <section id="shields">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">06–08 · Live Shields</span><h2>Omega-Sentinel, Hyperion and Aether-Zero</h2>
-        <p>Three generations of live shields, grouped under AEGIS Forensics → Live Shields.</p></div>
-
-        <details class="acc" open><summary><span>Omega-Sentinel v6 — Binary X-Ray &amp; Live Auto-Guard<span class="sub">Polyglot detection, watched folders, ghost-thread sweep, 6-shield self-test</span></span></summary>
-          <div class="body"><div class="grid c2">
-            <div><h4>Binary X-Ray deep file inspector <span class="muted">(manual: Free · Live Auto-Guard: Pro)</span></h4><p>Inspects any file type — executables, images, documents (PDF, DOCX), HTML/SVG and ZIP archives — for:</p><ul>
-              <li><b>Polyglot / file-in-file implants:</b> embedded PE/MZ headers, ZIP/RAR archives, PowerShell or scripts hidden inside images or PDFs.</li>
-              <li><b>PE anomalies &amp; hollowing DNA:</b> simultaneous write+execute sections, extreme Shannon-entropy packing, suspicious overlays and injection import tables.</li>
-              <li><b>HTML smuggling &amp; archive X-Ray:</b> Base64/Blob download smuggling in HTML/SVG, and inspection inside ZIP archives without extracting them.</li></ul></div>
-            <div><h4>Live Auto-X-Ray watched folders (Pro)</h4><p>Continuously monitors Downloads and Email Attachments by default, with one-click toggles for Desktop, Documents, Pictures and any folder you add. Files are scanned as they land, with an auto-fading “Verified Clean” desktop toast if safe, or a persistent interactive alert if an implant is found — even when the app is minimized.</p>
-              <h4>Ghost-Thread &amp; stealth sweep (Pro)</h4><p>Hunts unbacked executable memory threads, orphaned injection stubs and hidden implants across active processes on demand.</p>
-              <h4>6-Shield red-team self-test (Pro)</h4><p>Benign, non-destructive probes across YARA, Binary X-Ray, Canary/Ransomware, LOLBin, Memory/Hardening and Network/Companion to confirm every sensor is firing.</p></div>
-          </div></div></details>
-
-        <details class="acc" open><summary><span>Hyperion v7 — active defense shields<span class="sub">Four toggleable shields with live status cards</span></span></summary>
-          <div class="body"><ol class="num cols2">
-            <li><b>DPAPI Credential Enclave Lock (Pro)</b> — monitors unauthorized access to Windows DPAPI master keys and browser credential/cookie vaults (Login Data, Local State, Cookies) by non-browser processes.</li>
-            <li><b>hVNC Ghost-Desktop Hunter (Pro)</b> — enumerates Windows stations and desktop handles (<code>EnumDesktopsW</code>) to detect hidden secondary desktops used by Hidden-VNC remote-access trojans.</li>
-            <li><b>Time-Travel document snapshots (Pro capture / always-free restore)</b> — local versioned shadow snapshots of important documents before suspicious modification, with one-click rollback from the Time-Travel Snapshots Drawer. Restoring your own snapshots stays available in the Free Edition.</li>
-            <li><b>BadUSB keystroke-burst firewall &amp; synthetic input guard (Pro)</b> — detects superhuman keystroke injection bursts from USB Rubber Ducky / BadUSB implants and unauthorized synthetic input (<code>SendInput</code> abuse).</li>
-          </ol></div></details>
-
-        <details class="acc" open><summary><span>Aether-Zero v8 &amp; v9 — Anti-AitM, AI-era cognitive firewall &amp; enterprise SOC<span class="sub">Pro</span></span></summary>
-          <div class="body">
-            <h4>Identity, session &amp; TLS fortress (v8)</h4>
-            <ul>
-              <li><b>Anti-AitM hardware-key session fortress:</b> protects high-value accounts (Microsoft/Xbox, Google, banks, custom domains) against adversary-in-the-middle reverse-proxy phishing that steals session cookies even after a FIDO2 key tap.</li>
-              <li><b>OAuth device-code, consent &amp; homoglyph shield:</b> flags fake device-code login traps, rogue multi-tenant consent URLs and Unicode/punycode lookalike domains.</li>
-              <li><b>CDP debugger &amp; TokenBroker audit:</b> detects unauthorized Chrome DevTools Protocol remote-debugging flags and audits Windows TokenBroker (AAD/MSA) credential-theft vectors.</li>
-              <li><b>TLS chain &amp; root-CA pinning auditor:</b> inspects certificate chains for rogue locally installed MITM root CAs and issuer anomalies.</li>
-              <li><b>Browser extension Deep-X-Ray &amp; SHA-256 pinning:</b> hashes extensions so silent supply-chain updates or side-loaded swaps raise an alert.</li>
-            </ul>
-            <h4>AI-era cognitive firewall, BYOVD &amp; kill-chain labs (v9)</h4>
-            <ul>
-              <li><b>ClickFix social-engineering defense:</b> stops fake “Verify you are human — press Win+R and Ctrl+V” lures before commands run.</li>
-              <li><b>Prompt-X-Ray:</b> scans text, documents and clipboard payloads for hidden Unicode Tag characters (U+E0000–U+E007F) and zero-width prompt injections aimed at AI assistants.</li>
-              <li><b>RAM-only corporate secret DLP:</b> watches for clipboard leaks of AWS keys, GitHub tokens, PEM private keys, JWTs and API secrets, processed only in volatile RAM with no secret logging.</li>
-              <li><b>BYOVD driver radar:</b> audits loaded kernel drivers against known Bring-Your-Own-Vulnerable-Driver blocklists.</li>
-              <li><b>5-layer script deobfuscator:</b> unwinds nested Base64, GZip/Deflate, XOR, Hex/CharCode and PowerShell backtick/format-string layers.</li>
-              <li><b>Interactive SVG kill-chain process tree:</b> visual parent → child → command → network/file attack graph.</li>
-              <li><b>Windows Hello biometric gate:</b> require PIN, fingerprint or face confirmation before sensitive vault, policy or security-disable actions.</li>
-              <li><b>Zero-trust policy lock &amp; WORM Merkle audit ledger:</b> tamper-evident hash-chained JSONL audit log (<code>verum_audit_ledger.jsonl</code>).</li>
-              <li><b>Compliance &amp; deployment exports:</b> CEF (SIEM), STIX 2.1 and executive HTML forensic reports, plus a corporate GPO / Firefox enterprise policy generator.</li>
-            </ul>
-          </div></details>
-      </div>
-    </section>
-
-    <!-- 9 BROWSER -->
-    <section id="browser" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">09 · Browser companion</span><h2>Cross-browser offline companion (v1.2.0)</h2>
-        <p>Shipped inside every installation (<code>C:\Program Files\Verum Protect\browser-companion\</code>) with a one-click “Open Companion Extension Folder” button.</p></div>
-        <div class="grid c3">
-          <div class="card"><h3>Seven browsers</h3><p>Google Chrome, Microsoft Edge, Brave, Opera, Opera GX, Vivaldi and Mozilla Firefox (Manifest V3).</p></div>
-          <div class="card"><h3>One-time UI pairing</h3><p>The extension requests a pairing session and shows a 6-digit verification code that you approve in the desktop UI. The CSPRNG session token stays in the browser's <code>chrome.storage.local</code>, and companion requests are pinned to that exact verified extension origin — never a wildcard.</p></div>
-          <div class="card"><h3>Live browser defenses</h3><ul class="clean">
-            <li><b>Local hard-blocker</b> for user-blacklisted phishing/malicious domains; website blocks stay local and never go to the file-hash community blacklist.</li>
-            <li><b>OAuth / AitM warning banner</b> on suspicious authentication reverse proxies and homoglyph domains.</li>
-            <li><b>Browser-in-the-Browser detector</b> for fake HTML/CSS login modals imitating Google/Microsoft/Apple sign-in popups.</li>
-            <li><b>Fake-CAPTCHA push-notification trap blocker</b> for “Click Allow to prove you are not a robot” scams.</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10 + 11 BANKING / AIRLOCK -->
-    <section id="banking">
-      <div class="wrap grid c2">
-        <div id="banking-card">
-          <div class="sec-head"><span class="sec-num">10 · Safe Banking</span><h2>Safe Banking &amp; crypto payment vault</h2><p>Included in Free &amp; Pro.</p></div>
-          <div class="card"><h3>Automatic Gold Payment Frame</h3><p>When the active browser opens a recognized banking portal, payment gateway or crypto exchange (customizable with keywords in Settings), Verum Protect shows a visual Gold Vault Border and raises clipboard crypto-clipper protection and keystroke-spyware radar.</p>
-          <h3>Quick-launch protected portal</h3><p>One-click launchers for major banks and exchanges, opened from the unprivileged UI via validated <code>ShellExecuteW</code> with no <code>cmd.exe</code>.</p></div>
-        </div>
-        <div id="airlock">
-          <div class="sec-head"><span class="sec-num">11 · Privacy &amp; Cookies</span><h2>Hardware privacy airlock &amp; cookie enclave guard</h2><p>Included in Free &amp; Pro.</p></div>
-          <div class="card"><ul class="clean">
-            <li><b>Capture devices:</b> lists physical and virtual cameras and microphones with live status and hardware airlock controls.</li>
-            <li><b>ConsentStore access radar:</b> real-time audit of which apps have accessed, or are accessing, your webcam or microphone.</li>
-            <li><b>Secured browser cookie enclaves:</b> inspects and guards cookie/credential storage across Chromium and Firefox profiles against silent infostealer reads.</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 12 AEGIS -->
-    <section id="aegis" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">12 · AEGIS Forensics</span><h2>21 deep host forensics modules across 5 domains</h2>
-        <p>A two-tier domain switcher (five domains with a child pill bar) and a live host telemetry strip showing Host &amp; OS, CPU &amp; Load, Memory Footprint and System Uptime.</p></div>
-        <div class="grid c3">
-          <div class="card"><span class="tag">Domain 1</span><h3>Live Shields</h3><ol class="num" style="margin-top:.5rem">
-            <li><b>Omega-Sentinel v6 &amp; Hyperion v7</b> — Binary X-Ray dropzone, watched-folder pills, Ghost-Thread Hunter, 6-shield self-test, Hyperion shields and Time-Travel snapshots drawer.</li>
-            <li><b>Aether-Zero v8 &amp; v9</b> — Anti-AitM identity fortress, OAuth/TLS/extension pinning, cognitive firewall, BYOVD radar, deobfuscator, kill-chain tree, Windows Hello gate, WORM ledger and SIEM/GPO exports.</li>
-            <li><b>USB Sentinel</b> — USB device history, mounted volume inspection and hardware policy controls.</li></ol></div>
-          <div class="card"><span class="tag">Domain 2</span><h3>Memory &amp; Execution</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 3">
-            <li><b>Hardening &amp; AMSI/ETW</b> — OS posture audit (DEP, ASLR, Defender/Firewall state, AMSI/ETW integrity).</li>
-            <li><b>Process DNA</b> — live process table with lineage, Authenticode checks, CPU/RAM metrics and forensic actions.</li>
-            <li><b>Execution Integrity</b> — SHA-256 continuity tracking of active executables.</li>
-            <li><b>Behavioral Baseline</b> — path risk-zone classification and anomaly scoring.</li></ol></div>
-          <div class="card"><span class="tag">Domain 3</span><h3>System &amp; Persistence</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 7">
-            <li><b>Scheduled Tasks</b> — full enumeration highlighting hidden, unsigned or script-launching triggers.</li>
-            <li><b>Services &amp; Drivers</b> — inventory of services and kernel drivers with paths, start types and signature checks.</li>
-            <li><b>Persistence</b> — Run keys, Startup folders, Winlogon and common autostart locations.</li>
-            <li><b>Users &amp; Hosts File</b> — local user/administrator group audit and live hosts-file integrity.</li>
-            <li><b>OS Events</b> — Event Log viewer with System, Application and Security (Admin) tabs.</li></ol></div>
-          <div class="card"><span class="tag">Domain 4</span><h3>Network &amp; Browser</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 12">
-            <li><b>Network &amp; Exposure</b> — TCP/UDP connections, listening ports, remote IPs and owning PIDs, with one-click IP blocking.</li>
-            <li><b>DNS Cache &amp; ARP</b> — resolver cache and ARP neighbor table, spotting ARP spoofing / MITM gateways.</li>
-            <li><b>Browser Extensions</b> — cross-browser manifest auditor flagging high-privilege permissions.</li>
-            <li><b>AEGIS Mesh</b> — local cryptographic node identity, posture summary and peer advisory telemetry.</li></ol></div>
-          <div class="card"><span class="tag">Domain 5</span><h3>Forensics &amp; Labs</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 16">
-            <li><b>Deception Lab</b> — manage and verify Canary Ransomware Trap decoy files.</li>
-            <li><b>Evidence Graph</b> — correlated view linking alerts, processes, files and indicators.</li>
-            <li><b>Time Machine</b> — full host snapshots and side-by-side “What Changed?” diffs.</li>
-            <li><b>Host Integrity</b> — SHA-256 baselines of critical system and application files.</li>
-            <li><b>Rule Lab</b> — inspect detection policies and YARA rules, and test custom expressions safely.</li></ol></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 13 KERNEL -->
-    <section id="kernel">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">13 · Kernel &amp; Engine</span><h2>Kernel telemetry, SYSTEM service &amp; deep YARA engine</h2></div>
-        <div class="grid c2">
-          <div class="card"><h3>SYSTEM service &amp; Microsoft Sysmon bridge</h3><p>Live status of <code>VerumProtectSvc</code> and the native kernel ETW sensor (process, file and DNS events). The optional one-click Sysmon bridge downloads the official <code>Sysmon.zip</code> from <code>download.sysinternals.com</code>, verifies Microsoft's Authenticode signature before installation, and streams process-injection, raw-disk and credential-access telemetry into Verum Protect.</p></div>
-          <div class="card"><h3>Kernel WFP IP blocker</h3><p>Create and manage Windows Filtering Platform firewall IP blocks from the console to cut off malicious C2 endpoints at the kernel network stack. A live scrolling stream shows kernel ETW, Sysmon and WFP events.</p></div>
-          <div class="card"><h3>Deep YARA inspector &amp; 25+ signed rules</h3><p>Rules ship in <code>verum_rules.vpack.json</code> and are verified on load against the dedicated Rules-Only Ed25519 public key; unsigned <code>.json</code> files in <code>yara_rules/</code> are rejected. Coverage includes EICAR verification, Chromium/Firefox/Python cookie stealers, Discord/Telegram exfiltrators, crypto-wallet stealers, AMSI/ETW bypasses, LSASS dumpers, ransomware shadow-copy wipers and ransom notes, injection chains, keyloggers, PowerShell stagers, ClickFix HTA droppers, security-tamper scripts, C2 beacons, reverse shells, hidden scheduled tasks, BYOVD drivers, clipboard clippers, UAC bypasses, WMI persistence and rootkit droppers.</p></div>
-          <div class="card"><h3>Public threat intelligence feeds</h3><p>Optional periodic sync of curated public malicious hash, phishing domain, botnet C2 IP (FeodoTracker) and malicious IP (IPsum) feeds — GET-only, with no local data sent.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 14 VAULT -->
-    <section id="vault" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">14 · Verum Vault</span><h2>Post-quantum encryption suite</h2>
-        <p>Built on standard, peer-reviewed cryptographic primitives with no custom ciphers, and with RAM-pinned (<code>VirtualLock</code>) and <code>ZeroizeOnDrop</code> key lifecycle management. <span class="verified">Verified in internal testing</span></p></div>
-        <div class="grid c3">
-          <div class="card"><h3>Password KDF: Argon2id</h3><p>Argon2id v0x13 with fresh 32-byte <code>OsRng</code> salts. At the default PIM of 2 it uses <strong>72 MiB</strong> of memory; PIM 0–1 use 64 MiB, and the cost scales with PIM up to <strong>128 MiB</strong>.</p></div>
-          <div class="card"><h3>Post-quantum hybrid keyfiles</h3><p>NIST FIPS 203 <strong>ML-KEM-1024 + X25519</strong> hybrid key encapsulation combined with domain-separated BLAKE3 (<code>VERUM-VAULT-PQC-KEM-v1</code>), fully local with no cloud escrow. Your own files (photos, PDFs, audio) can be mixed in as additional keyfiles.</p></div>
-          <div class="card"><h3>Key handling</h3><p>Keys are pinned in RAM and zeroized when dropped. Key material is designed never to be written to disk in plaintext.</p></div>
-        </div>
-
-        <h3 style="margin-top:1.6rem">Seven authenticated cipher cascades</h3>
-        <div class="tablewrap"><table>
-          <thead><tr><th>#</th><th>Cascade</th><th>Notes</th></tr></thead>
-          <tbody>
-            <tr><td>1</td><td><code>XChaCha20-Poly1305</code></td><td>Primary AEAD, 192-bit <code>OsRng</code> nonces</td></tr>
-            <tr><td>2</td><td><code>AES-256-GCM</code></td><td>Hardware-accelerated AES-NI AEAD</td></tr>
-            <tr><td>3</td><td><code>AES-256 → Twofish-256</code></td><td>+ BLAKE3 keyed MAC</td></tr>
-            <tr><td>4</td><td><code>AES-256 → Serpent-128</code></td><td>+ BLAKE3 keyed MAC</td></tr>
-            <tr><td>5</td><td><code>Twofish-256 → Serpent-128</code></td><td>+ BLAKE3 keyed MAC</td></tr>
-            <tr><td>6</td><td><code>AES-256 → Twofish-256 → Serpent-128</code></td><td>Triple cascade + BLAKE3 keyed MAC</td></tr>
-            <tr><td>7</td><td><code>XChaCha20 → AES-256 → Serpent-128</code></td><td>Hybrid triple cascade + BLAKE3 keyed MAC</td></tr>
-          </tbody></table></div>
-        <p class="muted" style="font-size:.88rem;margin-top:.5rem">Cascade layers use independent subkeys derived via <code>blake3::derive_key</code>. The Serpent layers use Serpent-128.</p>
-
-        <h3 style="margin-top:1.6rem">Six Verum Vault workspaces</h3>
-        <div class="grid c2">
-          <div class="card"><span class="tag free">Unlocking always free · creation Pro</span><h3>1. Mounted Vaults &amp; Explorer</h3><ul class="clean">
-            <li><b>No plaintext markers:</b> containers carry no plaintext magic bytes, headers or length fields, so a container can have any neutral name or extension.</li>
-            <li><b>Encrypted virtual filesystem:</b> hides filenames, directory structures, metadata and unused free space; browse, upload, preview and extract files, or mount as a virtual drive letter.</li>
-            <li><b>Automatic anti-seizure lock:</b> dismounts vaults, zeroizes RAM keys and clears the clipboard on sleep/hibernate/lid close, Windows lock screen, idle timeout (default 30 min) or USB kill-cord removal.</li>
-            <li><b>3-pass quick-wipe of volume headers:</b> emergency button overwrites the 128 KiB header area with three passes of fresh <code>OsRng</code> noise and flushes to disk in under 15 ms, leaving uniform random-looking bytes.</li></ul></div>
-          <div class="card"><span class="tag pro">Pro</span><h3>2. Create Container &amp; Hidden Volume</h3><ul class="clean">
-            <li><b>Full CSPRNG pre-fill:</b> every byte of a new container (headers, outer space and hidden extent) is filled with uniform <code>OsRng</code> noise at creation.</li>
-            <li><b>Plausible-deniability hidden volumes:</b> a hidden volume inside the free-space extent of an outer decoy container, with its own password, PIM and keyfile. Internal statistical tests check identical size, no markers, Shannon entropy above 7.999 bits/byte and a uniform chi-square distribution. <span class="verified">Verified in internal testing</span></li>
-            <li><b>Duress password slot:</b> a third password that opens a realistic clean decoy volume or shreds volume headers under coercion.</li>
-            <li><b>Volume tools:</b> online volume expander, encrypted header recovery backup, and instant 4 KB header re-seal to rotate password, PIM or ML-KEM-1024 keyfile without re-encrypting the data.</li></ul></div>
-          <div class="card"><span class="tag free">Decryption always free · encryption Pro</span><h3>3. File &amp; Folder Vault (.verumf)</h3><p>Encrypt or decrypt individual files or entire nested folder trees into authenticated <code>.verumf</code> archives that hide every internal filename and directory structure.</p></div>
-          <div class="card"><span class="tag pro">Pro</span><h3>4. ML-KEM-1024 Keyfiles</h3><p>Generate, inspect, back up and manage local ML-KEM-1024 + X25519 <code>.verumkey</code> files with no cloud dependency, plus a local ML-KEM-1024 Recovery Key Sealer and the Verum Rescue Kit Exporter for offline disaster recovery. Keep keyfiles on separate, protected media.</p></div>
-          <div class="card"><span class="tag pro">Pro</span><h3>5. Dual-Boot OS &amp; USB</h3><ul class="clean">
-            <li>Inspect physical disks and partitions, and create full-USB encrypted vaults.</li>
-            <li><b>Fail-closed pre-flight:</b> detects Secure Boot and BitLocker before touching anything and blocks installation cleanly if either is active, avoiding a BitLocker recovery lockout.</li>
-            <li><b>Non-destructive boot architecture:</b> never overwrites Windows <code>{bootmgr}</code> or <code>\EFI\BOOT\BOOTX64.EFI</code>; installs a dedicated neutral UEFI entry (“UEFI OS Loader”) and backs up the original GPT (<code>GPT_ORIGINAL.bak</code>) for clean restoration via Restore Bootloader or the uninstaller.</li>
-            <li>Option A: single-OS pre-boot protection · Option B: dual-boot hidden OS with GPT masking · Option C: Quantum Slice Pool.</li></ul></div>
-          <div class="card"><span class="tag pro">Pro</span><h3>6. 7-Cascade Hardware Benchmark</h3><p>Benchmarks throughput (MB/s) of all seven authenticated cipher cascades on your CPU (AES-NI / AVX2), so you can balance speed and defense in depth.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 15 SHREDDER -->
-    <section id="shredder">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">15 · Forensic Shredder</span><h2>Forensic shredder &amp; metadata scrubber</h2>
-        <p>A live storage telemetry header shows the active OS drive (safety locked), secondary storage, sanitization engine and safety enforcer.</p></div>
-        <div class="grid c4">
-          <div class="card"><span class="tag pro">Pro</span><h3>Secondary disk / USB / SD obliteration</h3><p>Sanitizes secondary drives, SSDs, USB sticks and SD cards with 1-pass NIST SP 800-88 BLAKE3-XOF or multi-pass DoD 5220.22-M. The active OS boot drive (<code>C:\</code>) is hard-locked against accidental destruction, and typing <code>OBLITERATE</code> is required.</p></div>
-          <div class="card"><span class="tag free">Free &amp; Pro</span><h3>File &amp; folder shredder</h3><p>Overwrites every byte in place with cryptographic noise (1-pass NIST or 3-pass DoD 5220.22-M + noise), flushes, truncates to 0 bytes, renames three times to random hex strings to scrub NTFS <code>$MFT</code> filename history, then unlinks.</p></div>
-          <div class="card"><span class="tag pro">Pro</span><h3>Free-space &amp; remnant wiper</h3><p>Streams BLAKE3-XOF cryptographic noise across unallocated space on a selected drive (full wipe or custom MB cap) so deleted files cannot be carved back.</p></div>
-          <div class="card"><span class="tag free">Free &amp; Pro</span><h3>Metadata scrubber</h3><p>Strips GPS coordinates, camera serial numbers, XMP/IPTC tags, PNG text/timestamp chunks, WAV broadcast/ID3 headers and PDF Author/Creator fields, fully offline, in place or to a <code>_clean</code> copy.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 16 APEX -->
-    <section id="apex" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">16 · Apex Guard</span><h2>Verum Apex Guard v2 — journalist &amp; zero-trust suite</h2><p>Pro.</p></div>
-        <div class="grid c4">
-          <div class="card"><h3>Physical USB kill-cord</h3><p>Tether an ordinary USB drive as a dead-man's switch. If it is pulled, Verum responds within 600 ms: <b>Level 1</b> dismounts vaults, zeroizes RAM keys and wipes the clipboard; <b>Level 2</b> adds OS lock screen and emergency network blackout; <b>Level 3</b> adds configured rapid-response actions.</p></div>
-          <div class="card"><h3>Evil-maid attestation &amp; BadUSB guard</h3><p>Cryptographic baselines of the EFI System Partition and hardware topology alert you if the laptop was physically tampered with while unattended.</p></div>
-          <div class="card"><h3>Honey-file tripwires &amp; cam/mic guard</h3><p>Deploy canary tripwire documents in any folder, alongside live webcam/microphone access alerts.</p></div>
-          <div class="card"><h3>Shamir's Secret Sharing</h3><p>M-of-N splitting over GF(256): split a passphrase, seed or recovery key into N shards; any M reconstruct it, and M−1 reveal nothing about it.</p></div>
-          <div class="card"><h3>Steganographic Ghost Vault</h3><p>Conceals encrypted payloads with no magic bytes inside ordinary PNG, WAV or BMP carrier files.</p></div>
-          <div class="card"><h3>Post-quantum dead-drop (.verumdrop)</h3><p>One-way post-quantum encrypted messages or files sealed to a recipient's ML-KEM-1024 public key, with no shared password needed beforehand.</p></div>
-          <div class="card"><h3>RAM cold-boot panic &amp; network isolation</h3><p>One-click zeroization of volatile vault buffers plus instant emergency network blackout during an active intrusion.</p></div>
-          <div class="card"><h3>Air-gapped QR recovery cards</h3><p>Offline pure-Rust QR generator for printable paper recovery cards for <code>.verumkey</code> hashes, Shamir shards and emergency keys.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 17 GENESIS -->
-    <section id="genesis">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">17 · Genesis Lab</span><h2>Verum Genesis Lab — advanced cryptographic suite</h2>
-        <p>Security tools that run entirely on your device, with zero cloud dependencies. Sealing is Pro; unsealing and decoding stay free. Fully offline, pure Rust.</p></div>
-        <figure class="shot">
-          <picture><source srcset="../assets/verum/genesis-lab.webp" type="image/webp"><img src="../assets/verum/genesis-lab.webp" width="1909" height="1002" alt="Verum Genesis Lab screen showing the ultrasonic air-gap key beam, offline time-lock capsule, keystroke-DNA biometric lock and 8-reality chameleon vault panels"></picture>
-          <figcaption>Verum Genesis Lab: air-gap sound key beam, time-lock capsule, keystroke-DNA lock and chameleon vault.</figcaption>
-        </figure>
-        <div class="grid c3" style="margin-top:1.2rem">
-          <div class="card"><span class="tag">VSONIC1 · Hamming(7,4)</span><h3>Ultrasonic / acoustic air-gap key beam</h3><p>Transmit encrypted keys, Shamir shards or short secrets between two air-gapped laptops purely via sound waves — audible sci-fi modem (1.8 / 3.0 kHz) or near-ultrasonic mode, with live speaker broadcast and WAV export/decode. No Wi-Fi, Bluetooth, USB or camera.</p></div>
-          <div class="card"><span class="tag">VTIMELOCK1 · MIT RSW</span><h3>Offline time-lock capsule</h3><p>Seals files or secrets to the future with a Rivest–Shamir–Wagner time-lock puzzle based on sequential modular squaring, with crash-safe <code>.ckpt</code> pause/resume checkpoints. Opening needs real sequential computation that cannot be parallelized across GPUs. Offered as a time-lock demonstration and convenience feature.</p></div>
-          <div class="card"><span class="tag">VTYPEDNA1</span><h3>Keystroke-DNA biometric lock</h3><p>Binds encryption not only to what you type but how you type it, combining your passphrase with your typing flight-time and dwell-time rhythm through a cryptographic fuzzy extractor.</p></div>
-          <div class="card"><span class="tag">VCHAMELEON1</span><h3>Holographic 8-reality chameleon vault</h3><p>Packs 1 to 8 independent encrypted realities inside a single uniform container with no magic bytes; each passphrase unlocks only its own reality, with no structural trace of how many others exist.</p></div>
-          <div class="card"><span class="tag">Workspace</span><h3>Zero-disk phantom RAM workspace</h3><p>An ephemeral scratchpad and file workspace that exists only in RAM and is never written to disk, with an instant <code>3× ESC</code> incinerate panic wipe.</p></div>
-          <div class="card"><span class="tag">Entropy</span><h3>Physical chaos entropy forge</h3><p>Mixes the OS CSPRNG with hardware timing jitter and optional mouse/physical entropy via BLAKE3-XOF to generate cryptographic keys and diceware passphrases.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 18 SINGULARITY -->
-    <section id="singularity" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">18 · Singularity Lab</span><h2>Verum Singularity Lab — quantum &amp; biometric cryptographic suite</h2>
-        <p>Sealing is Pro; unsealing and verifying stay free. Fully offline, pure Rust.</p></div>
-        <div class="grid c3">
-          <div class="card"><span class="tag">.fasta</span><h3>Synthetic DNA cryptographic vault</h3><p>Encodes authenticated ciphertext into biochemically valid A/C/G/T DNA sequences with balanced ~50% GC content, no homopolymer runs and mutation-tolerant error correction, for archival storage or DNA synthesis pipelines.</p></div>
-          <div class="card"><span class="tag">Naor–Shamir (2,2)</span><h3>Optical Mirage visual cryptography</h3><p>Splits a secret image or recovery text into two random black-and-white transparency shares. Each share alone is random noise; stacking the two reveals the secret to the human eye, with no computer needed.</p></div>
-          <div class="card"><span class="tag">.verumsoul</span><h3>Silicon PUF hardware-soul lock</h3><p>Binds encrypted data to the machine's hardware identity, with no key stored on disk, so it can be decrypted only on the originating PC.</p></div>
-          <div class="card"><span class="tag">Honey-style · experimental</span><h3>Honey-style decoy capsule</h3><p>A decoy-output, honey-style capsule: a wrong password yields a plausible-looking fake secret instead of a decryption error, so an offline attacker gets no clear wrong-password signal. Experimental research feature.</p></div>
-          <div class="card"><span class="tag">.verumspace</span><h3>Passive Wi-Fi / RF room geofence lock</h3><p>Locks a file to the ambient Wi-Fi BSSID/RF fingerprint of a physical room, using Shamir M-of-N threshold tolerance — no GPS and no internet.</p></div>
-          <div class="card"><span class="tag">VPROOF1 · VBURN1</span><h3>Zero-knowledge witness proof &amp; burn-after-N-reads</h3><p>Prove possession of a secret or document hash to a third party without revealing it (Schnorr-style proof), and seal a capsule with a strict read counter that destroys its header after the allowed number of reads.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 19 SOC -->
-    <section id="soc">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">19 · SOC AI Analyst</span><h2>SOC AI Analyst &amp; multi-factor AI autopilot</h2><p>Pro, fully bring-your-own-key and opt-in.</p></div>
-        <div class="grid c3">
-          <div class="card"><h3>Flexible providers</h3><p>Connect to OpenRouter or any OpenAI-compatible cloud endpoint, or run fully locally and air-gapped with Ollama / LM Studio (<code>http://127.0.0.1:11434/v1</code>).</p></div>
-          <div class="card"><h3>Live host telemetry context</h3><p>Attach sanitized process trees, detections, network exposure or Binary X-Ray findings to a forensic chat session to investigate suspicious activity in plain language.</p></div>
-          <div class="card"><h3>Multi-factor autopilot triage</h3><ul class="clean">
-            <li><b>Auto-quarantine:</b> optionally lets AI quarantine high-confidence malicious detections.</li>
-            <li><b>Signed-benign auto-accept:</b> resolves false positives only when several independent proofs align: valid Authenticode signature, non-LOLBin check, and AI confidence above your threshold (75–99%, default 80%).</li>
-            <li><b>No forced cloud use:</b> without an API key, no AI calls are made and the local engines and Local Risk Advisor take over.</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 20 SETTINGS -->
-    <section id="settings" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">20 · Settings</span><h2>Appearance, 10 UI shells, 26 languages, feeds &amp; integrations</h2>
-        <p>Every visual, behavioral, privacy and integration preference is under your control.</p></div>
-
-        <h3>10 UI shells</h3>
-        <div class="tablewrap"><table>
-          <thead><tr><th>Tier</th><th>Shell</th><th>Theme &amp; layout</th></tr></thead>
-          <tbody>
-            <tr><td>Core (Free)</td><td>Classic Default</td><td>Original 18-item sidebar, Bento Command Deck, 2-tier AEGIS Forensics, all Vault &amp; Lab tabs.</td></tr>
-            <tr><td>Core (Free)</td><td>Aegis Command Deck</td><td>Obsidian &amp; emerald frameless 7-blade tactical deck with 3D Aegis Defense Core and live AI triage.</td></tr>
-            <tr><td>Core (Free)</td><td>Singularity Core</td><td>Zero-gravity plasma wing-arcs tethered by glowing filaments to a 3D liquid-energy core.</td></tr>
-            <tr><td>Core (Free)</td><td>Valkyrie Tactical HUD</td><td>Aerospace gunmetal &amp; amber cockpit cartridges, altitude arcs and 3D laser defense dome.</td></tr>
-            <tr><td>Core (Free)</td><td>Celestial Monolith</td><td>Arctic white &amp; champagne-gold titanium wings, recessed vault chamber and sapphire core (light).</td></tr>
-            <tr><td>Collector's (Pro)</td><td>Sovereign Tourbillon</td><td>Forged carbon fiber, brushed rose-gold, ruby pivots and a 3D mechanical skeleton tourbillon.</td></tr>
-            <tr><td>Collector's (Pro)</td><td>Neo-Edo Shogun</td><td>Obsidian lacquer, vermilion crimson and calligraphy around a 3D holographic samurai seal.</td></tr>
-            <tr><td>Collector's (Pro)</td><td>Helios Dyson Core</td><td>Eclipse-black obsidian and molten solar gold around a 3D blazing star in a Dyson lattice.</td></tr>
-            <tr><td>Collector's (Pro)</td><td>Sub-Zero Cryo-Core</td><td>Midnight blue and frosted cryo glass around a 3D levitating cryogenic processor.</td></tr>
-            <tr><td>Collector's (Pro)</td><td>Abyssal Sonar</td><td>Deep navy and bioluminescent teal with a 3D sweeping submarine sonar over a trench.</td></tr>
-          </tbody></table></div>
-        <p class="muted" style="font-size:.88rem">Switch shells instantly with no data loss: 5 core shells in Free &amp; Pro, 5 Collector's Edition 3D WebGL shells in Pro / Trial.</p>
-
-        <div class="grid c2" style="margin-top:1.2rem">
-          <div class="card"><h3>Live visual customizer</h3><ul class="clean">
-            <li><b>7 accent presets:</b> Theme Default, Emerald Protocol, Molten Amber, Cobalt Sentinel, Ultraviolet Plasma, Crimson Zero-Day, and Custom Hex (primary + secondary pickers).</li>
-            <li><b>Surface style:</b> Glassmorphism, Solid Tactical or High-Contrast.</li>
-            <li><b>Performance:</b> Balanced, High Fidelity, or Low-Power / Reduced Motion.</li>
-            <li><b>5 HUD layer toggles:</b> Cyber-Grid Backdrop, Scanlines Overlay, Ambient Aurora &amp; Core Glow, Bottom Micro-Telemetry &amp; Service Bar, Compact Card Density.</li></ul></div>
-          <div class="card"><h3>26 bundled offline languages</h3><p>Instant live switching with no restart, covering menus, headers, descriptions, placeholders, badges, dynamic views and modals, with RTL layout for Arabic, synced with the Setup Wizard choice.</p>
-            <div class="chips"><span>English</span><span>Nederlands</span><span>Deutsch</span><span>Français</span><span>Español</span><span>Português</span><span>Italiano</span><span>Polski</span><span>Čeština</span><span>Română</span><span>Magyar</span><span>Ελληνικά</span><span>Svenska</span><span>Norsk</span><span>Dansk</span><span>Suomi</span><span>Türkçe</span><span>Русский</span><span>Українська</span><span>العربية (RTL)</span><span>简体中文</span><span>繁體中文</span><span>日本語</span><span>한국어</span><span>Tiếng Việt</span><span>Bahasa Indonesia</span></div></div>
-          <div class="card"><h3>Behavior, notifications &amp; frames</h3><ul class="clean">
-            <li>Classic shell Dark / Light mode.</li>
-            <li>Desktop toast notifications on or muted.</li>
-            <li>Quiet bulk scan mode: one summary toast, findings queued in the Scan Review Queue.</li>
-            <li>AEGIS Safe Perimeter Frame: green corners + browser/banking frame, active browser &amp; banking window only, or disabled.</li>
-            <li>Quarantine auto-pruning after a set number of days (default 30).</li></ul></div>
-          <div class="card"><h3>Community threat feeds &amp; opt-in hash sharing</h3><ul class="clean">
-            <li>Use public GitHub whitelist (Pro): auto-trust files whose exact SHA-256 matches the community-verified feed.</li>
-            <li>Use public GitHub blacklist: sync verified malicious file-hash indicators.</li>
-            <li><b>Help the community (off by default):</b> opt-in only. Sends only sanitized <code>name|sha256</code> (signed non-LOLBin whitelist items) or <code>name|sha256</code> plus evidence (confirmed malware). Never sends raw paths, usernames, browser URLs or test entries; carries the license header, deduplicates HTTP 409 responses and refreshes an expired lease once.</li>
-            <li>Community gateway: <code>https://protect-gate.verumvault.nl</code>.</li></ul></div>
-          <div class="card"><h3>AI, banking, VirusTotal, Discord &amp; migration</h3><ul class="clean">
-            <li>AI API base URL (default OpenRouter; local Ollama / LM Studio supported), API key and model ID, stored in the ACL-locked database.</li>
-            <li>Autopilot AI auto-quarantine and multi-factor auto-accept with minimum confidence (75–99%).</li>
-            <li>Custom protected banking &amp; crypto keywords for the Gold Frame.</li>
-            <li>Optional VirusTotal API key for on-demand SHA-256 lookups.</li>
-            <li>Optional Discord webhook for forwarding critical alerts to a private channel.</li>
-            <li>One-click import of legacy backup configurations.</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 21 LICENSING -->
-    <section id="licensing">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">21 · Licensing &amp; updates</span><h2>Zero-PII Ed25519 licensing, tiers &amp; signed delta updater</h2></div>
-        <div class="grid c3">
-          <div class="card"><span class="tag">Trial</span><h3>14-day free trial</h3><p>Full Pro unlocked. Starts online with no signup (one per PC hardware ID) to try every Pro module, lab and Collector's Edition theme.</p></div>
-          <div class="card"><span class="tag free">Forever free</span><h3>Free Edition</h3><p>Graceful fallback when the trial ends, supported by an official Forever-Free license via <code>license-gate.verumvault.nl</code> (refreshed within its 30-day lease). You never lose core real-time protection, Safe Banking, the browser companion, file shredder, metadata scrubber, or the ability to unlock and decrypt any existing Verum Vault container, <code>.verumf</code> file, Time-Travel snapshot or Genesis/Singularity capsule.</p></div>
-          <div class="card"><span class="tag pro">Pro</span><h3>Verum Protect Pro</h3><p>Activate online with an opaque activation code, or paste an offline Ed25519-signed <code>VLIC1</code> license key for fully air-gapped machines.</p></div>
-        </div>
-        <div class="grid c2" style="margin-top:1rem">
-          <div class="card"><h3>Zero-PII licensing</h3><ul class="clean">
-            <li>No accounts, no email, no name: an opaque <code>VLIC1</code> Ed25519-signed token bound to a one-way salted hardware hash.</li>
-            <li>Clock-rollback guard detects system clock tampering against signed server timestamps.</li>
-            <li>Dual-layer enforcement: Pro gates are enforced in the UI and cryptographically in the Rust service (HTTP 403); test/simulator controls are compiled out of production builds.</li></ul></div>
-          <div class="card"><h3>Pure-Rust Ed25519-verified delta updater</h3><ul class="clean">
-            <li>No batch scripts: updates are staged and swapped entirely in Rust.</li>
-            <li>Verifies the Ed25519 signature of the release manifest from DonTranQuiL/verum-protect, rejects downgrades and replayed manifests, and skips unchanged components by SHA-256.</li>
-            <li>Hardened single-handle swap: component-name allowlist, staging confined to the staging directory, hash-and-copy from one file handle, SHA-256 re-verified before and after atomic rename, and automatic rollback from backup if verification fails.</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 22 DEPLOYMENT -->
-    <section id="deployment" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">22 · Deployment</span><h2>Setup wizard, silent enterprise deployment &amp; clean uninstall</h2></div>
-        <div class="grid c3">
-          <div class="card"><h3>5-step offline setup wizard</h3><p>Windows installer and Linux <code>.run</code>. Fully offline, native dark title bar, CSS/SVG micro-animations, multi-language selector synced to the app, explicit opt-in review before enabling community feeds, and selectable options: core suite, shortcuts, Windows service, UEFI bootloader files, <code>.verum</code>/<code>.verumf</code>/<code>.verumkey</code> file associations and autostart.</p></div>
-          <div class="card"><h3>Silent enterprise flags</h3><ul class="clean">
-            <li>Silent install: <code>/S</code> (also <code>/SILENT</code>, <code>/VERYSILENT</code>).</li>
-            <li>Silent uninstall: <code>VerumUninstall.exe /S</code>; add <code>/PURGE</code> to remove <code>C:\ProgramData\VerumProtect\Data</code> while preserving user vaults unless explicitly deleted.</li></ul></div>
-          <div class="card"><h3>Clean uninstallation</h3><ul class="clean">
-            <li>Designed to restore the original GPT backup and any UEFI fallback loader before removing the Verum boot folder, in pure Rust (<code>mountvol</code> + <code>std::fs</code>), and to report failure with a non-zero exit code.</li>
-            <li>Stops and removes <code>VerumProtectSvc</code>, cleans registry associations and legacy <code>%LOCALAPPDATA%\CookieShield</code> / temporary BCD files, and removes locked binaries via <code>MoveFileExW</code> on reboot, with no elevated <code>cmd.exe</code>.</li>
-            <li>Every release publishes <code>SHA256SUMS.txt</code> for installers and delta components.</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 23 PRIVACY -->
-    <section id="privacy">
-      <div class="wrap">
-        <div class="sec-head"><span class="sec-num">23 · Privacy &amp; threat model</span><h2>Privacy commitment &amp; honest threat model</h2>
-        <p>Real security comes from verifiable engineering and honesty, not marketing hype.</p></div>
-        <div class="grid c3">
-          <div class="card"><h3>Reviewable outbound privacy core</h3><p>Every outbound network call (license register/verify, signed update checks, opt-in community feed downloads/submissions, optional VirusTotal/CIRCL/AI/Sysmon/public IOC feeds) is isolated in one small, reviewable crate, <code>crates/verum-privacy-outbound</code>, with no detection-engine logic, documented field by field in the outbound network manifest and privacy statement.</p></div>
-          <div class="card"><h3>No background tracking</h3><p>With optional cloud feeds and AI left off, Verum Protect and Verum Vault operate fully offline.</p></div>
-          <div class="card"><h3>Honest boundaries</h3><p>No software can defeat an attacker who already has live, unlocked access to your running session, a weak or known password, a pre-existing hardware keylogger, or a pre-existing Ring-0 rootkit. Verum Protect documents its limitations and on-disk artifacts openly.</p></div>
-        </div>
-        <p class="note">Security and privacy claims on this page are <span class="verified">Verified in internal testing</span>. An independent audit is planned. Verum Protect is closed source today; the outbound privacy crate is designed to be reviewable.</p>
-      </div>
-    </section>
-
-    <section id="verumvault" class="alt">
-      <div class="wrap vv">
-        <div>
-          <div class="vv-brand"><img src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="64px" width="64" height="64" alt="VerumVault logo"><div><h2>VerumVault</h2><span class="eyebrow">100% local. Zero upload.</span></div></div>
-          <h3 class="vv-tagline">Privacy tools that run on your device, not our servers.</h3>
-          <p>VerumVault is a free privacy toolbox that runs entirely in your own browser. It anonymises letters and documents (PDF, Word, text) before you share them with ChatGPT, Claude or Gemini, then puts the real data back on your device. No upload, no account.</p>
-          <div class="btnrow"><a class="btn primary" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">Open VerumVault ↗</a></div>
-        </div>
-        <div class="card">
-          <h3>Available now</h3>
-          <ul class="clean">
-            <li><b>Anonymiser in NL, EN, DE and IT:</b> names, BSN/ID &amp; tax numbers, IBANs, addresses, phone numbers and case numbers.</li>
-            <li><b><a href="https://verumvault.nl/geavanceerd" target="_blank" rel="noopener noreferrer">Advanced mode</a></b> for anonymising documents.</li>
-            <li><b><a href="https://verumvault.nl/veilig-versturen/" target="_blank" rel="noopener noreferrer">Veilig versturen</a></b>: peer-to-peer file sending with QR pairing, and offline .vvault sealing.</li>
-            <li><b>Install as an app (PWA)</b> on iOS and Android; works offline.</li>
-            <li><b><a href="https://verumvault.nl/blog/" target="_blank" rel="noopener noreferrer">GDPR/AVG blog</a></b> in four languages.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- VERUM FAMILY -->
-    <section id="family" class="alt">
-      <div class="wrap">
-        <div class="sec-head"><div class="family-heading"><img class="verum-logo" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="32px" width="32" height="32" alt=""><span class="sec-num">Verum product family</span></div><h2>More from Verum</h2>
-        <p>Verum Protect is the flagship of the Verum family.</p></div>
-        <div class="family-strip">
-          <div class="card"><div class="chips"><span class="badge">Beta — coming soon</span><span class="flag">Flagship</span></div><h3 style="margin-top:.6rem">Verum Protect &amp; Verum Vault</h3><p>Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</p><p class="muted">Commercial, licensed software.</p></div>
-          <div class="card entry soon"><span class="badge">Coming soon</span><h3 style="margin-top:.6rem">VerumNVR</h3><p>Privacy-first, local camera/NVR software. Zero telemetry.</p></div>
-          <div class="card entry soon"><span class="badge">Coming soon</span><h3 style="margin-top:.6rem">VerumFrame</h3><p>Privacy-first local screenshot tool that blurs sensitive details like cards and names automatically.</p><p class="muted">You choose what gets blurred. Fully local, no internet required.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="alt">
-      <div class="wrap" style="text-align:center">
-        <span class="badge">Beta — coming soon</span>
-        <h2 style="margin-top:.8rem">Follow Verum Protect</h2>
-        <p class="muted">Verum Protect is in beta. Release news will be shared when it is ready.</p>
-        <div class="btnrow" style="justify-content:center">
-          <a class="btn primary" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">Visit VerumVault</a>
-          <a class="btn ghost" href="https://github.com/DonTranQuiL/verum-protect" target="_blank" rel="noopener noreferrer">Community whitelist feed</a>
-          <a class="btn ghost" href="../">Back to DonTranQuiL home</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <span>Verum Protect &amp; Verum Vault · Crafted in pure Rust by Don TranQuiL · <a href="../">DonTranQuiL home</a> · <a href="../integrations/">Home Assistant integrations</a></span>
-      <div class="donate">
-        <a class="kofi" href="https://ko-fi.com/DonTranQuiL" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
-        <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img class="btn-img" alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
-        <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img alt="Liberapay patrons" src="https://img.shields.io/liberapay/patrons/Malosaaa.svg?logo=liberapay&amp;style=for-the-badge"></a>
-        <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img alt="Liberapay goal" src="https://img.shields.io/liberapay/goal/Malosaaa.svg?logo=liberapay&amp;style=for-the-badge"></a>
-      </div>
-    </div>
-  </footer>
+<header class="topbar">
+<div class="wrap">
+<a class="brand" href="./"><img alt="" class="mark" height="32" sizes="32px" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" width="32"/> Verum Protect</a>
+<nav aria-label="Main" class="nav" data-i18n-aria="va006">
+<a data-i18n="v001" href="../">Home</a>
+<a aria-current="page" data-i18n="v002" href="./">Verum Protect</a>
+<a data-i18n="v003" href="../integrations/">Home Assistant Integrations</a>
+<a data-i18n="v004" href="../#verum">Verum family</a>
+<a data-i18n="v005" href="../#about">About</a>
+<a class="cta" data-i18n="v006" href="#verumvault">VerumVault</a>
+</nav>
+</div>
+</header>
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+<div class="wrap">
+<div class="hero-brand"><img alt="" class="verum-logo" height="56" sizes="56px" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" width="56"/><div><span class="badge" data-i18n="v007">Beta — coming soon</span> <span class="flag" data-i18n="v008" style="margin-left:.4rem">Verum flagship</span></div></div>
+<h1 data-i18n="v009">Verum Protect &amp; Verum Vault<br/><span class="grad">Local-first security, privacy and encryption.</span></h1>
+<p class="lead"><strong data-i18n="v010">Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</strong></p>
+<p class="lead" data-i18n="v011">An all-in-one endpoint security platform, deep host forensics workstation, browser anti-hijack shield and offline post-quantum encryption suite, built from the ground up in <strong>100% pure Rust</strong> for Windows 10/11 (x64) and Linux (x64).</p>
+<div class="btnrow">
+<a class="btn primary" data-i18n="v012" href="#verumvault">Discover VerumVault</a>
+<a class="btn ghost" data-i18n="v013" href="#overview">Explore the features</a>
+<a class="btn ghost" data-i18n="v014" href="https://github.com/DonTranQuiL/verum-protect" rel="noopener noreferrer" target="_blank">Community whitelist on GitHub</a>
+</div>
+<div class="stats">
+<div class="stat"><b>30</b><span data-i18n="v015">real-time defense modules</span></div>
+<div class="stat"><b>10</b><span data-i18n="v016">toggleable defense wards</span></div>
+<div class="stat"><b>21</b><span data-i18n="v017">AEGIS forensics modules</span></div>
+<div class="stat"><b>7</b><span data-i18n="v018">authenticated cipher cascades</span></div>
+<div class="stat"><b>26</b><span data-i18n="v019">offline languages</span></div>
+<div class="stat"><b>10</b><span data-i18n="v020">UI shells</span></div>
+</div>
+<nav aria-label="On this page" class="toc" data-i18n-aria="va007">
+<a data-i18n="v021" href="#overview">Overview</a><a data-i18n="v022" href="#architecture">Architecture</a><a data-i18n="v023" href="#command-deck">Command Deck</a><a data-i18n="v024" href="#modules">30 Modules</a><a data-i18n="v025" href="#scanner">Scanner</a><a data-i18n="v026" href="#shields">Live Shields</a><a data-i18n="v027" href="#browser">Browser</a><a data-i18n="v028" href="#banking">Safe Banking</a><a data-i18n="v029" href="#airlock">Privacy Airlock</a><a data-i18n="v030" href="#aegis">AEGIS Forensics</a><a data-i18n="v031" href="#kernel">Kernel &amp; YARA</a><a data-i18n="v032" href="#vault">Verum Vault</a><a data-i18n="v033" href="#shredder">Shredder</a><a data-i18n="v034" href="#apex">Apex Guard</a><a data-i18n="v035" href="#genesis">Genesis Lab</a><a data-i18n="v036" href="#singularity">Singularity Lab</a><a data-i18n="v037" href="#soc">SOC AI Analyst</a><a data-i18n="v038" href="#settings">Settings</a><a data-i18n="v039" href="#licensing">Licensing &amp; Updates</a><a data-i18n="v040" href="#deployment">Deployment</a><a data-i18n="v041" href="#privacy">Privacy &amp; Threat Model</a><a data-i18n="v006" href="#verumvault">VerumVault</a>
+</nav>
+<p class="note" data-i18n="v042" style="margin-top:1.4rem"><strong>About these claims:</strong> security and privacy claims on this page are <span class="verified">Verified in internal testing</span> by the developer. An independent audit is planned. Where a feature is experimental or a demonstration, it is labelled as such.</p>
+</div>
+</section>
+<!-- 1 OVERVIEW -->
+<section class="alt" id="overview">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v043">01 · Overview</span><h2 data-i18n="v044">Six security disciplines in one native installation</h2>
+<p data-i18n="v045">Verum Protect brings six security disciplines together in one local-first native Rust installation. It works without user accounts and keeps files and browsing history on your device. <span class="verified">Verified in internal testing</span></p></div>
+<div class="grid c3">
+<div class="card"><span class="tag" data-i18n="v046">Endpoint defense</span><h3 data-i18n="v047">Real-time defense &amp; ransomware shield</h3><p data-i18n="v048">30 specialized detection modules, Living-off-the-Land Binary (LOLBin) command-line X-Ray, memory RWX/AMSI/ETW integrity guards, multi-canary ransomware traps, Time-Travel document snapshots and an Ed25519-signed runtime YARA engine.</p></div>
+<div class="card"><span class="tag" data-i18n="v049">Live shields</span><h3 data-i18n="v050">Session, identity &amp; AI-era defense</h3><p data-i18n="v051">Omega-Sentinel v6, Hyperion v7 and Aether-Zero v8 &amp; v9: binary polyglot X-Ray, watched-folder scanning with desktop toasts, DPAPI credential protection, hidden hVNC desktop hunting, BadUSB burst firewall, Anti-AitM/OAuth phishing defense, ClickFix and invisible-Unicode prompt-injection detection, BYOVD driver radar, 5-layer script deobfuscation and SVG kill-chain trees.</p></div>
+<div class="card"><span class="tag" data-i18n="v027">Browser</span><h3 data-i18n="v052">Cross-browser anti-hijack companion v1.2.0</h3><p data-i18n="v053">Works offline across Chrome, Edge, Brave, Opera, Opera GX, Vivaldi and Firefox with one-time, UI-approved pairing. Blocks Browser-in-the-Browser fake login popups, OAuth/AitM traps, fake-CAPTCHA push-notification scams and user-blocked domains.</p></div>
+<div class="card"><span class="tag" data-i18n="v054">Forensics</span><h3 data-i18n="v055">AEGIS deep host forensics &amp; SOC</h3><p data-i18n="v056">21 host inspection labs including Process DNA, Execution Integrity, Security Time Machine, Evidence Graph, Deception Lab and Host Integrity Baselines, plus a WORM hash-chained audit ledger, CEF/STIX/HTML exports, corporate GPO generators and an optional bring-your-own-key AI SOC Analyst.</p></div>
+<div class="card"><span class="tag" data-i18n="v057">Encryption</span><h3 data-i18n="v058">Verum Vault &amp; cryptographic labs</h3><p data-i18n="v059">ML-KEM-1024 + X25519 hybrid post-quantum containers, 7 cipher cascades, Argon2id with PIM, encrypted virtual filesystems, plausible-deniability hidden volumes, duress decoy/wipe modes, RAM-pinned zeroized keys, automatic dismount on sleep, lid close or lock screen, UEFI pre-boot options, shredder and metadata scrubber, plus the Apex Guard, Genesis Lab and Singularity Lab tool suites.</p></div>
+<div class="card"><span class="tag" data-i18n="v060">Privacy</span><h3 data-i18n="v061">Zero-PII privacy &amp; verifiable trust</h3><p data-i18n="v062">No user accounts, no email or name collection, no telemetry profiling, and an isolated, reviewable outbound privacy crate (<code>crates/verum-privacy-outbound</code>) that governs every byte that can leave the computer.</p></div>
+</div>
+<div class="grid c3" style="margin-top:1rem">
+<div class="card"><h4 data-i18n="v063">Components</h4><p data-i18n="v064"><code>VerumProtectSvc</code> endpoint defense service · <code>VerumProtect.exe</code> desktop command console · Verum Vault offline encryption suite · MV3 browser companion v1.2.0 · optional bare-metal UEFI pre-boot loader <code>VerumBoot.efi</code>.</p></div>
+<div class="card"><h4 data-i18n="v065">Platforms &amp; licensing</h4><p data-i18n="v010">Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</p><p data-i18n="v066">Windows 10 / 11 (x64) and Linux (x64). Commercial, licensed software with a 14-day free trial, a Free Edition and Verum Protect Pro.</p></div>
+<div class="card"><h4 data-i18n="v067">Availability</h4><p data-i18n="v068"><span class="badge">Beta — coming soon</span><br/>Verum Protect is not released yet. Follow release news in the <a href="https://discord.gg/qaHPTTKHae" rel="noopener noreferrer" target="_blank">Discord community</a> and on <a href="https://verumvault.nl" rel="noopener noreferrer" target="_blank">VerumVault</a>.</p></div>
+</div>
+</div>
+</section>
+<!-- 2 ARCHITECTURE -->
+<section id="architecture">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v069">02 · Core architecture &amp; local hardening</span><h2 data-i18n="v070">Built so local malware cannot switch protection off</h2>
+<p data-i18n="v071">Verum Protect is engineered so that even standard-user malware on the same Windows machine cannot tamper with, disable or poison the protection service. <span class="verified">Verified in internal testing</span></p></div>
+<div class="grid c2">
+<div class="card"><h3 data-i18n="v072">Privileged service isolation</h3><p data-i18n="v073"><code>VerumProtectSvc</code> runs as a hardened Windows service with <code>SERVICE_SID_TYPE_UNRESTRICTED</code>, strips unneeded privileges (<code>SeAssignPrimaryTokenPrivilege</code>, <code>SeLoadDriverPrivilege</code>), enforces a locked Service Control Manager DACL so non-administrators cannot stop or modify it, and configures automatic crash recovery (<code>failureflag 1</code>).</p></div>
+<div class="card"><h3 data-i18n="v074">ACL-locked data directory</h3><p data-i18n="v075"><code>C:\ProgramData\VerumProtect</code> is locked to <code>NT AUTHORITY\SYSTEM</code>, <code>BUILTIN\Administrators</code> and <code>NT SERVICE\VerumProtectSvc</code>, so standard users and user-mode malware cannot read <code>ipc.token</code>, <code>cookieshield.db</code>, <code>license.seal</code>, YARA packs or vault keys.</p></div>
+<div class="card"><h3 data-i18n="v076">Dual-channel IPC</h3>
+<ul class="clean">
+<li data-i18n="v077"><b>Privileged admin named pipe</b> (<code>\\.\pipe\VerumProtectAdmin</code>): SDDL <code>D:P(A;;GA;;;SY)(A;;GA;;;BA)</code> plus kernel-verified caller identity (<code>GetNamedPipeClientProcessId</code> → <code>OpenProcess</code> → <code>QueryFullProcessImageNameW</code>), accepting admin connections only from the installed <code>VerumProtect.exe</code>. Admin actions use the named-pipe admin token.</li>
+<li data-i18n="v078"><b>Hardened local HTTP</b> (hyper 1.x on <code>127.0.0.1:47890</code>): strict Host-header allowlist (<code>127.0.0.1</code> / <code>localhost</code>) against DNS rebinding, 32 MB body cap, no CORS exposure on core/admin/viewer routes, and a sanitized read-only viewer endpoint (<code>GET /api/viewer/summary</code>) backed by <code>Public\ipc.viewer.token</code> so non-admin sessions can see protection status without exposing quarantine paths, exclusions or tokens.</li>
+</ul></div>
+<div class="card"><h3 data-i18n="v079">Ed25519 dual-key separation</h3><p data-i18n="v080">No private keys or signing code exist in any shipped binary. The Master Public Key verifies licenses, release manifests and verified community whitelists; a separate <strong>Rules-Only Public Key</strong> verifies runtime YARA rule packs (<code>verum_rules.vpack.json</code>), so a rules-key compromise could never sign an update or license.</p></div>
+<div class="card"><h3 data-i18n="v081">Safe external launch &amp; clean memory</h3><p data-i18n="v082">External links open only from the unprivileged UI process after strict <code>url::Url</code> validation (http/https, no control characters) via Win32 <code>ShellExecuteW</code> — never <code>cmd.exe</code> and never from Session 0 SYSTEM.</p></div>
+<div class="card"><h3 data-i18n="v083">Dependency hygiene</h3><p data-i18n="v084"><code>cargo audit</code> runs automatically during release builds and reported 0 advisories across <code>Cargo.lock</code> at the time of testing.</p></div>
+</div>
+</div>
+</section>
+<!-- 3 COMMAND DECK -->
+<section class="alt" id="command-deck">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v085">03 · Command Deck &amp; the 10 defense wards</span><h2 data-i18n="v086">Mission control for your PC</h2>
+<p data-i18n="v087">The Command Deck shows live protection status and lets you toggle every core protection layer on or off while the system runs.</p></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v088">Action header &amp; emergency controls</h3><ul class="clean">
+<li data-i18n="v089"><b>Live posture banner:</b> status badge (OPTIMAL / ELEVATED / ALERT), online module counter (30/30), AI Autopilot status and SHA-256 host integrity baseline state.</li>
+<li data-i18n="v090"><b>Quick Scan:</b> running processes, startup persistence, browser enclaves and high-risk staging folders.</li>
+<li data-i18n="v091"><b>Threat Scan:</b> targeted malware, LOLBin, infostealer and active-memory sweep.</li>
+<li data-i18n="v092"><b>Full PC Scan (Pro):</b> deep recursive file-system, YARA, entropy and Binary X-Ray audit.</li>
+<li data-i18n="v093"><b>SHIELD LOCKDOWN:</b> one-click emergency escalation that maximizes real-time containment, isolates active threat vectors and alerts the operator.</li></ul></div>
+<div class="card"><h3 data-i18n="v094">AEGIS Defense Core visualizer</h3><p data-i18n="v095">An animated Canvas/WebGL telemetry core showing the live posture score (0–100), rotating orbital telemetry arcs, a green/cyan ECG heartbeat sweep, HUD callouts (AI AUTOPILOT, SHA-256 INTEGRITY, DEEP MEMORY PROTECTION) and a one-click Baseline Scan.</p></div>
+<div class="card"><h3 data-i18n="v096">Live security insights</h3><p data-i18n="v097">Daily VirusTotal API quota progress, four sparkline KPI widgets (Total Detections, Ransomware Trips, Memory Anomalies, Vault Quarantined) and a live Recent Activity Logs terminal strip.</p></div>
+</div>
+<h3 data-i18n="v098" style="margin-top:1.6rem">Active Shield Matrix — the 10 defense wards</h3>
+<ol class="num cols2">
+<li data-i18n="v099"><b>Real-Time Shield</b> — continuous process radar, Key-Sweep keylogger memory monitor, LOLBin command-line X-Ray and execution integrity tracking.</li>
+<li data-i18n="v100"><b>Anti-Ransomware</b> — multi-canary decoy documents in Documents &amp; Desktop, mass-encryption extension shield (<code>.locked</code>, <code>.enc</code>, <code>.crypt</code>, <code>.lockbit</code>) and anti-shadow-copy tamper detection (<code>vssadmin</code> / <code>wmic</code>).</li>
+<li data-i18n="v101"><b>Safe Banking Vault</b> — engages the Gold Browser Payment Frame and heightened clipboard/keystroke guard on banking, exchange or crypto sites.</li>
+<li data-i18n="v102"><b>Web &amp; Cookie Guard</b> — protects browser cookie/login enclaves, monitors suspicious C2/RAT sockets (Wiretap) and audits browser extensions.</li>
+<li data-i18n="v103"><b>Memory Integrity &amp; RWX Guard</b> — Win32 <code>VirtualQueryEx</code> RWX shellcode inspection and AMSI/ETW prologue tamper verification.</li>
+<li data-i18n="v104"><b>Clipboard &amp; Crypto Guard</b> — intercepts silent BTC/ETH/SOL wallet-address clipper swaps and fake-CAPTCHA ClickFix paste-jacking in the clipboard.</li>
+<li data-i18n="v105"><b>Hosts &amp; DNS Guard</b> — continuously SHA-256 hashes the Windows <code>hosts</code> file to catch silent banking or update DNS hijacks.</li>
+<li data-i18n="v106"><b>Hardware Privacy Guard</b> — monitors Windows ConsentStore for silent webcam/microphone access and offers PnPUtil hardware airlock disabling.</li>
+<li data-i18n="v107"><b>USB Port Authority</b> — detects newly inserted USB drives in real time and scans them for droppers, <code>.lnk</code> traps and autorun payloads.</li>
+<li data-i18n="v108"><b>Persistence Sentinel</b> — watches HKCU/HKLM Run keys, Startup folders, Scheduled Tasks and third-party services for stealthy persistence.</li>
+</ol>
+</div>
+</section>
+<!-- 4 MODULES -->
+<section id="modules">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v109">04 · Modules &amp; Intel</span><h2 data-i18n="v110">All 30 real-time defense &amp; intelligence modules</h2>
+<p data-i18n="v111">Each module has its own on/off toggle, live event counter, dashboard &amp; config drawer and a one-click safe self-test, plus a Unified Lookup Bar (Scam Guard + CIRCL NSRL + VirusTotal + AI Deep Analysis) for any SHA-256 hash, suspicious URL or PowerShell command.</p></div>
+<ol class="num cols3">
+<li data-i18n="v112"><b>Sentinel Core Fabric</b><span class="cat">CORE</span><br/>Unified endpoint sensor telemetry bus and AI/policy decision broker.</li>
+<li data-i18n="v113"><b>Canary Ransomware Trap</b><span class="cat">DECEPTION</span><br/>Hidden decoy documents in Documents &amp; Desktop; instant alert and containment if any process modifies or encrypts them.</li>
+<li data-i18n="v114"><b>Memory Integrity &amp; RWX Inspector</b><span class="cat">MEMORY</span><br/>Scans live process memory via <code>VirtualQueryEx</code> for unbacked RWX shellcode and checks AMSI/ETW prologues for in-memory patching.</li>
+<li data-i18n="v115"><b>Key-Sweep Input Radar</b><span class="cat">ANTI-SPYWARE</span><br/>Inspects processes and loaded modules for keylogger hooks and signatures (pynput, pyhook, low-level keyboard capture).</li>
+<li data-i18n="v116"><b>Commandline Script X-Ray</b><span class="cat">EXECUTION</span><br/>Deep inspection of LOLBins (powershell, pwsh, cmd, rundll32, regsvr32, mshta, wscript, cscript, certutil, bitsadmin, msiexec, schtasks): full arguments (<code>-enc</code>, <code>IEX</code>, <code>DownloadString</code>, hidden windows), parent-child lineage and target scripts, without blanket-blocking legitimate Windows use.</li>
+<li data-i18n="v117"><b>Clipboard Hijack &amp; Crypto-Clipper Guard</b><span class="cat">ANTI-FRAUD</span><br/>Catches silent cryptocurrency address replacement and ClickFix shell commands copied from deceptive websites.</li>
+<li data-i18n="v118"><b>Safe Banking &amp; Payment Vault</b><span class="cat">BANKING</span><br/>Automatic Gold Payment Vault screen frame plus elevated keystroke/clipboard protection on financial portals.</li>
+<li data-i18n="v119"><b>Hosts &amp; DNS Tamper Guard</b><span class="cat">NETWORK</span><br/>Continuous cryptographic integrity check of the Windows hosts file against unauthorized redirects.</li>
+<li data-i18n="v120"><b>Wiretap Socket Monitor</b><span class="cat">NETWORK</span><br/>Live TCP/UDP socket watcher alerting on known RAT/C2 ports (4444, 1337, 31337, etc.).</li>
+<li data-i18n="v121"><b>USB Port Authority</b><span class="cat">HARDWARE</span><br/>Monitors removable volume arrivals and inspects new USB drives for droppers and disguised executables.</li>
+<li data-i18n="v122"><b>Network Sentinel</b><span class="cat">NETWORK</span><br/>Maps live listening ports, outbound sockets and exact PID/executable ownership.</li>
+<li data-i18n="v123"><b>Persistence Guardian</b><span class="cat">PERSISTENCE</span><br/>Tracks Run/RunOnce keys (HKCU &amp; HKLM) and Startup folders for new persistence implants.</li>
+<li data-i18n="v124"><b>Execution Integrity</b><span class="cat">INTEGRITY</span><br/>Tracks SHA-256 continuity of running executables to detect binary replacement or image changes.</li>
+<li data-i18n="v125"><b>File Integrity Fabric</b><span class="cat">INTEGRITY</span><br/>Captures and compares SHA-256 baselines of critical host files and folders.</li>
+<li data-i18n="v126"><b>Behavioral Baseline</b><span class="cat">BEHAVIOR</span><br/>Zones execution paths by risk (Temp, AppData, Downloads, Public) and computes anomaly scores.</li>
+<li data-i18n="v127"><b>Process DNA</b><span class="cat">FORENSICS</span><br/>Parent-child lineage, Authenticode verification, memory footprint and command-line provenance.</li>
+<li data-i18n="v128"><b>PID Identity Guard</b><span class="cat">ANTI-EVASION</span><br/>Detects process masquerading (e.g. fake <code>svchost.exe</code> or <code>lsass.exe</code> outside System32) and suspicious paths.</li>
+<li data-i18n="v129"><b>Evidence Graph</b><span class="cat">CORRELATION</span><br/>Links processes, files, hashes, IPs and alerts into an entity-relationship forensic graph.</li>
+<li data-i18n="v130"><b>Security Time Machine</b><span class="cat">FORENSICS</span><br/>Point-in-time host snapshots and exact “What Changed?” diffs across processes, tasks, services and persistence.</li>
+<li data-i18n="v131"><b>Threat Fusion Reactor</b><span class="cat">FUSION</span><br/>Correlates multi-sensor hits into convergence scores and readable kill-chain stories.</li>
+<li data-i18n="v132"><b>Incident Center</b><span class="cat">INVESTIGATION</span><br/>Escalation queue with Details, AI-Triage, Trust (hash-pinned), Trust Folder, Quarantine, Freeze/Suspend and Kill.</li>
+<li data-i18n="v133"><b>Cloud Intel (VT + CIRCL)</b><span class="cat">INTEL</span><br/>Quota-managed VirusTotal SHA-256 lookups (your own key) with CIRCL NSRL known-good software verification.</li>
+<li data-i18n="v134"><b>Hardware Privacy Airlock</b><span class="cat">PRIVACY</span><br/>Watches ConsentStore webcam/mic usage and provides hardware device lock controls.</li>
+<li data-i18n="v135"><b>AEGIS Mesh Identity</b><span class="cat">IDENTITY</span><br/>Local cryptographic node identity and advisory posture engine.</li>
+<li data-i18n="v136"><b>Mass-Encryption Extension Shield</b><span class="cat">RANSOMWARE</span><br/>File-system watcher across Desktop, Documents and Downloads flagging bursts of ransomware extensions.</li>
+<li data-i18n="v137"><b>Browser Extension Auditor</b><span class="cat">BROWSER</span><br/>Scans Chrome, Edge, Brave and Opera GX extension manifests for high-risk permissions (cookies, <code>&lt;all_urls&gt;</code>, debugger, webRequestBlocking).</li>
+<li data-i18n="v138"><b>Anti-Shadow-Copy Tamper Guard</b><span class="cat">RANSOMWARE</span><br/>Intercepts <code>vssadmin delete shadows</code>, <code>wmic shadowcopy delete</code> and <code>bcdedit /set recoveryenabled No</code>.</li>
+<li data-i18n="v139"><b>Scheduled Task &amp; Service Guard</b><span class="cat">PERSISTENCE</span><br/>Audits Scheduled Tasks and non-Microsoft services for stealthy persistence triggers.</li>
+<li data-i18n="v140"><b>Kernel ETW &amp; Sysmon Telemetry</b><span class="cat">KERNEL</span><br/>Real-time kernel ETW (process/file/DNS) telemetry plus an optional Microsoft Sysmon bridge for process-injection and cookie-theft events.</li>
+<li data-i18n="v141"><b>Deep YARA &amp; Abuse.ch Engine</b><span class="cat">CONTENT</span><br/>Pure-Rust content signature engine with 25+ Ed25519-signed rules, PE section Shannon entropy scoring and public IOC hash/IP/domain feeds.</li>
+</ol>
+</div>
+</section>
+<!-- 5 SCANNER -->
+<section class="alt" id="scanner">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v142">05 · Scanner, detections &amp; quarantine</span><h2 data-i18n="v143">Scanning that stays quiet until you decide</h2></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v144">Four scan modes</h3><ul class="clean">
+<li data-i18n="v145"><b>Quick Scan:</b> memory, processes, startup items and high-risk folders.</li>
+<li data-i18n="v146"><b>Threat Scan:</b> focused malware, infostealer and persistence hunt.</li>
+<li data-i18n="v147"><b>Custom Folder Scan:</b> any directory or drive, recursively.</li>
+<li data-i18n="v148"><b>Full PC Deep Scan (Pro):</b> YARA + PE entropy + Omega Binary X-Ray + IOC scan across volumes.</li></ul></div>
+<div class="card"><h3 data-i18n="v149">Drag &amp; drop file staging</h3><p data-i18n="v150">Drop any file for instant multi-engine inspection combining CIRCL NSRL, VirusTotal (optional user key), the Abuse.ch MalwareBazaar hash feed, Ed25519-signed YARA rules, PE heuristics, Scam Guard and Omega Binary X-Ray.</p></div>
+<div class="card"><h3 data-i18n="v151">Night-Owl overnight scheduler (Pro)</h3><p data-i18n="v152">Schedule a quiet overnight deep scan (e.g. 02:00 daily or weekly) while the PC is idle. Findings are queued silently in the Scan Review Queue, with no midnight popup storms.</p></div>
+<div class="card"><h3 data-i18n="v153">Scan Review Queue &amp; Local Risk Advisor</h3><p data-i18n="v154">Non-critical findings from bulk or overnight scans collect in a dedicated queue with an optional quiet summary toast. Even with AI offline, the Local Risk Advisor scores each item using Authenticode signer status, LOLBin rules, PE entropy, YARA hits and path reputation, so you can resolve in bulk: Trust Selected, Quarantine Selected, Dismiss.</p></div>
+<div class="card"><h3 data-i18n="v155">Scan history</h3><p data-i18n="v156">A persistent audit trail of every scan's timestamp, duration, items scanned and threats mitigated.</p></div>
+<div class="card"><h3 data-i18n="v157">Detections &amp; Threat Fusion Reactor</h3><ul class="clean">
+<li data-i18n="v158">Active Incidents vs. Resolved &amp; Trusted tabs keep the active queue clean.</li>
+<li data-i18n="v159">Full provenance: parent launcher (<code>LAUNCHED BY</code>), command line, SHA-256, Authenticode status, AI verdict and sibling counter.</li>
+<li data-i18n="v160">Batch sibling resolution: Trust / Trust Folder hashes the binary and never blindly trusts unhashed LOLBins.</li>
+<li data-i18n="v161">Actions: Details, AI-Triage, Trust, Trust Folder, Quarantine, Freeze (Suspend), Kill Process.</li></ul></div>
+</div>
+<div class="grid c3" style="margin-top:1rem">
+<div class="card"><h3 data-i18n="v162">Encrypted quarantine vault</h3><p data-i18n="v163">Malicious files are neutralized and stored in the ACL-locked quarantine directory, with one-click Restore, Permanent Shred, Select All and automatic age-based pruning.</p></div>
+<div class="card"><h3 data-i18n="v164">Local allow-list &amp; block-list</h3><p data-i18n="v165">Exact SHA-256 hash-pinned local lists with full search and management, plus Memory RWX Guardian policies (<code>memory_policy.json</code>) for legitimate JIT engines or developer tools.</p></div>
+<div class="card"><h3 data-i18n="v166">Community whitelist &amp; blacklist</h3><ul class="clean">
+<li data-i18n="v167">Downloads verified feeds from <a href="https://github.com/DonTranQuiL/verum-protect" rel="noopener noreferrer" target="_blank">DonTranQuiL/verum-protect</a> (whitelist auto-sync is Pro).</li>
+<li data-i18n="v168"><b>Hash-only rule:</b> community whitelist entries count only when the file's SHA-256 matches — never by path or wildcard.</li>
+<li data-i18n="v169">Windows LOLBins are never auto-trusted or uploaded.</li>
+<li data-i18n="v170">Core Windows binaries (<code>svchost.exe</code>, <code>explorer.exe</code>, <code>lsass.exe</code>…) can never be blocked by a community feed; name-only entries are treated conservatively.</li></ul></div>
+</div>
+<p class="note" data-i18n="v171"><strong>How the community feed is verified:</strong> before a community whitelist submission is published, the <a href="https://github.com/DonTranQuiL/verum-protect" rel="noopener noreferrer" target="_blank">community feed repository</a> checks it against four scanners — CIRCL, VirusTotal, Hybrid Analysis and MalwareBazaar — and only entries that pass every scan are added. That four-scanner gate runs on the feed, not inside the app. The app's own scanning uses VirusTotal (with your key), CIRCL and a MalwareBazaar hash cache alongside its local engines.</p>
+</div>
+</section>
+<!-- 6-8 SHIELDS -->
+<section id="shields">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v172">06–08 · Live Shields</span><h2 data-i18n="v173">Omega-Sentinel, Hyperion and Aether-Zero</h2>
+<p data-i18n="v174">Three generations of live shields, grouped under AEGIS Forensics → Live Shields.</p></div>
+<details class="acc" open=""><summary><span data-i18n="v175">Omega-Sentinel v6 — Binary X-Ray &amp; Live Auto-Guard<span class="sub">Polyglot detection, watched folders, ghost-thread sweep, 6-shield self-test</span></span></summary>
+<div class="body"><div class="grid c2">
+<div><h4 data-i18n="v176">Binary X-Ray deep file inspector <span class="muted">(manual: Free · Live Auto-Guard: Pro)</span></h4><p data-i18n="v177">Inspects any file type — executables, images, documents (PDF, DOCX), HTML/SVG and ZIP archives — for:</p><ul>
+<li data-i18n="v178"><b>Polyglot / file-in-file implants:</b> embedded PE/MZ headers, ZIP/RAR archives, PowerShell or scripts hidden inside images or PDFs.</li>
+<li data-i18n="v179"><b>PE anomalies &amp; hollowing DNA:</b> simultaneous write+execute sections, extreme Shannon-entropy packing, suspicious overlays and injection import tables.</li>
+<li data-i18n="v180"><b>HTML smuggling &amp; archive X-Ray:</b> Base64/Blob download smuggling in HTML/SVG, and inspection inside ZIP archives without extracting them.</li></ul></div>
+<div><h4 data-i18n="v181">Live Auto-X-Ray watched folders (Pro)</h4><p data-i18n="v182">Continuously monitors Downloads and Email Attachments by default, with one-click toggles for Desktop, Documents, Pictures and any folder you add. Files are scanned as they land, with an auto-fading “Verified Clean” desktop toast if safe, or a persistent interactive alert if an implant is found — even when the app is minimized.</p>
+<h4 data-i18n="v183">Ghost-Thread &amp; stealth sweep (Pro)</h4><p data-i18n="v184">Hunts unbacked executable memory threads, orphaned injection stubs and hidden implants across active processes on demand.</p>
+<h4 data-i18n="v185">6-Shield red-team self-test (Pro)</h4><p data-i18n="v186">Benign, non-destructive probes across YARA, Binary X-Ray, Canary/Ransomware, LOLBin, Memory/Hardening and Network/Companion to confirm every sensor is firing.</p></div>
+</div></div></details>
+<details class="acc" open=""><summary><span data-i18n="v187">Hyperion v7 — active defense shields<span class="sub">Four toggleable shields with live status cards</span></span></summary>
+<div class="body"><ol class="num cols2">
+<li data-i18n="v188"><b>DPAPI Credential Enclave Lock (Pro)</b> — monitors unauthorized access to Windows DPAPI master keys and browser credential/cookie vaults (Login Data, Local State, Cookies) by non-browser processes.</li>
+<li data-i18n="v189"><b>hVNC Ghost-Desktop Hunter (Pro)</b> — enumerates Windows stations and desktop handles (<code>EnumDesktopsW</code>) to detect hidden secondary desktops used by Hidden-VNC remote-access trojans.</li>
+<li data-i18n="v190"><b>Time-Travel document snapshots (Pro capture / always-free restore)</b> — local versioned shadow snapshots of important documents before suspicious modification, with one-click rollback from the Time-Travel Snapshots Drawer. Restoring your own snapshots stays available in the Free Edition.</li>
+<li data-i18n="v191"><b>BadUSB keystroke-burst firewall &amp; synthetic input guard (Pro)</b> — detects superhuman keystroke injection bursts from USB Rubber Ducky / BadUSB implants and unauthorized synthetic input (<code>SendInput</code> abuse).</li>
+</ol></div></details>
+<details class="acc" open=""><summary><span data-i18n="v192">Aether-Zero v8 &amp; v9 — Anti-AitM, AI-era cognitive firewall &amp; enterprise SOC<span class="sub">Pro</span></span></summary>
+<div class="body">
+<h4 data-i18n="v193">Identity, session &amp; TLS fortress (v8)</h4>
+<ul>
+<li data-i18n="v194"><b>Anti-AitM hardware-key session fortress:</b> protects high-value accounts (Microsoft/Xbox, Google, banks, custom domains) against adversary-in-the-middle reverse-proxy phishing that steals session cookies even after a FIDO2 key tap.</li>
+<li data-i18n="v195"><b>OAuth device-code, consent &amp; homoglyph shield:</b> flags fake device-code login traps, rogue multi-tenant consent URLs and Unicode/punycode lookalike domains.</li>
+<li data-i18n="v196"><b>CDP debugger &amp; TokenBroker audit:</b> detects unauthorized Chrome DevTools Protocol remote-debugging flags and audits Windows TokenBroker (AAD/MSA) credential-theft vectors.</li>
+<li data-i18n="v197"><b>TLS chain &amp; root-CA pinning auditor:</b> inspects certificate chains for rogue locally installed MITM root CAs and issuer anomalies.</li>
+<li data-i18n="v198"><b>Browser extension Deep-X-Ray &amp; SHA-256 pinning:</b> hashes extensions so silent supply-chain updates or side-loaded swaps raise an alert.</li>
+</ul>
+<h4 data-i18n="v199">AI-era cognitive firewall, BYOVD &amp; kill-chain labs (v9)</h4>
+<ul>
+<li data-i18n="v200"><b>ClickFix social-engineering defense:</b> stops fake “Verify you are human — press Win+R and Ctrl+V” lures before commands run.</li>
+<li data-i18n="v201"><b>Prompt-X-Ray:</b> scans text, documents and clipboard payloads for hidden Unicode Tag characters (U+E0000–U+E007F) and zero-width prompt injections aimed at AI assistants.</li>
+<li data-i18n="v202"><b>RAM-only corporate secret DLP:</b> watches for clipboard leaks of AWS keys, GitHub tokens, PEM private keys, JWTs and API secrets, processed only in volatile RAM with no secret logging.</li>
+<li data-i18n="v203"><b>BYOVD driver radar:</b> audits loaded kernel drivers against known Bring-Your-Own-Vulnerable-Driver blocklists.</li>
+<li data-i18n="v204"><b>5-layer script deobfuscator:</b> unwinds nested Base64, GZip/Deflate, XOR, Hex/CharCode and PowerShell backtick/format-string layers.</li>
+<li data-i18n="v205"><b>Interactive SVG kill-chain process tree:</b> visual parent → child → command → network/file attack graph.</li>
+<li data-i18n="v206"><b>Windows Hello biometric gate:</b> require PIN, fingerprint or face confirmation before sensitive vault, policy or security-disable actions.</li>
+<li data-i18n="v207"><b>Zero-trust policy lock &amp; WORM Merkle audit ledger:</b> tamper-evident hash-chained JSONL audit log (<code>verum_audit_ledger.jsonl</code>).</li>
+<li data-i18n="v208"><b>Compliance &amp; deployment exports:</b> CEF (SIEM), STIX 2.1 and executive HTML forensic reports, plus a corporate GPO / Firefox enterprise policy generator.</li>
+</ul>
+</div></details>
+</div>
+</section>
+<!-- 9 BROWSER -->
+<section class="alt" id="browser">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v209">09 · Browser companion</span><h2 data-i18n="v210">Cross-browser offline companion (v1.2.0)</h2>
+<p data-i18n="v211">Shipped inside every installation (<code>C:\Program Files\Verum Protect\browser-companion\</code>) with a one-click “Open Companion Extension Folder” button.</p></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v212">Seven browsers</h3><p data-i18n="v213">Google Chrome, Microsoft Edge, Brave, Opera, Opera GX, Vivaldi and Mozilla Firefox (Manifest V3).</p></div>
+<div class="card"><h3 data-i18n="v214">One-time UI pairing</h3><p data-i18n="v215">The extension requests a pairing session and shows a 6-digit verification code that you approve in the desktop UI. The CSPRNG session token stays in the browser's <code>chrome.storage.local</code>, and companion requests are pinned to that exact verified extension origin — never a wildcard.</p></div>
+<div class="card"><h3 data-i18n="v216">Live browser defenses</h3><ul class="clean">
+<li data-i18n="v217"><b>Local hard-blocker</b> for user-blacklisted phishing/malicious domains; website blocks stay local and never go to the file-hash community blacklist.</li>
+<li data-i18n="v218"><b>OAuth / AitM warning banner</b> on suspicious authentication reverse proxies and homoglyph domains.</li>
+<li data-i18n="v219"><b>Browser-in-the-Browser detector</b> for fake HTML/CSS login modals imitating Google/Microsoft/Apple sign-in popups.</li>
+<li data-i18n="v220"><b>Fake-CAPTCHA push-notification trap blocker</b> for “Click Allow to prove you are not a robot” scams.</li></ul></div>
+</div>
+</div>
+</section>
+<!-- 10 + 11 BANKING / AIRLOCK -->
+<section id="banking">
+<div class="wrap grid c2">
+<div id="banking-card">
+<div class="sec-head"><span class="sec-num" data-i18n="v221">10 · Safe Banking</span><h2 data-i18n="v222">Safe Banking &amp; crypto payment vault</h2><p data-i18n="v223">Included in Free &amp; Pro.</p></div>
+<div class="card"><h3 data-i18n="v224">Automatic Gold Payment Frame</h3><p data-i18n="v225">When the active browser opens a recognized banking portal, payment gateway or crypto exchange (customizable with keywords in Settings), Verum Protect shows a visual Gold Vault Border and raises clipboard crypto-clipper protection and keystroke-spyware radar.</p>
+<h3 data-i18n="v226">Quick-launch protected portal</h3><p data-i18n="v227">One-click launchers for major banks and exchanges, opened from the unprivileged UI via validated <code>ShellExecuteW</code> with no <code>cmd.exe</code>.</p></div>
+</div>
+<div id="airlock">
+<div class="sec-head"><span class="sec-num" data-i18n="v228">11 · Privacy &amp; Cookies</span><h2 data-i18n="v229">Hardware privacy airlock &amp; cookie enclave guard</h2><p data-i18n="v223">Included in Free &amp; Pro.</p></div>
+<div class="card"><ul class="clean">
+<li data-i18n="v230"><b>Capture devices:</b> lists physical and virtual cameras and microphones with live status and hardware airlock controls.</li>
+<li data-i18n="v231"><b>ConsentStore access radar:</b> real-time audit of which apps have accessed, or are accessing, your webcam or microphone.</li>
+<li data-i18n="v232"><b>Secured browser cookie enclaves:</b> inspects and guards cookie/credential storage across Chromium and Firefox profiles against silent infostealer reads.</li></ul></div>
+</div>
+</div>
+</section>
+<!-- 12 AEGIS -->
+<section class="alt" id="aegis">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v233">12 · AEGIS Forensics</span><h2 data-i18n="v234">21 deep host forensics modules across 5 domains</h2>
+<p data-i18n="v235">A two-tier domain switcher (five domains with a child pill bar) and a live host telemetry strip showing Host &amp; OS, CPU &amp; Load, Memory Footprint and System Uptime.</p></div>
+<div class="grid c3">
+<div class="card"><span class="tag" data-i18n="v236">Domain 1</span><h3 data-i18n="v026">Live Shields</h3><ol class="num" style="margin-top:.5rem">
+<li data-i18n="v237"><b>Omega-Sentinel v6 &amp; Hyperion v7</b> — Binary X-Ray dropzone, watched-folder pills, Ghost-Thread Hunter, 6-shield self-test, Hyperion shields and Time-Travel snapshots drawer.</li>
+<li data-i18n="v238"><b>Aether-Zero v8 &amp; v9</b> — Anti-AitM identity fortress, OAuth/TLS/extension pinning, cognitive firewall, BYOVD radar, deobfuscator, kill-chain tree, Windows Hello gate, WORM ledger and SIEM/GPO exports.</li>
+<li data-i18n="v239"><b>USB Sentinel</b> — USB device history, mounted volume inspection and hardware policy controls.</li></ol></div>
+<div class="card"><span class="tag" data-i18n="v240">Domain 2</span><h3 data-i18n="v241">Memory &amp; Execution</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 3">
+<li data-i18n="v242"><b>Hardening &amp; AMSI/ETW</b> — OS posture audit (DEP, ASLR, Defender/Firewall state, AMSI/ETW integrity).</li>
+<li data-i18n="v243"><b>Process DNA</b> — live process table with lineage, Authenticode checks, CPU/RAM metrics and forensic actions.</li>
+<li data-i18n="v244"><b>Execution Integrity</b> — SHA-256 continuity tracking of active executables.</li>
+<li data-i18n="v245"><b>Behavioral Baseline</b> — path risk-zone classification and anomaly scoring.</li></ol></div>
+<div class="card"><span class="tag" data-i18n="v246">Domain 3</span><h3 data-i18n="v247">System &amp; Persistence</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 7">
+<li data-i18n="v248"><b>Scheduled Tasks</b> — full enumeration highlighting hidden, unsigned or script-launching triggers.</li>
+<li data-i18n="v249"><b>Services &amp; Drivers</b> — inventory of services and kernel drivers with paths, start types and signature checks.</li>
+<li data-i18n="v250"><b>Persistence</b> — Run keys, Startup folders, Winlogon and common autostart locations.</li>
+<li data-i18n="v251"><b>Users &amp; Hosts File</b> — local user/administrator group audit and live hosts-file integrity.</li>
+<li data-i18n="v252"><b>OS Events</b> — Event Log viewer with System, Application and Security (Admin) tabs.</li></ol></div>
+<div class="card"><span class="tag" data-i18n="v253">Domain 4</span><h3 data-i18n="v254">Network &amp; Browser</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 12">
+<li data-i18n="v255"><b>Network &amp; Exposure</b> — TCP/UDP connections, listening ports, remote IPs and owning PIDs, with one-click IP blocking.</li>
+<li data-i18n="v256"><b>DNS Cache &amp; ARP</b> — resolver cache and ARP neighbor table, spotting ARP spoofing / MITM gateways.</li>
+<li data-i18n="v257"><b>Browser Extensions</b> — cross-browser manifest auditor flagging high-privilege permissions.</li>
+<li data-i18n="v258"><b>AEGIS Mesh</b> — local cryptographic node identity, posture summary and peer advisory telemetry.</li></ol></div>
+<div class="card"><span class="tag" data-i18n="v259">Domain 5</span><h3 data-i18n="v260">Forensics &amp; Labs</h3><ol class="num" style="margin-top:.5rem;counter-reset:n 16">
+<li data-i18n="v261"><b>Deception Lab</b> — manage and verify Canary Ransomware Trap decoy files.</li>
+<li data-i18n="v262"><b>Evidence Graph</b> — correlated view linking alerts, processes, files and indicators.</li>
+<li data-i18n="v263"><b>Time Machine</b> — full host snapshots and side-by-side “What Changed?” diffs.</li>
+<li data-i18n="v264"><b>Host Integrity</b> — SHA-256 baselines of critical system and application files.</li>
+<li data-i18n="v265"><b>Rule Lab</b> — inspect detection policies and YARA rules, and test custom expressions safely.</li></ol></div>
+</div>
+</div>
+</section>
+<!-- 13 KERNEL -->
+<section id="kernel">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v266">13 · Kernel &amp; Engine</span><h2 data-i18n="v267">Kernel telemetry, SYSTEM service &amp; deep YARA engine</h2></div>
+<div class="grid c2">
+<div class="card"><h3 data-i18n="v268">SYSTEM service &amp; Microsoft Sysmon bridge</h3><p data-i18n="v269">Live status of <code>VerumProtectSvc</code> and the native kernel ETW sensor (process, file and DNS events). The optional one-click Sysmon bridge downloads the official <code>Sysmon.zip</code> from <code>download.sysinternals.com</code>, verifies Microsoft's Authenticode signature before installation, and streams process-injection, raw-disk and credential-access telemetry into Verum Protect.</p></div>
+<div class="card"><h3 data-i18n="v270">Kernel WFP IP blocker</h3><p data-i18n="v271">Create and manage Windows Filtering Platform firewall IP blocks from the console to cut off malicious C2 endpoints at the kernel network stack. A live scrolling stream shows kernel ETW, Sysmon and WFP events.</p></div>
+<div class="card"><h3 data-i18n="v272">Deep YARA inspector &amp; 25+ signed rules</h3><p data-i18n="v273">Rules ship in <code>verum_rules.vpack.json</code> and are verified on load against the dedicated Rules-Only Ed25519 public key; unsigned <code>.json</code> files in <code>yara_rules/</code> are rejected. Coverage includes EICAR verification, Chromium/Firefox/Python cookie stealers, Discord/Telegram exfiltrators, crypto-wallet stealers, AMSI/ETW bypasses, LSASS dumpers, ransomware shadow-copy wipers and ransom notes, injection chains, keyloggers, PowerShell stagers, ClickFix HTA droppers, security-tamper scripts, C2 beacons, reverse shells, hidden scheduled tasks, BYOVD drivers, clipboard clippers, UAC bypasses, WMI persistence and rootkit droppers.</p></div>
+<div class="card"><h3 data-i18n="v274">Public threat intelligence feeds</h3><p data-i18n="v275">Optional periodic sync of curated public malicious hash, phishing domain, botnet C2 IP (FeodoTracker) and malicious IP (IPsum) feeds — GET-only, with no local data sent.</p></div>
+</div>
+</div>
+</section>
+<!-- 14 VAULT -->
+<section class="alt" id="vault">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v276">14 · Verum Vault</span><h2 data-i18n="v277">Post-quantum encryption suite</h2>
+<p data-i18n="v278">Built on standard, peer-reviewed cryptographic primitives with no custom ciphers, and with RAM-pinned (<code>VirtualLock</code>) and <code>ZeroizeOnDrop</code> key lifecycle management. <span class="verified">Verified in internal testing</span></p></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v279">Password KDF: Argon2id</h3><p data-i18n="v280">Argon2id v0x13 with fresh 32-byte <code>OsRng</code> salts. At the default PIM of 2 it uses <strong>72 MiB</strong> of memory; PIM 0–1 use 64 MiB, and the cost scales with PIM up to <strong>128 MiB</strong>.</p></div>
+<div class="card"><h3 data-i18n="v281">Post-quantum hybrid keyfiles</h3><p data-i18n="v282">NIST FIPS 203 <strong>ML-KEM-1024 + X25519</strong> hybrid key encapsulation combined with domain-separated BLAKE3 (<code>VERUM-VAULT-PQC-KEM-v1</code>), fully local with no cloud escrow. Your own files (photos, PDFs, audio) can be mixed in as additional keyfiles.</p></div>
+<div class="card"><h3 data-i18n="v283">Key handling</h3><p data-i18n="v284">Keys are pinned in RAM and zeroized when dropped. Key material is designed never to be written to disk in plaintext.</p></div>
+</div>
+<h3 data-i18n="v285" style="margin-top:1.6rem">Seven authenticated cipher cascades</h3>
+<div class="tablewrap"><table>
+<thead><tr><th data-i18n="v286">#</th><th data-i18n="v287">Cascade</th><th data-i18n="v288">Notes</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><code data-i18n="v289">XChaCha20-Poly1305</code></td><td data-i18n="v290">Primary AEAD, 192-bit <code>OsRng</code> nonces</td></tr>
+<tr><td>2</td><td><code data-i18n="v291">AES-256-GCM</code></td><td data-i18n="v292">Hardware-accelerated AES-NI AEAD</td></tr>
+<tr><td>3</td><td><code data-i18n="v293">AES-256 → Twofish-256</code></td><td data-i18n="v294">+ BLAKE3 keyed MAC</td></tr>
+<tr><td>4</td><td><code data-i18n="v295">AES-256 → Serpent-128</code></td><td data-i18n="v294">+ BLAKE3 keyed MAC</td></tr>
+<tr><td>5</td><td><code data-i18n="v296">Twofish-256 → Serpent-128</code></td><td data-i18n="v294">+ BLAKE3 keyed MAC</td></tr>
+<tr><td>6</td><td><code data-i18n="v297">AES-256 → Twofish-256 → Serpent-128</code></td><td data-i18n="v298">Triple cascade + BLAKE3 keyed MAC</td></tr>
+<tr><td>7</td><td><code data-i18n="v299">XChaCha20 → AES-256 → Serpent-128</code></td><td data-i18n="v300">Hybrid triple cascade + BLAKE3 keyed MAC</td></tr>
+</tbody></table></div>
+<p class="muted" data-i18n="v301" style="font-size:.88rem;margin-top:.5rem">Cascade layers use independent subkeys derived via <code>blake3::derive_key</code>. The Serpent layers use Serpent-128.</p>
+<h3 data-i18n="v302" style="margin-top:1.6rem">Six Verum Vault workspaces</h3>
+<div class="grid c2">
+<div class="card"><span class="tag free" data-i18n="v303">Unlocking always free · creation Pro</span><h3 data-i18n="v304">1. Mounted Vaults &amp; Explorer</h3><ul class="clean">
+<li data-i18n="v305"><b>No plaintext markers:</b> containers carry no plaintext magic bytes, headers or length fields, so a container can have any neutral name or extension.</li>
+<li data-i18n="v306"><b>Encrypted virtual filesystem:</b> hides filenames, directory structures, metadata and unused free space; browse, upload, preview and extract files, or mount as a virtual drive letter.</li>
+<li data-i18n="v307"><b>Automatic anti-seizure lock:</b> dismounts vaults, zeroizes RAM keys and clears the clipboard on sleep/hibernate/lid close, Windows lock screen, idle timeout (default 30 min) or USB kill-cord removal.</li>
+<li data-i18n="v308"><b>3-pass quick-wipe of volume headers:</b> emergency button overwrites the 128 KiB header area with three passes of fresh <code>OsRng</code> noise and flushes to disk in under 15 ms, leaving uniform random-looking bytes.</li></ul></div>
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v310">2. Create Container &amp; Hidden Volume</h3><ul class="clean">
+<li data-i18n="v311"><b>Full CSPRNG pre-fill:</b> every byte of a new container (headers, outer space and hidden extent) is filled with uniform <code>OsRng</code> noise at creation.</li>
+<li data-i18n="v312"><b>Plausible-deniability hidden volumes:</b> a hidden volume inside the free-space extent of an outer decoy container, with its own password, PIM and keyfile. Internal statistical tests check identical size, no markers, Shannon entropy above 7.999 bits/byte and a uniform chi-square distribution. <span class="verified">Verified in internal testing</span></li>
+<li data-i18n="v313"><b>Duress password slot:</b> a third password that opens a realistic clean decoy volume or shreds volume headers under coercion.</li>
+<li data-i18n="v314"><b>Volume tools:</b> online volume expander, encrypted header recovery backup, and instant 4 KB header re-seal to rotate password, PIM or ML-KEM-1024 keyfile without re-encrypting the data.</li></ul></div>
+<div class="card"><span class="tag free" data-i18n="v315">Decryption always free · encryption Pro</span><h3 data-i18n="v316">3. File &amp; Folder Vault (.verumf)</h3><p data-i18n="v317">Encrypt or decrypt individual files or entire nested folder trees into authenticated <code>.verumf</code> archives that hide every internal filename and directory structure.</p></div>
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v318">4. ML-KEM-1024 Keyfiles</h3><p data-i18n="v319">Generate, inspect, back up and manage local ML-KEM-1024 + X25519 <code>.verumkey</code> files with no cloud dependency, plus a local ML-KEM-1024 Recovery Key Sealer and the Verum Rescue Kit Exporter for offline disaster recovery. Keep keyfiles on separate, protected media.</p></div>
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v320">5. Dual-Boot OS &amp; USB</h3><ul class="clean">
+<li data-i18n="v321">Inspect physical disks and partitions, and create full-USB encrypted vaults.</li>
+<li data-i18n="v322"><b>Fail-closed pre-flight:</b> detects Secure Boot and BitLocker before touching anything and blocks installation cleanly if either is active, avoiding a BitLocker recovery lockout.</li>
+<li data-i18n="v323"><b>Non-destructive boot architecture:</b> never overwrites Windows <code>{bootmgr}</code> or <code>\EFI\BOOT\BOOTX64.EFI</code>; installs a dedicated neutral UEFI entry (“UEFI OS Loader”) and backs up the original GPT (<code>GPT_ORIGINAL.bak</code>) for clean restoration via Restore Bootloader or the uninstaller.</li>
+<li data-i18n="v324">Option A: single-OS pre-boot protection · Option B: dual-boot hidden OS with GPT masking · Option C: Quantum Slice Pool.</li></ul></div>
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v325">6. 7-Cascade Hardware Benchmark</h3><p data-i18n="v326">Benchmarks throughput (MB/s) of all seven authenticated cipher cascades on your CPU (AES-NI / AVX2), so you can balance speed and defense in depth.</p></div>
+</div>
+</div>
+</section>
+<!-- 15 SHREDDER -->
+<section id="shredder">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v327">15 · Forensic Shredder</span><h2 data-i18n="v328">Forensic shredder &amp; metadata scrubber</h2>
+<p data-i18n="v329">A live storage telemetry header shows the active OS drive (safety locked), secondary storage, sanitization engine and safety enforcer.</p></div>
+<div class="grid c4">
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v330">Secondary disk / USB / SD obliteration</h3><p data-i18n="v331">Sanitizes secondary drives, SSDs, USB sticks and SD cards with 1-pass NIST SP 800-88 BLAKE3-XOF or multi-pass DoD 5220.22-M. The active OS boot drive (<code>C:\</code>) is hard-locked against accidental destruction, and typing <code>OBLITERATE</code> is required.</p></div>
+<div class="card"><span class="tag free" data-i18n="v332">Free &amp; Pro</span><h3 data-i18n="v333">File &amp; folder shredder</h3><p data-i18n="v334">Overwrites every byte in place with cryptographic noise (1-pass NIST or 3-pass DoD 5220.22-M + noise), flushes, truncates to 0 bytes, renames three times to random hex strings to scrub NTFS <code>$MFT</code> filename history, then unlinks.</p></div>
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v335">Free-space &amp; remnant wiper</h3><p data-i18n="v336">Streams BLAKE3-XOF cryptographic noise across unallocated space on a selected drive (full wipe or custom MB cap) so deleted files cannot be carved back.</p></div>
+<div class="card"><span class="tag free" data-i18n="v332">Free &amp; Pro</span><h3 data-i18n="v337">Metadata scrubber</h3><p data-i18n="v338">Strips GPS coordinates, camera serial numbers, XMP/IPTC tags, PNG text/timestamp chunks, WAV broadcast/ID3 headers and PDF Author/Creator fields, fully offline, in place or to a <code>_clean</code> copy.</p></div>
+</div>
+</div>
+</section>
+<!-- 16 APEX -->
+<section class="alt" id="apex">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v339">16 · Apex Guard</span><h2 data-i18n="v340">Verum Apex Guard v2 — journalist &amp; zero-trust suite</h2><p data-i18n="v341">Pro.</p></div>
+<div class="grid c4">
+<div class="card"><h3 data-i18n="v342">Physical USB kill-cord</h3><p data-i18n="v343">Tether an ordinary USB drive as a dead-man's switch. If it is pulled, Verum responds within 600 ms: <b>Level 1</b> dismounts vaults, zeroizes RAM keys and wipes the clipboard; <b>Level 2</b> adds OS lock screen and emergency network blackout; <b>Level 3</b> adds configured rapid-response actions.</p></div>
+<div class="card"><h3 data-i18n="v344">Evil-maid attestation &amp; BadUSB guard</h3><p data-i18n="v345">Cryptographic baselines of the EFI System Partition and hardware topology alert you if the laptop was physically tampered with while unattended.</p></div>
+<div class="card"><h3 data-i18n="v346">Honey-file tripwires &amp; cam/mic guard</h3><p data-i18n="v347">Deploy canary tripwire documents in any folder, alongside live webcam/microphone access alerts.</p></div>
+<div class="card"><h3 data-i18n="v348">Shamir's Secret Sharing</h3><p data-i18n="v349">M-of-N splitting over GF(256): split a passphrase, seed or recovery key into N shards; any M reconstruct it, and M−1 reveal nothing about it.</p></div>
+<div class="card"><h3 data-i18n="v350">Steganographic Ghost Vault</h3><p data-i18n="v351">Conceals encrypted payloads with no magic bytes inside ordinary PNG, WAV or BMP carrier files.</p></div>
+<div class="card"><h3 data-i18n="v352">Post-quantum dead-drop (.verumdrop)</h3><p data-i18n="v353">One-way post-quantum encrypted messages or files sealed to a recipient's ML-KEM-1024 public key, with no shared password needed beforehand.</p></div>
+<div class="card"><h3 data-i18n="v354">RAM cold-boot panic &amp; network isolation</h3><p data-i18n="v355">One-click zeroization of volatile vault buffers plus instant emergency network blackout during an active intrusion.</p></div>
+<div class="card"><h3 data-i18n="v356">Air-gapped QR recovery cards</h3><p data-i18n="v357">Offline pure-Rust QR generator for printable paper recovery cards for <code>.verumkey</code> hashes, Shamir shards and emergency keys.</p></div>
+</div>
+</div>
+</section>
+<!-- 17 GENESIS -->
+<section id="genesis">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v358">17 · Genesis Lab</span><h2 data-i18n="v359">Verum Genesis Lab — advanced cryptographic suite</h2>
+<p data-i18n="v360">Security tools that run entirely on your device, with zero cloud dependencies. Sealing is Pro; unsealing and decoding stay free. Fully offline, pure Rust.</p></div>
+<figure class="shot">
+<picture><source srcset="../assets/verum/genesis-lab.webp" type="image/webp"/><img alt="Verum Genesis Lab screen showing the ultrasonic air-gap key beam, offline time-lock capsule, keystroke-DNA biometric lock and 8-reality chameleon vault panels" data-i18n-alt="va001" height="1002" src="../assets/verum/genesis-lab.webp" width="1909"/></picture>
+<figcaption data-i18n="v361">Verum Genesis Lab: air-gap sound key beam, time-lock capsule, keystroke-DNA lock and chameleon vault.</figcaption>
+</figure>
+<div class="grid c3" style="margin-top:1.2rem">
+<div class="card"><span class="tag" data-i18n="v362">VSONIC1 · Hamming(7,4)</span><h3 data-i18n="v363">Ultrasonic / acoustic air-gap key beam</h3><p data-i18n="v364">Transmit encrypted keys, Shamir shards or short secrets between two air-gapped laptops purely via sound waves — audible sci-fi modem (1.8 / 3.0 kHz) or near-ultrasonic mode, with live speaker broadcast and WAV export/decode. No Wi-Fi, Bluetooth, USB or camera.</p></div>
+<div class="card"><span class="tag" data-i18n="v365">VTIMELOCK1 · MIT RSW</span><h3 data-i18n="v366">Offline time-lock capsule</h3><p data-i18n="v367">Seals files or secrets to the future with a Rivest–Shamir–Wagner time-lock puzzle based on sequential modular squaring, with crash-safe <code>.ckpt</code> pause/resume checkpoints. Opening needs real sequential computation that cannot be parallelized across GPUs. Offered as a time-lock demonstration and convenience feature.</p></div>
+<div class="card"><span class="tag" data-i18n="v368">VTYPEDNA1</span><h3 data-i18n="v369">Keystroke-DNA biometric lock</h3><p data-i18n="v370">Binds encryption not only to what you type but how you type it, combining your passphrase with your typing flight-time and dwell-time rhythm through a cryptographic fuzzy extractor.</p></div>
+<div class="card"><span class="tag" data-i18n="v371">VCHAMELEON1</span><h3 data-i18n="v372">Holographic 8-reality chameleon vault</h3><p data-i18n="v373">Packs 1 to 8 independent encrypted realities inside a single uniform container with no magic bytes; each passphrase unlocks only its own reality, with no structural trace of how many others exist.</p></div>
+<div class="card"><span class="tag" data-i18n="v374">Workspace</span><h3 data-i18n="v375">Zero-disk phantom RAM workspace</h3><p data-i18n="v376">An ephemeral scratchpad and file workspace that exists only in RAM and is never written to disk, with an instant <code>3× ESC</code> incinerate panic wipe.</p></div>
+<div class="card"><span class="tag" data-i18n="v377">Entropy</span><h3 data-i18n="v378">Physical chaos entropy forge</h3><p data-i18n="v379">Mixes the OS CSPRNG with hardware timing jitter and optional mouse/physical entropy via BLAKE3-XOF to generate cryptographic keys and diceware passphrases.</p></div>
+</div>
+</div>
+</section>
+<!-- 18 SINGULARITY -->
+<section class="alt" id="singularity">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v380">18 · Singularity Lab</span><h2 data-i18n="v381">Verum Singularity Lab — quantum &amp; biometric cryptographic suite</h2>
+<p data-i18n="v382">Sealing is Pro; unsealing and verifying stay free. Fully offline, pure Rust.</p></div>
+<div class="grid c3">
+<div class="card"><span class="tag" data-i18n="v383">.fasta</span><h3 data-i18n="v384">Synthetic DNA cryptographic vault</h3><p data-i18n="v385">Encodes authenticated ciphertext into biochemically valid A/C/G/T DNA sequences with balanced ~50% GC content, no homopolymer runs and mutation-tolerant error correction, for archival storage or DNA synthesis pipelines.</p></div>
+<div class="card"><span class="tag" data-i18n="v386">Naor–Shamir (2,2)</span><h3 data-i18n="v387">Optical Mirage visual cryptography</h3><p data-i18n="v388">Splits a secret image or recovery text into two random black-and-white transparency shares. Each share alone is random noise; stacking the two reveals the secret to the human eye, with no computer needed.</p></div>
+<div class="card"><span class="tag" data-i18n="v389">.verumsoul</span><h3 data-i18n="v390">Silicon PUF hardware-soul lock</h3><p data-i18n="v391">Binds encrypted data to the machine's hardware identity, with no key stored on disk, so it can be decrypted only on the originating PC.</p></div>
+<div class="card"><span class="tag" data-i18n="v392">Honey-style · experimental</span><h3 data-i18n="v393">Honey-style decoy capsule</h3><p data-i18n="v394">A decoy-output, honey-style capsule: a wrong password yields a plausible-looking fake secret instead of a decryption error, so an offline attacker gets no clear wrong-password signal. Experimental research feature.</p></div>
+<div class="card"><span class="tag" data-i18n="v395">.verumspace</span><h3 data-i18n="v396">Passive Wi-Fi / RF room geofence lock</h3><p data-i18n="v397">Locks a file to the ambient Wi-Fi BSSID/RF fingerprint of a physical room, using Shamir M-of-N threshold tolerance — no GPS and no internet.</p></div>
+<div class="card"><span class="tag" data-i18n="v398">VPROOF1 · VBURN1</span><h3 data-i18n="v399">Zero-knowledge witness proof &amp; burn-after-N-reads</h3><p data-i18n="v400">Prove possession of a secret or document hash to a third party without revealing it (Schnorr-style proof), and seal a capsule with a strict read counter that destroys its header after the allowed number of reads.</p></div>
+</div>
+</div>
+</section>
+<!-- 19 SOC -->
+<section id="soc">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v401">19 · SOC AI Analyst</span><h2 data-i18n="v402">SOC AI Analyst &amp; multi-factor AI autopilot</h2><p data-i18n="v403">Pro, fully bring-your-own-key and opt-in.</p></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v404">Flexible providers</h3><p data-i18n="v405">Connect to OpenRouter or any OpenAI-compatible cloud endpoint, or run fully locally and air-gapped with Ollama / LM Studio (<code>http://127.0.0.1:11434/v1</code>).</p></div>
+<div class="card"><h3 data-i18n="v406">Live host telemetry context</h3><p data-i18n="v407">Attach sanitized process trees, detections, network exposure or Binary X-Ray findings to a forensic chat session to investigate suspicious activity in plain language.</p></div>
+<div class="card"><h3 data-i18n="v408">Multi-factor autopilot triage</h3><ul class="clean">
+<li data-i18n="v409"><b>Auto-quarantine:</b> optionally lets AI quarantine high-confidence malicious detections.</li>
+<li data-i18n="v410"><b>Signed-benign auto-accept:</b> resolves false positives only when several independent proofs align: valid Authenticode signature, non-LOLBin check, and AI confidence above your threshold (75–99%, default 80%).</li>
+<li data-i18n="v411"><b>No forced cloud use:</b> without an API key, no AI calls are made and the local engines and Local Risk Advisor take over.</li></ul></div>
+</div>
+</div>
+</section>
+<!-- 20 SETTINGS -->
+<section class="alt" id="settings">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v412">20 · Settings</span><h2 data-i18n="v413">Appearance, 10 UI shells, 26 languages, feeds &amp; integrations</h2>
+<p data-i18n="v414">Every visual, behavioral, privacy and integration preference is under your control.</p></div>
+<h3 data-i18n="v415">10 UI shells</h3>
+<div class="tablewrap"><table>
+<thead><tr><th data-i18n="v416">Tier</th><th data-i18n="v417">Shell</th><th data-i18n="v418">Theme &amp; layout</th></tr></thead>
+<tbody>
+<tr><td data-i18n="v419">Core (Free)</td><td data-i18n="v420">Classic Default</td><td data-i18n="v421">Original 18-item sidebar, Bento Command Deck, 2-tier AEGIS Forensics, all Vault &amp; Lab tabs.</td></tr>
+<tr><td data-i18n="v419">Core (Free)</td><td data-i18n="v422">Aegis Command Deck</td><td data-i18n="v423">Obsidian &amp; emerald frameless 7-blade tactical deck with 3D Aegis Defense Core and live AI triage.</td></tr>
+<tr><td data-i18n="v419">Core (Free)</td><td data-i18n="v424">Singularity Core</td><td data-i18n="v425">Zero-gravity plasma wing-arcs tethered by glowing filaments to a 3D liquid-energy core.</td></tr>
+<tr><td data-i18n="v419">Core (Free)</td><td data-i18n="v426">Valkyrie Tactical HUD</td><td data-i18n="v427">Aerospace gunmetal &amp; amber cockpit cartridges, altitude arcs and 3D laser defense dome.</td></tr>
+<tr><td data-i18n="v419">Core (Free)</td><td data-i18n="v428">Celestial Monolith</td><td data-i18n="v429">Arctic white &amp; champagne-gold titanium wings, recessed vault chamber and sapphire core (light).</td></tr>
+<tr><td data-i18n="v430">Collector's (Pro)</td><td data-i18n="v431">Sovereign Tourbillon</td><td data-i18n="v432">Forged carbon fiber, brushed rose-gold, ruby pivots and a 3D mechanical skeleton tourbillon.</td></tr>
+<tr><td data-i18n="v430">Collector's (Pro)</td><td data-i18n="v433">Neo-Edo Shogun</td><td data-i18n="v434">Obsidian lacquer, vermilion crimson and calligraphy around a 3D holographic samurai seal.</td></tr>
+<tr><td data-i18n="v430">Collector's (Pro)</td><td data-i18n="v435">Helios Dyson Core</td><td data-i18n="v436">Eclipse-black obsidian and molten solar gold around a 3D blazing star in a Dyson lattice.</td></tr>
+<tr><td data-i18n="v430">Collector's (Pro)</td><td data-i18n="v437">Sub-Zero Cryo-Core</td><td data-i18n="v438">Midnight blue and frosted cryo glass around a 3D levitating cryogenic processor.</td></tr>
+<tr><td data-i18n="v430">Collector's (Pro)</td><td data-i18n="v439">Abyssal Sonar</td><td data-i18n="v440">Deep navy and bioluminescent teal with a 3D sweeping submarine sonar over a trench.</td></tr>
+</tbody></table></div>
+<p class="muted" data-i18n="v441" style="font-size:.88rem">Switch shells instantly with no data loss: 5 core shells in Free &amp; Pro, 5 Collector's Edition 3D WebGL shells in Pro / Trial.</p>
+<div class="grid c2" style="margin-top:1.2rem">
+<div class="card"><h3 data-i18n="v442">Live visual customizer</h3><ul class="clean">
+<li data-i18n="v443"><b>7 accent presets:</b> Theme Default, Emerald Protocol, Molten Amber, Cobalt Sentinel, Ultraviolet Plasma, Crimson Zero-Day, and Custom Hex (primary + secondary pickers).</li>
+<li data-i18n="v444"><b>Surface style:</b> Glassmorphism, Solid Tactical or High-Contrast.</li>
+<li data-i18n="v445"><b>Performance:</b> Balanced, High Fidelity, or Low-Power / Reduced Motion.</li>
+<li data-i18n="v446"><b>5 HUD layer toggles:</b> Cyber-Grid Backdrop, Scanlines Overlay, Ambient Aurora &amp; Core Glow, Bottom Micro-Telemetry &amp; Service Bar, Compact Card Density.</li></ul></div>
+<div class="card"><h3 data-i18n="v447">26 bundled offline languages</h3><p data-i18n="v448">Instant live switching with no restart, covering menus, headers, descriptions, placeholders, badges, dynamic views and modals, with RTL layout for Arabic, synced with the Setup Wizard choice.</p>
+<div class="chips"><span data-i18n="v449">English</span><span data-i18n="v450">Nederlands</span><span data-i18n="v451">Deutsch</span><span data-i18n="v452">Français</span><span data-i18n="v453">Español</span><span data-i18n="v454">Português</span><span data-i18n="v455">Italiano</span><span data-i18n="v456">Polski</span><span data-i18n="v457">Čeština</span><span data-i18n="v458">Română</span><span data-i18n="v459">Magyar</span><span data-i18n="v460">Ελληνικά</span><span data-i18n="v461">Svenska</span><span data-i18n="v462">Norsk</span><span data-i18n="v463">Dansk</span><span data-i18n="v464">Suomi</span><span data-i18n="v465">Türkçe</span><span data-i18n="v466">Русский</span><span data-i18n="v467">Українська</span><span data-i18n="v468">العربية (RTL)</span><span data-i18n="v469">简体中文</span><span data-i18n="v470">繁體中文</span><span data-i18n="v471">日本語</span><span data-i18n="v472">한국어</span><span data-i18n="v473">Tiếng Việt</span><span data-i18n="v474">Bahasa Indonesia</span></div></div>
+<div class="card"><h3 data-i18n="v475">Behavior, notifications &amp; frames</h3><ul class="clean">
+<li data-i18n="v476">Classic shell Dark / Light mode.</li>
+<li data-i18n="v477">Desktop toast notifications on or muted.</li>
+<li data-i18n="v478">Quiet bulk scan mode: one summary toast, findings queued in the Scan Review Queue.</li>
+<li data-i18n="v479">AEGIS Safe Perimeter Frame: green corners + browser/banking frame, active browser &amp; banking window only, or disabled.</li>
+<li data-i18n="v480">Quarantine auto-pruning after a set number of days (default 30).</li></ul></div>
+<div class="card"><h3 data-i18n="v481">Community threat feeds &amp; opt-in hash sharing</h3><ul class="clean">
+<li data-i18n="v482">Use public GitHub whitelist (Pro): auto-trust files whose exact SHA-256 matches the community-verified feed.</li>
+<li data-i18n="v483">Use public GitHub blacklist: sync verified malicious file-hash indicators.</li>
+<li data-i18n="v484"><b>Help the community (off by default):</b> opt-in only. Sends only sanitized <code>name|sha256</code> (signed non-LOLBin whitelist items) or <code>name|sha256</code> plus evidence (confirmed malware). Never sends raw paths, usernames, browser URLs or test entries; carries the license header, deduplicates HTTP 409 responses and refreshes an expired lease once.</li>
+<li data-i18n="v485">Community gateway: <code>https://protect-gate.verumvault.nl</code>.</li></ul></div>
+<div class="card"><h3 data-i18n="v486">AI, banking, VirusTotal, Discord &amp; migration</h3><ul class="clean">
+<li data-i18n="v487">AI API base URL (default OpenRouter; local Ollama / LM Studio supported), API key and model ID, stored in the ACL-locked database.</li>
+<li data-i18n="v488">Autopilot AI auto-quarantine and multi-factor auto-accept with minimum confidence (75–99%).</li>
+<li data-i18n="v489">Custom protected banking &amp; crypto keywords for the Gold Frame.</li>
+<li data-i18n="v490">Optional VirusTotal API key for on-demand SHA-256 lookups.</li>
+<li data-i18n="v491">Optional Discord webhook for forwarding critical alerts to a private channel.</li>
+<li data-i18n="v492">One-click import of legacy backup configurations.</li></ul></div>
+</div>
+</div>
+</section>
+<!-- 21 LICENSING -->
+<section id="licensing">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v493">21 · Licensing &amp; updates</span><h2 data-i18n="v494">Zero-PII Ed25519 licensing, tiers &amp; signed delta updater</h2></div>
+<div class="grid c3">
+<div class="card"><span class="tag" data-i18n="v495">Trial</span><h3 data-i18n="v496">14-day free trial</h3><p data-i18n="v497">Full Pro unlocked. Starts online with no signup (one per PC hardware ID) to try every Pro module, lab and Collector's Edition theme.</p></div>
+<div class="card"><span class="tag free" data-i18n="v498">Forever free</span><h3 data-i18n="v499">Free Edition</h3><p data-i18n="v500">Graceful fallback when the trial ends, supported by an official Forever-Free license via <code>license-gate.verumvault.nl</code> (refreshed within its 30-day lease). You never lose core real-time protection, Safe Banking, the browser companion, file shredder, metadata scrubber, or the ability to unlock and decrypt any existing Verum Vault container, <code>.verumf</code> file, Time-Travel snapshot or Genesis/Singularity capsule.</p></div>
+<div class="card"><span class="tag pro" data-i18n="v309">Pro</span><h3 data-i18n="v501">Verum Protect Pro</h3><p data-i18n="v502">Activate online with an opaque activation code, or paste an offline Ed25519-signed <code>VLIC1</code> license key for fully air-gapped machines.</p></div>
+</div>
+<div class="grid c2" style="margin-top:1rem">
+<div class="card"><h3 data-i18n="v503">Zero-PII licensing</h3><ul class="clean">
+<li data-i18n="v504">No accounts, no email, no name: an opaque <code>VLIC1</code> Ed25519-signed token bound to a one-way salted hardware hash.</li>
+<li data-i18n="v505">Clock-rollback guard detects system clock tampering against signed server timestamps.</li>
+<li data-i18n="v506">Dual-layer enforcement: Pro gates are enforced in the UI and cryptographically in the Rust service (HTTP 403); test/simulator controls are compiled out of production builds.</li></ul></div>
+<div class="card"><h3 data-i18n="v507">Pure-Rust Ed25519-verified delta updater</h3><ul class="clean">
+<li data-i18n="v508">No batch scripts: updates are staged and swapped entirely in Rust.</li>
+<li data-i18n="v509">Verifies the Ed25519 signature of the release manifest from DonTranQuiL/verum-protect, rejects downgrades and replayed manifests, and skips unchanged components by SHA-256.</li>
+<li data-i18n="v510">Hardened single-handle swap: component-name allowlist, staging confined to the staging directory, hash-and-copy from one file handle, SHA-256 re-verified before and after atomic rename, and automatic rollback from backup if verification fails.</li></ul></div>
+</div>
+</div>
+</section>
+<!-- 22 DEPLOYMENT -->
+<section class="alt" id="deployment">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v511">22 · Deployment</span><h2 data-i18n="v512">Setup wizard, silent enterprise deployment &amp; clean uninstall</h2></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v513">5-step offline setup wizard</h3><p data-i18n="v514">Windows installer and Linux <code>.run</code>. Fully offline, native dark title bar, CSS/SVG micro-animations, multi-language selector synced to the app, explicit opt-in review before enabling community feeds, and selectable options: core suite, shortcuts, Windows service, UEFI bootloader files, <code>.verum</code>/<code>.verumf</code>/<code>.verumkey</code> file associations and autostart.</p></div>
+<div class="card"><h3 data-i18n="v515">Silent enterprise flags</h3><ul class="clean">
+<li data-i18n="v516">Silent install: <code>/S</code> (also <code>/SILENT</code>, <code>/VERYSILENT</code>).</li>
+<li data-i18n="v517">Silent uninstall: <code>VerumUninstall.exe /S</code>; add <code>/PURGE</code> to remove <code>C:\ProgramData\VerumProtect\Data</code> while preserving user vaults unless explicitly deleted.</li></ul></div>
+<div class="card"><h3 data-i18n="v518">Clean uninstallation</h3><ul class="clean">
+<li data-i18n="v519">Designed to restore the original GPT backup and any UEFI fallback loader before removing the Verum boot folder, in pure Rust (<code>mountvol</code> + <code>std::fs</code>), and to report failure with a non-zero exit code.</li>
+<li data-i18n="v520">Stops and removes <code>VerumProtectSvc</code>, cleans registry associations and legacy <code>%LOCALAPPDATA%\CookieShield</code> / temporary BCD files, and removes locked binaries via <code>MoveFileExW</code> on reboot, with no elevated <code>cmd.exe</code>.</li>
+<li data-i18n="v521">Every release publishes <code>SHA256SUMS.txt</code> for installers and delta components.</li></ul></div>
+</div>
+</div>
+</section>
+<!-- 23 PRIVACY -->
+<section id="privacy">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num" data-i18n="v522">23 · Privacy &amp; threat model</span><h2 data-i18n="v523">Privacy commitment &amp; honest threat model</h2>
+<p data-i18n="v524">Real security comes from verifiable engineering and honesty, not marketing hype.</p></div>
+<div class="grid c3">
+<div class="card"><h3 data-i18n="v525">Reviewable outbound privacy core</h3><p data-i18n="v526">Every outbound network call (license register/verify, signed update checks, opt-in community feed downloads/submissions, optional VirusTotal/CIRCL/AI/Sysmon/public IOC feeds) is isolated in one small, reviewable crate, <code>crates/verum-privacy-outbound</code>, with no detection-engine logic, documented field by field in the outbound network manifest and privacy statement.</p></div>
+<div class="card"><h3 data-i18n="v527">No background tracking</h3><p data-i18n="v528">With optional cloud feeds and AI left off, Verum Protect and Verum Vault operate fully offline.</p></div>
+<div class="card"><h3 data-i18n="v529">Honest boundaries</h3><p data-i18n="v530">No software can defeat an attacker who already has live, unlocked access to your running session, a weak or known password, a pre-existing hardware keylogger, or a pre-existing Ring-0 rootkit. Verum Protect documents its limitations and on-disk artifacts openly.</p></div>
+</div>
+<p class="note" data-i18n="v531">Security and privacy claims on this page are <span class="verified">Verified in internal testing</span>. An independent audit is planned. Verum Protect is closed source today; the outbound privacy crate is designed to be reviewable.</p>
+</div>
+</section>
+<section class="alt" id="verumvault">
+<div class="wrap vv">
+<div>
+<div class="vv-brand"><img alt="VerumVault logo" data-i18n-alt="va002" height="64" sizes="64px" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" width="64"/><div><h2 data-i18n="v006">VerumVault</h2><span class="eyebrow" data-i18n="v532">100% local. Zero upload.</span></div></div>
+<h3 class="vv-tagline" data-i18n="v533">Privacy tools that run on your device, not our servers.</h3>
+<p data-i18n="v534">VerumVault is a free privacy toolbox that runs entirely in your own browser. It anonymises letters and documents (PDF, Word, text) before you share them with ChatGPT, Claude or Gemini, then puts the real data back on your device. No upload, no account.</p>
+<div class="btnrow"><a class="btn primary" data-i18n="v535" href="https://verumvault.nl" rel="noopener noreferrer" target="_blank">Open VerumVault ↗</a></div>
+</div>
+<div class="card">
+<h3 data-i18n="v536">Available now</h3>
+<ul class="clean">
+<li data-i18n="v537"><b>Anonymiser in NL, EN, DE and IT:</b> names, BSN/ID &amp; tax numbers, IBANs, addresses, phone numbers and case numbers.</li>
+<li data-i18n="v538"><b><a href="https://verumvault.nl/geavanceerd" rel="noopener noreferrer" target="_blank">Advanced mode</a></b> for anonymising documents.</li>
+<li data-i18n="v539"><b><a href="https://verumvault.nl/veilig-versturen/" rel="noopener noreferrer" target="_blank">Veilig versturen</a></b>: peer-to-peer file sending with QR pairing, and offline .vvault sealing.</li>
+<li data-i18n="v540"><b>Install as an app (PWA)</b> on iOS and Android; works offline.</li>
+<li data-i18n="v541"><b><a href="https://verumvault.nl/blog/" rel="noopener noreferrer" target="_blank">GDPR/AVG blog</a></b> in four languages.</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- VERUM FAMILY -->
+<section class="alt" id="family">
+<div class="wrap">
+<div class="sec-head"><div class="family-heading"><img alt="" class="verum-logo" height="32" sizes="32px" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" width="32"/><span class="sec-num" data-i18n="v542">Verum product family</span></div><h2 data-i18n="v543">More from Verum</h2>
+<p data-i18n="v544">Verum Protect is the flagship of the Verum family.</p></div>
+<div class="family-strip">
+<div class="card"><div class="chips"><span class="badge" data-i18n="v007">Beta — coming soon</span><span class="flag" data-i18n="v545">Flagship</span></div><h3 data-i18n="v546" style="margin-top:.6rem">Verum Protect &amp; Verum Vault</h3><p data-i18n="v010">Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</p><p class="muted" data-i18n="v547">Commercial, licensed software.</p></div>
+<div class="card entry soon"><span class="badge" data-i18n="v548">Coming soon</span><h3 data-i18n="v549" style="margin-top:.6rem">VerumNVR</h3><p data-i18n="v550">Privacy-first, local camera/NVR software. Zero telemetry.</p></div>
+<div class="card entry soon"><span class="badge" data-i18n="v548">Coming soon</span><h3 data-i18n="v551" style="margin-top:.6rem">VerumFrame</h3><p data-i18n="v552">Privacy-first local screenshot tool that blurs sensitive details like cards and names automatically.</p><p class="muted" data-i18n="v553">You choose what gets blurred. Fully local, no internet required.</p></div>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<section class="alt">
+<div class="wrap" style="text-align:center">
+<span class="badge" data-i18n="v007">Beta — coming soon</span>
+<h2 data-i18n="v554" style="margin-top:.8rem">Follow Verum Protect</h2>
+<p class="muted" data-i18n="v555">Verum Protect is in beta. Release news will be shared when it is ready.</p>
+<div class="btnrow" style="justify-content:center">
+<a class="btn primary" data-i18n="v556" href="https://verumvault.nl" rel="noopener noreferrer" target="_blank">Visit VerumVault</a>
+<a class="btn ghost" data-i18n="v557" href="https://github.com/DonTranQuiL/verum-protect" rel="noopener noreferrer" target="_blank">Community whitelist feed</a>
+<a class="btn ghost" data-i18n="v558" href="../">Back to DonTranQuiL home</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span data-i18n="v559">Verum Protect &amp; Verum Vault · Crafted in pure Rust by Don TranQuiL · <a href="../">DonTranQuiL home</a> · <a href="../integrations/">Home Assistant integrations</a></span>
+<div class="donate">
+<a class="kofi" data-i18n="v560" href="https://ko-fi.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">Support on Ko-fi</a>
+<a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Donate using Liberapay" class="btn-img" data-i18n-alt="va003" src="https://liberapay.com/assets/widgets/donate.svg"/></a>
+<a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Liberapay patrons" data-i18n-alt="va004" src="https://img.shields.io/liberapay/patrons/Malosaaa.svg?logo=liberapay&amp;style=for-the-badge"/></a>
+<a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Liberapay goal" data-i18n-alt="va005" src="https://img.shields.io/liberapay/goal/Malosaaa.svg?logo=liberapay&amp;style=for-the-badge"/></a>
+</div>
+</div>
+</footer>
+  <script src="../assets/i18n.js" defer></script>
 </body>
 </html>
