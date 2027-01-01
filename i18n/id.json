@@ -699,5 +699,9 @@
  "i040": "Menyajikan berita lokal dan laporan cuaca secara langsung.",
  "i041": "Pantau kebutuhan mencuci pakaian.",
  "i042": "DonTranQuiL - Portofolio Sumber Terbuka",
- "ui001": "Bahasa"
+ "ui001": "Bahasa",
+ "ui002": "Menu",
+ "ui003": "Buka menu",
+ "ui004": "Tutup menu",
+ "ui005": "Keamanan dan enkripsi local-first dari keluarga Verum, dengan integrasi Home Assistant sumber terbuka."
 }

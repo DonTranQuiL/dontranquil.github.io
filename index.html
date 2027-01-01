@@ -1,84 +1,139 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#0b1220" name="theme-color"/>
 <title data-i18n="fm001">DonTranQuiL — Verum Products &amp; Home Assistant Integrations</title>
 <meta content="DonTranQuiL builds the Verum product family, led by Verum Protect, a local-first security and encryption suite for Windows and Linux, and open-source Home Assistant integrations." data-i18n-content="fm002" name="description"/>
+<link href="assets/verum/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/verum/icon-512.png" rel="icon" sizes="512x512" type="image/png"/>
+<link href="assets/verum/icon-192.png" rel="apple-touch-icon"/>
 <link href="assets/site.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<header class="topbar">
-<div class="wrap">
+<header class="topbar" id="topbar">
+<div class="wrap bar">
 <a class="brand" data-i18n="f001" href="./"><span class="mark">D</span> DonTranQuiL</a>
-<nav aria-label="Main" class="nav" data-i18n-aria="fa005">
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="ui003" data-label-open="ui003" data-label-close="ui004">
+<span class="menu-btn-lines" aria-hidden="true"></span>
+<span class="sr-only" data-menu-open data-i18n="ui003">Open menu</span><span class="sr-only" data-menu-close data-i18n="ui004">Close menu</span>
+</button>
+<nav aria-label="Main" class="nav" id="site-nav" data-i18n-aria="fa005">
 <a data-i18n="f002" href="#verum">Verum</a>
 <a data-i18n="f003" href="verum-protect/">Verum Protect</a>
 <a data-i18n="f004" href="#verumvault">VerumVault</a>
 <a data-i18n="f005" href="integrations/">Home Assistant Integrations</a>
-<a data-i18n="f006" href="#about">About</a>
+<a data-i18n="f006" href="about/">About</a>
 <a data-i18n="f007" href="https://discord.gg/qaHPTTKHae" rel="noopener noreferrer" target="_blank">Discord</a>
 <a data-i18n="f008" href="https://github.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">GitHub</a>
 </nav>
 </div>
 </header>
 <main>
-<section class="hero">
-<div class="wrap">
+<section class="hero hero-home">
+<canvas class="hero-fx" aria-hidden="true"></canvas>
+<div class="hero-aurora" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div class="hero-copy">
 <span class="eyebrow" data-i18n="f009">DonTranQuiL Portfolio</span>
 <h1 data-i18n="f010">The <span class="grad">Verum</span> product family and <span class="grad">smart-home integrations</span>, built with privacy first.</h1>
-<p class="lead" data-i18n="f011">DonTranQuiL develops the <strong>Verum</strong> product family, led by <strong>Verum Protect</strong>, a local-first endpoint defense, privacy and post-quantum encryption suite for Windows and Linux, and a growing collection of open-source <strong>Home Assistant integrations</strong> for energy, weather, traffic, transport and more.</p>
+<p class="lead" data-i18n="ui005">Local-first security and encryption from the Verum family, with open-source Home Assistant integrations.</p>
 <div class="btnrow">
 <a class="btn primary" data-i18n="f012" href="#verum">Explore Verum products</a>
-<a class="btn ghost" data-i18n="f013" href="#verumvault">Discover VerumVault</a>
 <a class="btn ghost" data-i18n="f014" href="integrations/">Browse Home Assistant integrations</a>
 </div>
 </div>
+<div class="hero-art" aria-hidden="true">
+<svg class="shield-art" viewBox="0 0 420 460" role="presentation">
+<defs>
+<linearGradient id="sg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#34d399"/>
+<stop offset="1" stop-color="#047857"/>
+</linearGradient>
+<radialGradient id="glow" cx="50%" cy="42%" r="50%">
+<stop offset="0" stop-color="#34d399" stop-opacity=".55"/>
+<stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+</radialGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+</defs>
+<circle cx="210" cy="210" r="168" fill="url(#glow)"/>
+<g class="orbit orbit-a" fill="none" stroke="#34d399" stroke-opacity=".35">
+<ellipse cx="210" cy="220" rx="176" ry="62" transform="rotate(-18 210 220)"/>
+</g>
+<g class="orbit orbit-b" fill="none" stroke="#6ee7b7" stroke-opacity=".28">
+<ellipse cx="210" cy="220" rx="150" ry="188" transform="rotate(24 210 220)"/>
+</g>
+<path d="M210 46 L338 98 V214 C338 304 286 372 210 414 C134 372 82 304 82 214 V98 Z" fill="#0b1220" stroke="url(#sg)" stroke-width="3"/>
+<path d="M210 74 L314 116 V214 C314 288 272 346 210 382 C148 346 106 288 106 214 V116 Z" fill="rgba(16,185,129,.08)" stroke="rgba(52,211,153,.35)" stroke-width="1.5"/>
+<rect x="168" y="196" width="84" height="68" rx="12" fill="#06281f" stroke="#6ee7b7" stroke-width="2"/>
+<path d="M184 196 V176 a26 26 0 0 1 52 0 v20" fill="none" stroke="#6ee7b7" stroke-width="6" stroke-linecap="round"/>
+<circle cx="210" cy="226" r="7" fill="#34d399"/>
+<path d="M210 232 v16" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+</svg>
+</div>
+</div>
 </section>
+
 <section id="verum">
 <div class="wrap">
-<div class="sec-head" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;max-width:none">
-<div style="max-width:48rem">
-<div class="family-heading"><img alt="" class="verum-logo" height="32" sizes="32px" src="assets/verum/icon-192.png" srcset="assets/verum/icon-192.png 192w, assets/verum/icon-512.png 512w" width="32"/><span class="sec-num" data-i18n="f015">Verum product family</span></div>
+<div class="sec-head reveal">
+<div class="family-heading"><img alt="" class="verum-logo" height="36" src="assets/verum/icon-512.png" width="36"/><span class="sec-num" data-i18n="f015">Verum product family</span></div>
 <h2 data-i18n="f016">Verum — privacy-first software</h2>
 <p data-i18n="f017">Verum Protect is the flagship of the Verum family. More Verum products are on the way.</p>
 </div>
-<a class="btn ghost" data-i18n="f018" href="#verumvault">VerumVault · 100% local. Zero upload. ↓</a>
-</div>
-<div class="grid c3">
-<a class="card entry verum" href="verum-protect/">
+<div class="grid c3 family-grid reveal-stagger">
+<a class="card entry product verum tilt" href="verum-protect/">
+<div class="product-top">
+<span class="product-icon" aria-hidden="true">
+<svg viewBox="0 0 48 48" width="48" height="48"><path d="M24 4 L42 11 V23 C42 34 35 42 24 46 C13 42 6 34 6 23 V11 Z" fill="none" stroke="#34d399" stroke-width="2.2"/><rect x="18" y="22" width="12" height="10" rx="2" fill="none" stroke="#a7f3d0" stroke-width="1.8"/><path d="M20.5 22 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#a7f3d0" stroke-width="1.8"/></svg>
+</span>
 <div class="chips"><span class="badge" data-i18n="f019">Beta — coming soon</span><span class="flag" data-i18n="f020">Flagship</span></div>
-<h2 data-i18n="f003">Verum Protect</h2>
+</div>
+<h3 data-i18n="f003">Verum Protect</h3>
 <p><strong data-i18n="f021">Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</strong></p>
 <p class="muted" data-i18n="f022">Commercial, licensed software for Windows 10/11 and Linux, written in Rust.</p>
 <p data-i18n="f023">Real-time endpoint defense with 30 protection modules, deep host forensics, a cross-browser companion, and <strong>Verum Vault</strong>: offline post-quantum encryption with hidden volumes and deniable storage. No account required.</p>
 <div class="chips"><span data-i18n="f024">Endpoint defense</span><span data-i18n="f025">Verum Vault</span><span data-i18n="f026">Privacy</span><span data-i18n="f027">Genesis &amp; Singularity Labs</span><span data-i18n="f028">Community whitelist</span></div>
 <span class="go" data-i18n="f029">View Verum Protect →</span>
 </a>
-<div class="card entry soon">
+<article class="card entry product soon tilt">
+<div class="product-top">
+<span class="product-icon" aria-hidden="true">
+<svg viewBox="0 0 48 48" width="48" height="48"><rect x="7" y="14" width="26" height="20" rx="4" fill="none" stroke="#34d399" stroke-width="2.2"/><path d="M33 21 L42 16 V32 L33 27 Z" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round"/><circle cx="20" cy="24" r="5" fill="none" stroke="#a7f3d0" stroke-width="1.8"/></svg>
+</span>
 <span class="badge" data-i18n="f030">Coming soon</span>
-<h2 data-i18n="f031">VerumNVR</h2>
-<p data-i18n="f032">Privacy-first, local camera/NVR software. Zero telemetry.</p>
 </div>
-<div class="card entry soon">
+<h3 data-i18n="f031">VerumNVR</h3>
+<p data-i18n="f032">Privacy-first, local camera/NVR software. Zero telemetry.</p>
+</article>
+<article class="card entry product soon tilt">
+<div class="product-top">
+<span class="product-icon" aria-hidden="true">
+<svg viewBox="0 0 48 48" width="48" height="48"><rect x="8" y="8" width="32" height="32" rx="6" fill="none" stroke="#34d399" stroke-width="2.2"/><circle cx="18" cy="19" r="3.2" fill="none" stroke="#a7f3d0" stroke-width="1.8"/><path d="M12 34 L21 24 L27 30 L32 25 L37 34" fill="none" stroke="#a7f3d0" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</span>
 <span class="badge" data-i18n="f030">Coming soon</span>
-<h2 data-i18n="f033">VerumFrame</h2>
+</div>
+<h3 data-i18n="f033">VerumFrame</h3>
 <p data-i18n="f034">Privacy-first local screenshot tool that blurs sensitive details like cards and names automatically.</p>
 <p class="muted" data-i18n="f035">You choose what gets blurred. Fully local, no internet required.</p>
-</div>
+</article>
 </div>
 </div>
 </section>
+
 <section class="alt" id="verumvault">
-<div class="wrap vv">
+<div class="wrap vv reveal">
 <div>
-<div class="vv-brand"><img alt="VerumVault logo" data-i18n-alt="fa001" height="64" sizes="64px" src="assets/verum/icon-192.png" srcset="assets/verum/icon-192.png 192w, assets/verum/icon-512.png 512w" width="64"/><div><h2 data-i18n="f004">VerumVault</h2><span class="eyebrow" data-i18n="f036">100% local. Zero upload.</span></div></div>
+<div class="vv-brand"><img alt="VerumVault logo" data-i18n-alt="fa001" height="72" src="assets/verum/icon-512.png" width="72"/><div><h2 data-i18n="f004">VerumVault</h2><span class="eyebrow" data-i18n="f036">100% local. Zero upload.</span></div></div>
 <h3 class="vv-tagline" data-i18n="f037">Privacy tools that run on your device, not our servers.</h3>
 <p data-i18n="f038">VerumVault is a free privacy toolbox that runs entirely in your own browser. It anonymises letters and documents (PDF, Word, text) before you share them with ChatGPT, Claude or Gemini, then puts the real data back on your device. No upload, no account.</p>
 <div class="btnrow"><a class="btn primary" data-i18n="f039" href="https://verumvault.nl" rel="noopener noreferrer" target="_blank">Open VerumVault ↗</a></div>
 </div>
-<div class="card">
+<div class="card vv-card">
 <h3 data-i18n="f040">Available now</h3>
 <ul class="clean">
 <li data-i18n="f041"><b>Anonymiser in NL, EN, DE and IT:</b> names, BSN/ID &amp; tax numbers, IBANs, addresses, phone numbers and case numbers.</li>
@@ -90,62 +145,30 @@
 </div>
 </div>
 </section>
-<section class="alt" id="integrations">
+
+<section id="integrations">
 <div class="wrap">
-<div class="sec-head">
-<span class="sec-num" data-i18n="f046">Open source · Home Assistant</span>
-<h2 data-i18n="f005">Home Assistant Integrations</h2>
-</div>
-<div class="grid">
-<a class="card entry ha" href="integrations/">
+<a class="card entry ha teaser tilt reveal" href="integrations/">
+<div class="teaser-copy">
 <span class="eyebrow" data-i18n="f047">Open source · HACS</span>
-<h2 data-i18n="f048" style="font-size:1.6rem">Browse the integrations</h2>
+<h2 data-i18n="f005">Home Assistant Integrations</h2>
 <p class="muted" data-i18n="f049">23 integrations and projects for Home Assistant.</p>
 <p data-i18n="f050">Energy prices and grid insight, weather and warnings, traffic and parking, radar, earthquakes and household tools. Each card links to its documentation and source code, and the Security &amp; Privacy overview shows how every repository is checked.</p>
 <div class="chips"><span data-i18n="f051">GridSeer</span><span data-i18n="f052">Helios Tilt</span><span data-i18n="f053">grocy-pro</span><span data-i18n="f054">FlightRadar Fusion</span><span data-i18n="f055">NL Grid Watch</span><span data-i18n="f056">and more</span></div>
+</div>
 <span class="go" data-i18n="f057">View integrations →</span>
 </a>
-</div>
-</div>
-</section>
-<section aria-labelledby="about-title" id="about">
-<div class="wrap">
-<div class="about-panel">
-<div class="about-side">
-<span class="sec-num" data-i18n="f058">Behind DonTranQuiL</span>
-<h2 data-i18n="f059" id="about-title">About Francesco</h2>
-<div aria-hidden="true" class="about-rule"></div>
-<div aria-label="Focus areas" class="chips about-chips" data-i18n-aria="fa006"><span data-i18n="f060">Home Assistant</span><span data-i18n="f061">AI agents</span><span data-i18n="f062">Cybersecurity</span><span data-i18n="f063">Encryption</span><span data-i18n="f064">Legal advice</span></div>
-</div>
-<div class="about-copy">
-<p data-i18n="f065">I'm Francesco, an Italian developer from Calabria in southern Italy, living between the Netherlands and Italy. I build privacy-first software: custom Home Assistant integrations under DonTranQuiL, AI agents, and the Verum security suite. Cybersecurity and AI development are my specialties, and right now I'm going deeper into encryption.</p>
-<p data-i18n="f066">Next to coding, I work as a legal advisor (jurist) in the Netherlands, helping people who need guidance with their legal questions.</p>
-<p data-i18n="f067">A serious car accident years ago left me with chronic pain, so I build on the good days. Every project here was made on those days, with care and without shortcuts. I'm an independent Home Assistant developer, not part of the core team, but I have great respect for Paulus, Frenck and everyone who makes Home Assistant what it is.</p>
-<p data-i18n="f068">I'm a proud Trump supporter from Europe, and I'm active in politics. Elon Musk is a big inspiration to me. In my code, though, I stay neutral: technology should keep everyone safe, whoever they are. What unites us is security and the right to privacy.</p>
-<p data-i18n="f069">I'm also a devoted husband. My wife lives with chronic pain after an accident too, and supporting her every day is a big part of my life.</p>
-<p data-i18n="f070">DonTranQuiL is also a family project. My son started building his own Linux OS and writing Python at 8, and at 10 he'll soon join DonTranQuiL as a contributor.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="alt">
-<div class="wrap">
-<div class="sec-head">
-<span class="sec-num" data-i18n="f071">Community</span>
-<h2 data-i18n="f072">Follow along and get in touch</h2>
-<p data-i18n="f073">Questions, ideas and release news are shared in the Discord community. All source code for the open-source projects lives on GitHub.</p>
-</div>
-<div class="btnrow" style="margin-top:0">
-<a class="btn ghost" data-i18n="f074" href="https://discord.gg/qaHPTTKHae" rel="noopener noreferrer" target="_blank">Join the Discord community</a>
-<a class="btn ghost" data-i18n="f075" href="https://github.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">GitHub profile</a>
-<a class="btn ghost" data-i18n="f076" href="https://verumvault.nl" rel="noopener noreferrer" target="_blank">VerumVault ↗</a>
-</div>
 </div>
 </section>
 </main>
 <footer>
 <div class="wrap">
 <span data-i18n="f077">© DonTranQuiL · <a href="integrations/">Home Assistant integrations</a> · <a href="verum-protect/">Verum Protect</a></span>
+<div class="foot-links">
+<a data-i18n="f006" href="about/">About</a>
+<a data-i18n="f074" href="https://discord.gg/qaHPTTKHae" rel="noopener noreferrer" target="_blank">Join the Discord community</a>
+<a data-i18n="f075" href="https://github.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">GitHub profile</a>
+</div>
 <div class="donate">
 <a class="kofi" data-i18n="f078" href="https://ko-fi.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">Support on Ko-fi</a>
 <a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Donate using Liberapay" class="btn-img" data-i18n-alt="fa002" src="https://liberapay.com/assets/widgets/donate.svg"/></a>
@@ -154,6 +177,7 @@
 </div>
 </div>
 </footer>
-  <script src="assets/i18n.js" defer></script>
+<script src="assets/i18n.js" defer></script>
+<script src="assets/motion.js" defer></script>
 </body>
 </html>

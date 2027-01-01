@@ -75,7 +75,7 @@
  "f074": "Discord topluluğuna katılın",
  "f075": "GitHub profili",
  "f076": "VerumVault ↗",
- "f077": "© DonTranQuiL · <a href=\"integrations/\">Home Assistant entegrasyonları koleksiyonundan oluşur.</a> · <a href=\"verum-protect/\">Verum Protect</a>",
+ "f077": "© DonTranQuiL · <a href=\"integrations/\">Home Assistant entegrasyonları</a> · <a href=\"verum-protect/\">Verum Protect</a>",
  "f078": "Ko-fi üzerinden destek",
  "fm001": "DonTranQuiL — Verum Ürünleri ve Home Assistant Entegrasyonları",
  "fm002": "DonTranQuiL, Windows ve Linux için önceliği yerel olan bir güvenlik ve şifreleme paketi olan Verum Protect'in yanı sıra açık kaynaklı Home Assistant entegrasyonlarından oluşan Verum ürün ailesini oluşturmaktadır.",
@@ -643,7 +643,7 @@
  "v556": "VerumVault'u ziyaret edin",
  "v557": "Topluluk beyaz liste akışı",
  "v558": "DonTranQuiL ana sayfasına dön",
- "v559": "Verum Protect &amp; Verum Vault · Don TranQuiL tarafından tamamen Rust ile geliştirilmiştir · <a href=\"../\">DonTranQuiL ana sayfa</a> · <a href=\"../integrations/\">Home Assistant entegrasyonları koleksiyonundan oluşur.</a>",
+ "v559": "Verum Protect &amp; Verum Vault · Don TranQuiL tarafından tamamen Rust ile geliştirilmiştir · <a href=\"../\">DonTranQuiL ana sayfa</a> · <a href=\"../integrations/\">Home Assistant entegrasyonları</a>",
  "v560": "Ko-fi üzerinden destek",
  "vm001": "Verum Protect ve Verum Vault — DonTranQuiL'den Yerel Öncelikli Güvenlik Paketi",
  "vm002": "Verum Protect: Gizliliği ön planda tutan kötü amaçlı yazılımlara karşı koruma ve şifreleme paketi. Sıfır telemetri, öncelik yerel. Beta — yakında çıkıyor.",
@@ -699,5 +699,9 @@
  "i040": "Canlı yerel haberleri ve hava durumu raporlarını sunar.",
  "i041": "Çamaşır yıkama ihtiyaçlarını takip edin.",
  "i042": "DonTranQuiL - Açık Kaynak Portföyü",
- "ui001": "Dil"
+ "ui001": "Dil",
+ "ui002": "Menü",
+ "ui003": "Menüyü aç",
+ "ui004": "Menüyü kapat",
+ "ui005": "Verum ailesinden yerel öncelikli güvenlik ve şifreleme, açık kaynak Home Assistant entegrasyonlarıyla birlikte."
 }

@@ -67,13 +67,28 @@
       html[lang="hi"] body,html[lang="hi"] .lang-switch select{font-family:system-ui,-apple-system,"Segoe UI","Nirmala UI","Mangal","Noto Sans Devanagari",sans-serif}
       [dir="rtl"] nav[data-lang-nav]{direction:rtl}
     </style>
+    <link rel="stylesheet" href="../assets/site.css"/>
+    <link href="../assets/verum/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+    <script>document.documentElement.classList.add("js");</script>
 </head>
-<body class="bg-[#090e17]">
-    <nav data-lang-nav aria-label="Portfolio" style="max-width:80rem;margin:0 auto;padding:1rem 1rem 0;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;font:600 .9rem ui-sans-serif,system-ui,sans-serif">
-        <a href="../" style="color:#94a3b8;text-decoration:none" data-i18n="i001">&larr; DonTranQuiL home</a>
-        <a href="../verum-protect/" style="color:#34d399;text-decoration:none" data-i18n="i002">Verum Protect</a>
-        <a href="../#about" style="color:#94a3b8;text-decoration:none" data-i18n="i003">About</a>
+<body class="bg-[#090e17] integ" data-base="../">
+    <header class="topbar" id="topbar">
+    <div class="wrap bar">
+    <a class="brand" href="../"><span class="mark">D</span> DonTranQuiL</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="ui003" data-label-open="ui003" data-label-close="ui004">
+    <span class="menu-btn-lines" aria-hidden="true"></span>
+<span class="sr-only" data-menu-open data-i18n="ui003">Open menu</span><span class="sr-only" data-menu-close data-i18n="ui004">Close menu</span>
+    </button>
+    <nav aria-label="Main" class="nav" id="site-nav" data-lang-nav>
+    <a data-i18n="v001" href="../">Home</a>
+    <a data-i18n="i002" href="../verum-protect/">Verum Protect</a>
+    <a aria-current="page" data-i18n="f005" href="./">Home Assistant Integrations</a>
+    <a data-i18n="i003" href="../about/">About</a>
+    <a data-i18n="f007" href="https://discord.gg/qaHPTTKHae" rel="noopener noreferrer" target="_blank">Discord</a>
+    <a data-i18n="f008" href="https://github.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">GitHub</a>
     </nav>
+    </div>
+    </header>
     <div id="root"></div>
 
     <script type="text/babel">
@@ -219,19 +234,14 @@
             return (
                 <div className="min-h-screen text-slate-200 font-sans p-4 md:p-8">
                     <header className="max-w-7xl mx-auto py-12 text-center">
-                        <h1 className="text-5xl font-extrabold text-white mb-4">DonTranQuiL Portfolio</h1>
+                        <h1 className="text-5xl font-extrabold text-white mb-4" data-i18n="f005">Home Assistant Integrations</h1>
                         <p className="text-slate-400">Drag and drop to rearrange your integrations.</p>
                         <p className="mt-5">
                             <a href="https://discord.gg/qaHPTTKHae" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#5865F2]/20 hover:bg-[#5865F2]/30 text-[#5865F2] hover:text-indigo-300 font-semibold border border-[#5865F2]/40 transition-colors">
                                 Join the Discord community
                             </a>
                         </p>
-                        <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-                            <a href="https://ko-fi.com/DonTranQuiL" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#ff5e5b]/20 hover:bg-[#ff5e5b]/30 text-[#ff5e5b] font-semibold border border-[#ff5e5b]/40 transition-colors">Support on Ko-fi</a>
-                            <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg" className="h-9" /></a>
-                            <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img alt="Liberapay patrons" src="https://img.shields.io/liberapay/patrons/Malosaaa.svg?logo=liberapay&style=for-the-badge" className="h-7" /></a>
-                            <a href="https://liberapay.com/Malosaaa/donate" target="_blank" rel="noopener noreferrer"><img alt="Liberapay goal" src="https://img.shields.io/liberapay/goal/Malosaaa.svg?logo=liberapay&style=for-the-badge" className="h-7" /></a>
-                        </div>
+
                     </header>
                     <section id="security" aria-labelledby="security-title" className="max-w-7xl mx-auto mb-10 glass-card rounded-2xl p-6 md:p-8 border border-emerald-500/20">
                         <h2 id="security-title" className="text-2xl md:text-3xl font-bold text-white mb-2">Security &amp; Privacy</h2>
@@ -260,6 +270,18 @@
 
         ReactDOM.createRoot(document.getElementById('root')).render(<App />);
     </script>
+    <footer class="integ-footer" data-rebase>
+    <div class="wrap">
+    <span data-i18n="f077">© DonTranQuiL · <a href="integrations/">Home Assistant integrations</a> · <a href="verum-protect/">Verum Protect</a></span>
+    <div class="donate">
+    <a class="kofi" data-i18n="i007" href="https://ko-fi.com/DonTranQuiL" rel="noopener noreferrer" target="_blank">Support on Ko-fi</a>
+    <a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Donate using Liberapay" class="btn-img" src="https://liberapay.com/assets/widgets/donate.svg"/></a>
+    <a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Liberapay patrons" src="https://img.shields.io/liberapay/patrons/Malosaaa.svg?logo=liberapay&amp;style=for-the-badge"/></a>
+    <a href="https://liberapay.com/Malosaaa/donate" rel="noopener noreferrer" target="_blank"><img alt="Liberapay goal" src="https://img.shields.io/liberapay/goal/Malosaaa.svg?logo=liberapay&amp;style=for-the-badge"/></a>
+    </div>
+    </div>
+    </footer>
     <script src="../assets/i18n.js" defer></script>
+    <script src="../assets/motion.js" defer></script>
 </body>
 </html>

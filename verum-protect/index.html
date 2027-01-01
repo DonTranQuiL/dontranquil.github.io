@@ -21,17 +21,22 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="https://dontranquil.github.io/assets/verum/og-en.png" name="twitter:image"/>
 <link href="../assets/site.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<header class="topbar">
-<div class="wrap">
-<a class="brand" href="./"><img alt="" class="mark" height="32" sizes="32px" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" width="32"/> Verum Protect</a>
-<nav aria-label="Main" class="nav" data-i18n-aria="va006">
+<header class="topbar" id="topbar">
+<div class="wrap bar">
+<a class="brand" href="./"><img alt="" class="mark" height="32" src="../assets/verum/icon-512.png" width="32"/> Verum Protect</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="ui003" data-label-open="ui003" data-label-close="ui004">
+<span class="menu-btn-lines" aria-hidden="true"></span>
+<span class="sr-only" data-menu-open data-i18n="ui003">Open menu</span><span class="sr-only" data-menu-close data-i18n="ui004">Close menu</span>
+</button>
+<nav aria-label="Main" class="nav" id="site-nav" data-i18n-aria="va006">
 <a data-i18n="v001" href="../">Home</a>
 <a aria-current="page" data-i18n="v002" href="./">Verum Protect</a>
 <a data-i18n="v003" href="../integrations/">Home Assistant Integrations</a>
 <a data-i18n="v004" href="../#verum">Verum family</a>
-<a data-i18n="v005" href="../#about">About</a>
+<a data-i18n="v005" href="../about/">About</a>
 <a class="cta" data-i18n="v006" href="#verumvault">VerumVault</a>
 </nav>
 </div>
@@ -45,8 +50,8 @@
 <p class="lead"><strong data-i18n="v010">Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</strong></p>
 <p class="lead" data-i18n="v011">An all-in-one endpoint security platform, deep host forensics workstation, browser anti-hijack shield and offline post-quantum encryption suite, built from the ground up in <strong>100% pure Rust</strong> for Windows 10/11 (x64) and Linux (x64).</p>
 <div class="btnrow">
-<a class="btn primary" data-i18n="v012" href="#verumvault">Discover VerumVault</a>
-<a class="btn ghost" data-i18n="v013" href="#overview">Explore the features</a>
+<a class="btn primary" data-i18n="v013" href="#overview">Explore the features</a>
+<a class="btn ghost" data-i18n="v012" href="#verumvault">Discover VerumVault</a>
 <a class="btn ghost" data-i18n="v014" href="https://github.com/DonTranQuiL/verum-protect" rel="noopener noreferrer" target="_blank">Community whitelist on GitHub</a>
 </div>
 <div class="stats">
@@ -611,5 +616,6 @@
 </div>
 </footer>
   <script src="../assets/i18n.js" defer></script>
+<script src="../assets/motion.js" defer></script>
 </body>
 </html>

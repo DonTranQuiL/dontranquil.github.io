@@ -699,5 +699,9 @@
  "i040": "Fornisce notizie locali e bollettini meteorologici in tempo reale.",
  "i041": "Monitora le esigenze di lavanderia.",
  "i042": "DonTranQuiL - Portfolio open source",
- "ui001": "Lingua"
+ "ui001": "Lingua",
+ "ui002": "Menu",
+ "ui003": "Apri menu",
+ "ui004": "Chiudi menu",
+ "ui005": "Sicurezza e crittografia local-first della famiglia Verum, con integrazioni open source per Home Assistant."
 }

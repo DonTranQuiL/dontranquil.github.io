@@ -699,5 +699,9 @@
  "i040": "Geeft live lokaal nieuws en weerberichten.",
  "i041": "Houd de wasbehoeften in de gaten.",
  "i042": "DonTranQuiL - Open-sourceportfolio",
- "ui001": "Taal"
+ "ui001": "Taal",
+ "ui002": "Menu",
+ "ui003": "Menu openen",
+ "ui004": "Menu sluiten",
+ "ui005": "Lokale beveiliging en encryptie van de Verum-familie, met open-source Home Assistant-integraties."
 }

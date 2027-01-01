@@ -699,5 +699,9 @@
  "i040": "Liefert lokale Live-Nachrichten und Wetterberichte.",
  "i041": "Überwachen Sie den Wäschebedarf.",
  "i042": "DonTranQuiL – Open-Source-Portfolio",
- "ui001": "Sprache"
+ "ui001": "Sprache",
+ "ui002": "Menü",
+ "ui003": "Menü öffnen",
+ "ui004": "Menü schließen",
+ "ui005": "Lokale Sicherheit und Verschlüsselung aus der Verum-Familie, mit Open-Source-Integrationen für Home Assistant."
 }

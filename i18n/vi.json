@@ -699,5 +699,9 @@
  "i040": "Cung cấp tin tức địa phương và báo cáo thời tiết trực tiếp.",
  "i041": "Theo dõi nhu cầu giặt giũ.",
  "i042": "DonTranQuiL - Danh mục dự án mã nguồn mở",
- "ui001": "Ngôn ngữ"
+ "ui001": "Ngôn ngữ",
+ "ui002": "Menu",
+ "ui003": "Mở menu",
+ "ui004": "Đóng menu",
+ "ui005": "Bảo mật và mã hóa ưu tiên xử lý cục bộ từ dòng sản phẩm Verum, cùng các tích hợp Home Assistant mã nguồn mở."
 }

@@ -75,7 +75,7 @@
  "f074": "Discordコミュニティに参加する",
  "f075": "GitHubプロフィール",
  "f076": "VerumVault ↗",
- "f077": "© DonTranQuiL · <a href=\"integrations/\">Home Assistantインテグレーションのコレクションも拡大中です。</a> · <a href=\"verum-protect/\">Verum Protect</a>",
+ "f077": "© DonTranQuiL · <a href=\"integrations/\">Home Assistant インテグレーション</a> · <a href=\"verum-protect/\">Verum Protect</a>",
  "f078": "Ko-fiでサポート",
  "fm001": "DonTranQuiL — Verum製品 & Home Assistantインテグレーション",
  "fm002": "DonTranQuiLは、WindowsおよびLinux向けのローカルファーストのセキュリティおよび暗号化スイートであるVerum Protectを筆頭とするVerum製品ファミリー、およびオープンソースのHome Assistantインテグレーションを開発しています。",
@@ -699,5 +699,9 @@
  "i040": "ライブの地域ニュースと天気予報を届けます。",
  "i041": "洗濯の必要性を監視します。",
  "i042": "DonTranQuiL - オープンソースポートフォリオ",
- "ui001": "言語"
+ "ui001": "言語",
+ "ui002": "メニュー",
+ "ui003": "メニューを開く",
+ "ui004": "メニューを閉じる",
+ "ui005": "Verum ファミリーによるローカルファーストのセキュリティと暗号化、そしてオープンソースの Home Assistant インテグレーション。"
 }

@@ -699,5 +699,9 @@
  "i040": "Brings live local news and weather reports.",
  "i041": "Monitor laundry needs.",
  "i042": "DonTranQuiL - Open Source Portfolio",
- "ui001": "Language"
+ "ui001": "Language",
+ "ui002": "Menu",
+ "ui003": "Open menu",
+ "ui004": "Close menu",
+ "ui005": "Local-first security and encryption from the Verum family, with open-source Home Assistant integrations."
 }
