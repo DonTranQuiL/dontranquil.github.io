@@ -4,19 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Verum Protect &amp; Verum Vault — Local-First Security Suite by DonTranQuiL</title>
-  <meta name="description" content="Verum Protect combines real-time endpoint defense, deep host forensics, browser protection and the Verum Vault post-quantum encryption suite for Windows and Linux. Beta — coming soon.">
+  <meta name="description" content="Verum Protect: Privacy-first anti-malware and encryption suite. Zero telemetry, local-first. Beta — coming soon.">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/verum/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../assets/verum/icon-512.png">
+  <link rel="apple-touch-icon" href="../assets/verum/icon-192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Verum Protect &amp; Verum Vault">
+  <meta property="og:description" content="Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.">
+  <meta property="og:url" content="https://dontranquil.github.io/verum-protect/">
+  <meta property="og:image" content="https://dontranquil.github.io/assets/verum/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VerumVault — anonymise documents before you share them with AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dontranquil.github.io/assets/verum/og-en.png">
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
   <header class="topbar">
     <div class="wrap">
-      <a class="brand" href="../"><span class="mark">D</span> DonTranQuiL</a>
+      <a class="brand" href="./"><img class="mark" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="32px" width="32" height="32" alt=""> Verum Protect</a>
       <nav class="nav" aria-label="Main">
         <a href="../">Home</a>
         <a href="./" aria-current="page">Verum Protect</a>
         <a href="../integrations/">Home Assistant Integrations</a>
         <a href="../#verum">Verum family</a>
-        <a class="cta" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">verumvault.nl</a>
+        <a class="cta" href="#verumvault">VerumVault</a>
       </nav>
     </div>
   </header>
@@ -25,11 +39,12 @@
     <!-- HERO -->
     <section class="hero" id="top">
       <div class="wrap">
-        <span class="badge">Beta — coming soon</span> <span class="flag" style="margin-left:.4rem">Verum flagship</span>
+        <div class="hero-brand"><img class="verum-logo" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="56px" width="56" height="56" alt=""><div><span class="badge">Beta — coming soon</span> <span class="flag" style="margin-left:.4rem">Verum flagship</span></div></div>
         <h1>Verum Protect &amp; Verum Vault<br><span class="grad">Local-first security, privacy and encryption.</span></h1>
+        <p class="lead"><strong>Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</strong></p>
         <p class="lead">An all-in-one endpoint security platform, deep host forensics workstation, browser anti-hijack shield and offline post-quantum encryption suite, built from the ground up in <strong>100% pure Rust</strong> for Windows 10/11 (x64) and Linux (x64).</p>
         <div class="btnrow">
-          <a class="btn primary" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">verumvault.nl · Official Verum website</a>
+          <a class="btn primary" href="#verumvault">Discover VerumVault</a>
           <a class="btn ghost" href="#overview">Explore the features</a>
           <a class="btn ghost" href="https://github.com/DonTranQuiL/verum-protect" target="_blank" rel="noopener noreferrer">Community whitelist on GitHub</a>
         </div>
@@ -42,7 +57,7 @@
           <div class="stat"><b>10</b><span>UI shells</span></div>
         </div>
         <nav class="toc" aria-label="On this page">
-          <a href="#overview">Overview</a><a href="#architecture">Architecture</a><a href="#command-deck">Command Deck</a><a href="#modules">30 Modules</a><a href="#scanner">Scanner</a><a href="#shields">Live Shields</a><a href="#browser">Browser</a><a href="#banking">Safe Banking</a><a href="#airlock">Privacy Airlock</a><a href="#aegis">AEGIS Forensics</a><a href="#kernel">Kernel &amp; YARA</a><a href="#vault">Verum Vault</a><a href="#shredder">Shredder</a><a href="#apex">Apex Guard</a><a href="#genesis">Genesis Lab</a><a href="#singularity">Singularity Lab</a><a href="#soc">SOC AI Analyst</a><a href="#settings">Settings</a><a href="#licensing">Licensing &amp; Updates</a><a href="#deployment">Deployment</a><a href="#privacy">Privacy &amp; Threat Model</a>
+          <a href="#overview">Overview</a><a href="#architecture">Architecture</a><a href="#command-deck">Command Deck</a><a href="#modules">30 Modules</a><a href="#scanner">Scanner</a><a href="#shields">Live Shields</a><a href="#browser">Browser</a><a href="#banking">Safe Banking</a><a href="#airlock">Privacy Airlock</a><a href="#aegis">AEGIS Forensics</a><a href="#kernel">Kernel &amp; YARA</a><a href="#vault">Verum Vault</a><a href="#shredder">Shredder</a><a href="#apex">Apex Guard</a><a href="#genesis">Genesis Lab</a><a href="#singularity">Singularity Lab</a><a href="#soc">SOC AI Analyst</a><a href="#settings">Settings</a><a href="#licensing">Licensing &amp; Updates</a><a href="#deployment">Deployment</a><a href="#privacy">Privacy &amp; Threat Model</a><a href="#verumvault">VerumVault</a>
         </nav>
         <p class="note" style="margin-top:1.4rem"><strong>About these claims:</strong> security and privacy claims on this page are <span class="verified">Verified in internal testing</span> by the developer. An independent audit is planned. Where a feature is experimental or a demonstration, it is labelled as such.</p>
       </div>
@@ -52,10 +67,10 @@
     <section id="overview" class="alt">
       <div class="wrap">
         <div class="sec-head"><span class="sec-num">01 · Overview</span><h2>Six security disciplines in one native installation</h2>
-        <p>Unlike suites that require cloud accounts, upload files or browsing history, or rely on Electron or Java runtimes, Verum Protect brings six complete disciplines together in one fast, native installation. <span class="verified">Verified in internal testing</span></p></div>
+        <p>Verum Protect brings six security disciplines together in one local-first native Rust installation. It works without user accounts and keeps files and browsing history on your device. <span class="verified">Verified in internal testing</span></p></div>
         <div class="grid c3">
           <div class="card"><span class="tag">Endpoint defense</span><h3>Real-time defense &amp; ransomware shield</h3><p>30 specialized detection modules, Living-off-the-Land Binary (LOLBin) command-line X-Ray, memory RWX/AMSI/ETW integrity guards, multi-canary ransomware traps, Time-Travel document snapshots and an Ed25519-signed runtime YARA engine.</p></div>
-          <div class="card"><span class="tag">Next-gen shields</span><h3>Session, identity &amp; AI-era defense</h3><p>Omega-Sentinel v6, Hyperion v7 and Aether-Zero v8 &amp; v9: binary polyglot X-Ray, watched-folder scanning with desktop toasts, DPAPI credential protection, hidden hVNC desktop hunting, BadUSB burst firewall, Anti-AitM/OAuth phishing defense, ClickFix and invisible-Unicode prompt-injection detection, BYOVD driver radar, 5-layer script deobfuscation and SVG kill-chain trees.</p></div>
+          <div class="card"><span class="tag">Live shields</span><h3>Session, identity &amp; AI-era defense</h3><p>Omega-Sentinel v6, Hyperion v7 and Aether-Zero v8 &amp; v9: binary polyglot X-Ray, watched-folder scanning with desktop toasts, DPAPI credential protection, hidden hVNC desktop hunting, BadUSB burst firewall, Anti-AitM/OAuth phishing defense, ClickFix and invisible-Unicode prompt-injection detection, BYOVD driver radar, 5-layer script deobfuscation and SVG kill-chain trees.</p></div>
           <div class="card"><span class="tag">Browser</span><h3>Cross-browser anti-hijack companion v1.2.0</h3><p>Works offline across Chrome, Edge, Brave, Opera, Opera GX, Vivaldi and Firefox with one-time, UI-approved pairing. Blocks Browser-in-the-Browser fake login popups, OAuth/AitM traps, fake-CAPTCHA push-notification scams and user-blocked domains.</p></div>
           <div class="card"><span class="tag">Forensics</span><h3>AEGIS deep host forensics &amp; SOC</h3><p>21 host inspection labs including Process DNA, Execution Integrity, Security Time Machine, Evidence Graph, Deception Lab and Host Integrity Baselines, plus a WORM hash-chained audit ledger, CEF/STIX/HTML exports, corporate GPO generators and an optional bring-your-own-key AI SOC Analyst.</p></div>
           <div class="card"><span class="tag">Encryption</span><h3>Verum Vault &amp; cryptographic labs</h3><p>ML-KEM-1024 + X25519 hybrid post-quantum containers, 7 cipher cascades, Argon2id with PIM, encrypted virtual filesystems, plausible-deniability hidden volumes, duress decoy/wipe modes, RAM-pinned zeroized keys, automatic dismount on sleep, lid close or lock screen, UEFI pre-boot options, shredder and metadata scrubber, plus the Apex Guard, Genesis Lab and Singularity Lab tool suites.</p></div>
@@ -63,8 +78,8 @@
         </div>
         <div class="grid c3" style="margin-top:1rem">
           <div class="card"><h4>Components</h4><p><code>VerumProtectSvc</code> endpoint defense service · <code>VerumProtect.exe</code> desktop command console · Verum Vault offline encryption suite · MV3 browser companion v1.2.0 · optional bare-metal UEFI pre-boot loader <code>VerumBoot.efi</code>.</p></div>
-          <div class="card"><h4>Platforms</h4><p>Windows 10 / 11 (x64) and Linux (x64).</p></div>
-          <div class="card"><h4>Availability</h4><p><span class="badge">Beta — coming soon</span><br>Verum Protect is not released yet. Release news will be posted on <a href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">verumvault.nl</a>.</p></div>
+          <div class="card"><h4>Platforms &amp; licensing</h4><p>Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</p><p>Windows 10 / 11 (x64) and Linux (x64). Commercial, licensed software with a 14-day free trial, a Free Edition and Verum Protect Pro.</p></div>
+          <div class="card"><h4>Availability</h4><p><span class="badge">Beta — coming soon</span><br>Verum Protect is not released yet. Follow release news in the <a href="https://discord.gg/qaHPTTKHae" target="_blank" rel="noopener noreferrer">Discord community</a> and on <a href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">VerumVault</a>.</p></div>
         </div>
       </div>
     </section>
@@ -323,7 +338,7 @@
           <div class="card"><h3>SYSTEM service &amp; Microsoft Sysmon bridge</h3><p>Live status of <code>VerumProtectSvc</code> and the native kernel ETW sensor (process, file and DNS events). The optional one-click Sysmon bridge downloads the official <code>Sysmon.zip</code> from <code>download.sysinternals.com</code>, verifies Microsoft's Authenticode signature before installation, and streams process-injection, raw-disk and credential-access telemetry into Verum Protect.</p></div>
           <div class="card"><h3>Kernel WFP IP blocker</h3><p>Create and manage Windows Filtering Platform firewall IP blocks from the console to cut off malicious C2 endpoints at the kernel network stack. A live scrolling stream shows kernel ETW, Sysmon and WFP events.</p></div>
           <div class="card"><h3>Deep YARA inspector &amp; 25+ signed rules</h3><p>Rules ship in <code>verum_rules.vpack.json</code> and are verified on load against the dedicated Rules-Only Ed25519 public key; unsigned <code>.json</code> files in <code>yara_rules/</code> are rejected. Coverage includes EICAR verification, Chromium/Firefox/Python cookie stealers, Discord/Telegram exfiltrators, crypto-wallet stealers, AMSI/ETW bypasses, LSASS dumpers, ransomware shadow-copy wipers and ransom notes, injection chains, keyloggers, PowerShell stagers, ClickFix HTA droppers, security-tamper scripts, C2 beacons, reverse shells, hidden scheduled tasks, BYOVD drivers, clipboard clippers, UAC bypasses, WMI persistence and rootkit droppers.</p></div>
-          <div class="card"><h3>Public threat intelligence feeds</h3><p>Optional periodic sync of curated open-source malicious hash, phishing domain, botnet C2 IP (FeodoTracker) and malicious IP (IPsum) feeds — GET-only, with no local data sent.</p></div>
+          <div class="card"><h3>Public threat intelligence feeds</h3><p>Optional periodic sync of curated public malicious hash, phishing domain, botnet C2 IP (FeodoTracker) and malicious IP (IPsum) feeds — GET-only, with no local data sent.</p></div>
         </div>
       </div>
     </section>
@@ -412,7 +427,7 @@
     <section id="genesis">
       <div class="wrap">
         <div class="sec-head"><span class="sec-num">17 · Genesis Lab</span><h2>Verum Genesis Lab — advanced cryptographic suite</h2>
-        <p>Five original security inventions built from scratch with zero cloud dependencies. Sealing is Pro; unsealing and decoding stay free. Fully offline, pure Rust.</p></div>
+        <p>Security tools that run entirely on your device, with zero cloud dependencies. Sealing is Pro; unsealing and decoding stay free. Fully offline, pure Rust.</p></div>
         <figure class="shot">
           <picture><source srcset="../assets/verum/genesis-lab.webp" type="image/webp"><img src="../assets/verum/genesis-lab.webp" width="1909" height="1002" alt="Verum Genesis Lab screen showing the ultrasonic air-gap key beam, offline time-lock capsule, keystroke-DNA biometric lock and 8-reality chameleon vault panels"></picture>
           <figcaption>Verum Genesis Lab: air-gap sound key beam, time-lock capsule, keystroke-DNA lock and chameleon vault.</figcaption>
@@ -565,15 +580,36 @@
       </div>
     </section>
 
+    <section id="verumvault" class="alt">
+      <div class="wrap vv">
+        <div>
+          <div class="vv-brand"><img src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="64px" width="64" height="64" alt="VerumVault logo"><div><h2>VerumVault</h2><span class="eyebrow">100% local. Zero upload.</span></div></div>
+          <h3 class="vv-tagline">Privacy tools that run on your device, not our servers.</h3>
+          <p>VerumVault is a free privacy toolbox that runs entirely in your own browser. It anonymises letters and documents (PDF, Word, text) before you share them with ChatGPT, Claude or Gemini, then puts the real data back on your device. No upload, no account.</p>
+          <div class="btnrow"><a class="btn primary" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">Open VerumVault ↗</a></div>
+        </div>
+        <div class="card">
+          <h3>Available now</h3>
+          <ul class="clean">
+            <li><b>Anonymiser in NL, EN, DE and IT:</b> names, BSN/ID &amp; tax numbers, IBANs, addresses, phone numbers and case numbers.</li>
+            <li><b><a href="https://verumvault.nl/geavanceerd" target="_blank" rel="noopener noreferrer">Advanced mode</a></b> for anonymising documents.</li>
+            <li><b><a href="https://verumvault.nl/veilig-versturen/" target="_blank" rel="noopener noreferrer">Veilig versturen</a></b>: peer-to-peer file sending with QR pairing, and offline .vvault sealing.</li>
+            <li><b>Install as an app (PWA)</b> on iOS and Android; works offline.</li>
+            <li><b><a href="https://verumvault.nl/blog/" target="_blank" rel="noopener noreferrer">GDPR/AVG blog</a></b> in four languages.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- VERUM FAMILY -->
     <section id="family" class="alt">
       <div class="wrap">
-        <div class="sec-head"><span class="sec-num">Verum product family</span><h2>More from Verum</h2>
-        <p>Verum Protect is the flagship of the Verum family. The official Verum website is <a href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">verumvault.nl</a>.</p></div>
+        <div class="sec-head"><div class="family-heading"><img class="verum-logo" src="../assets/verum/icon-192.png" srcset="../assets/verum/icon-192.png 192w, ../assets/verum/icon-512.png 512w" sizes="32px" width="32" height="32" alt=""><span class="sec-num">Verum product family</span></div><h2>More from Verum</h2>
+        <p>Verum Protect is the flagship of the Verum family.</p></div>
         <div class="family-strip">
-          <div class="card"><div class="chips"><span class="badge">Beta — coming soon</span><span class="flag">Flagship</span></div><h3 style="margin-top:.6rem">Verum Protect &amp; Verum Vault</h3><p>Local-first endpoint defense, privacy and post-quantum encryption for Windows and Linux.</p></div>
-          <div class="card entry soon"><span class="badge">Coming soon</span><h3 style="margin-top:.6rem">VerumNVR</h3><p class="muted">Intelligent surveillance NVR (network video recorder).</p></div>
-          <div class="card entry soon"><span class="badge">Coming soon</span><h3 style="margin-top:.6rem">VerumFrame</h3><p>Privacy-first screenshot app. Scans screenshots locally and automatically blurs sensitive information such as credit card data and names; you choose what gets blurred. Fully local, no internet required.</p></div>
+          <div class="card"><div class="chips"><span class="badge">Beta — coming soon</span><span class="flag">Flagship</span></div><h3 style="margin-top:.6rem">Verum Protect &amp; Verum Vault</h3><p>Privacy-first anti-malware and encryption suite. Zero telemetry, local-first.</p><p class="muted">Commercial, licensed software.</p></div>
+          <div class="card entry soon"><span class="badge">Coming soon</span><h3 style="margin-top:.6rem">VerumNVR</h3><p>Privacy-first, local camera/NVR software. Zero telemetry.</p></div>
+          <div class="card entry soon"><span class="badge">Coming soon</span><h3 style="margin-top:.6rem">VerumFrame</h3><p>Privacy-first local screenshot tool that blurs sensitive details like cards and names automatically.</p><p class="muted">You choose what gets blurred. Fully local, no internet required.</p></div>
         </div>
       </div>
     </section>
@@ -583,9 +619,9 @@
       <div class="wrap" style="text-align:center">
         <span class="badge">Beta — coming soon</span>
         <h2 style="margin-top:.8rem">Follow Verum Protect</h2>
-        <p class="muted">Release news and details are published on the official website.</p>
+        <p class="muted">Verum Protect is in beta. Release news will be shared when it is ready.</p>
         <div class="btnrow" style="justify-content:center">
-          <a class="btn primary" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">Visit verumvault.nl</a>
+          <a class="btn primary" href="https://verumvault.nl" target="_blank" rel="noopener noreferrer">Visit VerumVault</a>
           <a class="btn ghost" href="https://github.com/DonTranQuiL/verum-protect" target="_blank" rel="noopener noreferrer">Community whitelist feed</a>
           <a class="btn ghost" href="../">Back to DonTranQuiL home</a>
         </div>
